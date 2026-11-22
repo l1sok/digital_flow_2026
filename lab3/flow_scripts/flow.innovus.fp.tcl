@@ -11,10 +11,10 @@ source $::env(FLOW_DIR)/steps.innovus.tcl
 user_init_design
 
 # 4
-#source $::env(FLOW_DIR)/statistic_unit_floorplan_4.tcl
+# source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_4.tcl
 
 # 5
-source $::env(FLOW_DIR)/statistic_unit_floorplan_5.tcl
+source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_5.tcl
 
 # Open GUI only after floorplan is completed
 gui_show
