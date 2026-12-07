@@ -17,7 +17,7 @@ edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -l
 edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -layer 3 -spread_type start -spacing 0.48 -start 89.76 0.0 -pin valid_in
 
 # --- Left edge: data_in ----------------------------
-edit_pin -pin_width 0.16 -pin_depth 0.565 -fix_overlap 1 -unit micron -spread_direction clockwise -side Left -layer 3 -spread_type start -spacing 0.42 -start 0.0 93.66 \
+edit_pin -pin_width 0.20 -pin_depth 0.565 -fix_overlap 1 -unit micron -spread_direction clockwise -side Left -layer 3 -spread_type start -spacing 0.42 -start 0.0 93.66 \
     -pin {{data_in[0]} {data_in[1]} {data_in[2]} {data_in[3]} \
           {data_in[4]} {data_in[5]} {data_in[6]} {data_in[7]} \
           {data_in[8]} {data_in[9]} {data_in[10]} {data_in[11]} \

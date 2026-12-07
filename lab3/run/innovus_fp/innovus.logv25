@@ -1,0 +1,653 @@
+[11/23 01:50:10      0s] 
+[11/23 01:50:10      0s] Cadence Innovus(TM) Implementation System.
+[11/23 01:50:10      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/23 01:50:10      0s] 
+[11/23 01:50:10      0s] Version:	v21.14-s109_1, built Wed Jun 29 09:53:08 PDT 2022
+[11/23 01:50:10      0s] Options:	-no_gui -stylus -files /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl 
+[11/23 01:50:10      0s] Date:		Mon Nov 23 01:50:09 2026
+[11/23 01:50:10      0s] Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+[11/23 01:50:10      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[11/23 01:50:10      0s] 
+[11/23 01:50:10      0s] License:
+[11/23 01:50:10      0s] 		[01:50:10.409403] Configured Lic search path (21.01-s002): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+[11/23 01:50:10      0s] 
+[11/23 01:50:10      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[11/23 01:50:10      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[11/23 01:50:20      9s] 
+[11/23 01:50:20      9s] 
+[11/23 01:50:25     14s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.14-s109_1 (64bit) 06/29/2022 09:53 (Linux 3.10.0-693.el7.x86_64)
+[11/23 01:50:27     16s] @(#)CDS: NanoRoute 21.14-s109_1 NR220628-1629/21_14-UB (database version 18.20.582) {superthreading v2.17}
+[11/23 01:50:27     16s] @(#)CDS: AAE 21.14-s031 (64bit) 06/29/2022 (Linux 3.10.0-693.el7.x86_64)
+[11/23 01:50:27     16s] @(#)CDS: CTE 21.14-s031_1 () Jun 22 2022 10:32:17 ( )
+[11/23 01:50:27     16s] @(#)CDS: SYNTECH 21.14-s014_1 () May 29 2022 20:47:50 ( )
+[11/23 01:50:27     16s] @(#)CDS: CPE v21.14-s062
+[11/23 01:50:27     16s] @(#)CDS: IQuantus/TQuantus 21.1.1-w001 (64bit) Wed Jun 1 22:42:35 PDT 2022 (Linux 3.10.0-693.el7.x86_64)
+[11/23 01:50:27     16s] @(#)CDS: OA 22.60-p074 Tue Apr 12 12:08:19 2022
+[11/23 01:50:27     16s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[11/23 01:50:27     16s] @(#)CDS: RCDB 11.15.0
+[11/23 01:50:27     16s] @(#)CDS: STYLUS 21.12-s008_1 (04/27/2022 03:28 PDT)
+[11/23 01:50:27     16s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_12572_miet-cad-edu_e.radionova_faRjH4.
+
+[11/23 01:50:27     16s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_12572_miet-cad-edu_e.radionova_faRjH4.
+[11/23 01:50:27     16s] 
+[11/23 01:50:27     16s] The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] **INFO:  MMMC transition support version v31-84 
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] #@ Processing -files option
+[11/23 01:50:29     18s] @innovus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl
+[11/23 01:50:29     18s] #@ Begin verbose source (pre): source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl
+[11/23 01:50:29     18s] @file 1: #  ___       _ _   
+[11/23 01:50:29     18s] @file 2: # |_ _|_ __ (_) |_ 
+[11/23 01:50:29     18s] @file 3: #  | || '_ \| | __|
+[11/23 01:50:29     18s] @file 4: #  | || | | | | |_ 
+[11/23 01:50:29     18s] @file 5: # |___|_| |_|_|\__|
+[11/23 01:50:29     18s] @file 6:
+[11/23 01:50:29     18s] @file 7: # Load procedures
+[11/23 01:50:29     18s] @file 8: source $::env(FLOW_DIR)/steps.innovus.tcl
+[11/23 01:50:29     18s] #@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/steps.innovus.tcl (pre)
+[11/23 01:50:29     18s] @file 1: proc user_init_design {} \
+[11/23 01:50:29     18s] {
+[11/23 01:50:29     18s]     # ------------------
+[11/23 01:50:29     18s]     # Init design
+[11/23 01:50:29     18s]     # ------------------
+[11/23 01:50:29     18s]     if {[info exists ::env(TECH_SIZE)] && $::env(TECH_SIZE) ne ""} {
+[11/23 01:50:29     18s]         set_db design_process_node $::env(TECH_SIZE)
+[11/23 01:50:29     18s]     }
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     set_db init_netlist_files  $::env(ENV_NETLIST)
+[11/23 01:50:29     18s]     set_db init_lef_files      $::env(ENV_LEF_FILES)
+[11/23 01:50:29     18s]     set_db init_power_nets     $::env(ENV_POWER_NETS)
+[11/23 01:50:29     18s]     set_db init_ground_nets    $::env(ENV_GROUND_NETS)
+[11/23 01:50:29     18s]     set_db init_mmmc_files     $::env(ENV_MMMC)
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     read_mmmc     $::env(ENV_MMMC)
+[11/23 01:50:29     18s]     read_physical -lef $::env(ENV_LEF_FILES)
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     read_netlist  $::env(ENV_NETLIST) -top $::env(ENV_DESIGN)
+[11/23 01:50:29     18s]     init_design
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] }
+[11/23 01:50:29     18s] @file 24:
+[11/23 01:50:29     18s] @file 25: proc user_read_floorplan {} {
+[11/23 01:50:29     18s]     # ----------------------------------------------------------
+[11/23 01:50:29     18s]     # Floorplan file Ã¡Ã¥Ã°Â¸Ã¬ Ã¨Ã§ ENV_FLOORPLAN_FILE (Ã±Ã¬. Makefile)
+[11/23 01:50:29     18s]     # ENV_INNOVUS_FP Â Ã½Ã²Ã® Ã¨Ã¬Ã¿ Ã§Ã Ã¯Ã³Ã±ÃªÃ Ã¥Ã¬Ã®Ã© Ã³Ã²Ã¨Ã«Ã¨Ã²Ã», ÃÃ Ã´Ã Ã©Ã« floorplan
+[11/23 01:50:29     18s]     # ----------------------------------------------------------
+[11/23 01:50:29     18s]     set fp_file ""
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     if {[info exists ::env(ENV_FLOORPLAN_FILE)] && $::env(ENV_FLOORPLAN_FILE) ne ""} {
+[11/23 01:50:29     18s]         set fp_file $::env(ENV_FLOORPLAN_FILE)
+[11/23 01:50:29     18s]     }
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     if {$fp_file eq ""} {
+[11/23 01:50:29     18s]         puts "WARN: ENV_FLOORPLAN_FILE is not set, skip read_floorplan"
+[11/23 01:50:29     18s]         return
+[11/23 01:50:29     18s]     }
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     if {![file exists $fp_file]} {
+[11/23 01:50:29     18s]         puts "WARN: floorplan file not found: $fp_file"
+[11/23 01:50:29     18s]         return
+[11/23 01:50:29     18s]     }
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     # ÃÃ¨Ã²Ã Ã¥Ã¬ floorplan
+[11/23 01:50:29     18s]     read_floorplan $fp_file
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     # ÃÃ®Ã¯Ã¨Ã°Ã³Ã¥Ã¬ Ã¨Ã±ÃµÃ®Ã¤Ã­Ã»Ã© .fp Ã¨ Ã¥Ã£Ã® .spr (Ã¥Ã±Ã«Ã¨ Ã¥Ã±Ã²Ã¼) Ã¢ ./in
+[11/23 01:50:29     18s]     if {![file exists ./in]} {
+[11/23 01:50:29     18s]         file mkdir ./in
+[11/23 01:50:29     18s]     }
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     file copy -force $fp_file ./in
+[11/23 01:50:29     18s]     puts "INFO: copied floorplan  -> ./in/[file tail $fp_file]"
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s]     set spr_file "${fp_file}.spr"
+[11/23 01:50:29     18s]     if {[file exists $spr_file]} {
+[11/23 01:50:29     18s]         file copy -force $spr_file ./in
+[11/23 01:50:29     18s]         puts "INFO: copied floorplan  -> ./in/[file tail $spr_file]"
+[11/23 01:50:29     18s]     }
+[11/23 01:50:29     18s] }
+[11/23 01:50:29     18s] @file 63:
+[11/23 01:50:29     18s] @file 64:
+[11/23 01:50:29     18s] @file 65: proc global_net {} \
+[11/23 01:50:29     18s] {
+[11/23 01:50:29     18s]     connect_global_net VDD -type pg_pin -pin_base_name VDD -inst_base_name *
+[11/23 01:50:29     18s]     connect_global_net VSS -type pg_pin -pin_base_name VSS -inst_base_name *
+[11/23 01:50:29     18s]     #connect_global_net VSS -type pg_pin -pin_base_name gnd -inst_base_name *
+[11/23 01:50:29     18s] }
+[11/23 01:50:29     18s] @file 71:
+[11/23 01:50:29     18s] @file 72:
+[11/23 01:50:29     18s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/steps.innovus.tcl
+[11/23 01:50:29     18s] @file 9:
+[11/23 01:50:29     18s] @file 10: # Initialize design
+[11/23 01:50:29     18s] @file 11: user_init_design
+[11/23 01:50:29     18s] ##  Process: 130           (User Set)               
+[11/23 01:50:29     18s] ##     Node: (not set)                           
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] ##  Check design process and node:  
+[11/23 01:50:29     18s] ##  Design tech node is not set.
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[11/23 01:50:29     18s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[11/23 01:50:29     18s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[11/23 01:50:29     18s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[11/23 01:50:29     18s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[11/23 01:50:29     18s] #@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/mmmc.view (pre)
+[11/23 01:50:29     18s] @file 1:
+[11/23 01:50:29     18s] @file 2: # ################
+[11/23 01:50:29     18s] @file 3: # TYP
+[11/23 01:50:29     18s] @file 4: # ################
+[11/23 01:50:29     18s] @file 5: set lib_list_typ {}
+[11/23 01:50:29     18s] @file 6:
+[11/23 01:50:29     18s] @file 7: lappend lib_list_typ  " $::env(PDK_DIR)/IHP_Open_PDK/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib"
+[11/23 01:50:29     18s] @file 8:
+[11/23 01:50:29     18s] @@file 9: create_rc_corner -name typ -temperature {25} -pre_route_res {1} -pre_route_cap {1} -pre_route_clock_res {0} -pre_route_clock_cap {0} -post_route_res {1} -post_route_cap {1} -post_route_cross_cap {1} -post_route_clock_res {0} -post_route_clock_cap {0}
+[11/23 01:50:29     18s] @@file 10: create_library_set -name typ -timing $lib_list_typ
+[11/23 01:50:29     18s] @@file 11: create_opcond -name typ -process {1} -voltage {1.20} -temperature {25}
+[11/23 01:50:29     18s] @@file 12: create_timing_condition -name typ -opcond {typ} -library_sets {typ}
+[11/23 01:50:29     18s] @@file 13: create_delay_corner -name typ -timing_condition {typ} -rc_corner {typ}
+[11/23 01:50:29     18s] @file 14:
+[11/23 01:50:29     18s] @file 15:
+[11/23 01:50:29     18s] @file 16: # ################
+[11/23 01:50:29     18s] @file 17: # MAX
+[11/23 01:50:29     18s] @file 18: # ################
+[11/23 01:50:29     18s] @file 19: # set lib_list_max {}
+[11/23 01:50:29     18s] @file 20:
+[11/23 01:50:29     18s] @file 21: # lappend lib_list_max  <PLACEHOLDER>
+[11/23 01:50:29     18s] @file 22:
+[11/23 01:50:29     18s] @file 23: # create_rc_corner <PLACEHOLDER>
+[11/23 01:50:29     18s] @file 24: # create_library_set <PLACEHOLDER>
+[11/23 01:50:29     18s] @file 25: # create_opcond <PLACEHOLDER>
+[11/23 01:50:29     18s] @file 26: # create_timing_condition <PLACEHOLDER>
+[11/23 01:50:29     18s] @file 27: # create_delay_corner <PLACEHOLDER>
+[11/23 01:50:29     18s] @file 28:
+[11/23 01:50:29     18s] @file 29: # ################
+[11/23 01:50:29     18s] @file 30: # FINAL 
+[11/23 01:50:29     18s] @file 31: # ################
+[11/23 01:50:29     18s] @file 32:
+[11/23 01:50:29     18s] @@file 33: create_constraint_mode -name func -sdc_files "$::env(ENV_DESIGN_DIR)/$::env(ENV_DESIGN).sdc"
+[11/23 01:50:29     18s] @@file 34: create_analysis_view -name typ -constraint_mode {func} -delay_corner {typ}
+[11/23 01:50:29     18s] @@file 35: set_analysis_view -setup {typ} -hold {typ}
+[11/23 01:50:29     18s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/mmmc.view
+[11/23 01:50:29     18s] Reading typ timing library '/home/e.radionova/Desktop/digital_flow_2026/PDK/IHP_Open_PDK/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib' ...
+[11/23 01:50:29     18s] Read 78 cells in library 'sg13g2_stdcell_typ_1p20V_25C' 
+[11/23 01:50:29     18s] Ending "PreSetAnalysisView" (total cpu=0:00:00.1, real=0:00:00.0, peak res=702.0M, current mem=671.3M)
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab3/../PDK//IHP_Open_PDK/sg13g2_stdcell/lef/sg13g2_tech.lef ...
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab3/../PDK//IHP_Open_PDK/sg13g2_stdcell/lef/sg13g2_stdcell.lef ...
+[11/23 01:50:29     18s] Set DBUPerIGU to M1 pitch 480.
+[11/23 01:50:29     18s] **WARN: (IMPLF-200):	Pin 'A' in macro 'sg13g2_antennanp' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[11/23 01:50:29     18s] Type 'man IMPLF-200' for more detail.
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] viaInitial starts at Mon Nov 23 01:50:29 2026
+[11/23 01:50:29     18s] viaInitial ends at Mon Nov 23 01:50:29 2026
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] ##  Check design process and node:  
+[11/23 01:50:29     18s] ##  Design tech node is not set.
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] #% Begin Load netlist data ... (date=11/23 01:50:29, mem=676.7M)
+[11/23 01:50:29     18s] *** Begin netlist parsing (mem=801.9M) ***
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_xor2_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_xor2_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_xnor2_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_xnor2_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_tielo' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_tielo' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_tiehi' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_tiehi' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_slgcp_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_slgcp_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_sighold' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_sighold' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_sdfbbp_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_sdfbbp_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or4_2' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or4_2' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or4_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or4_1' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or3_2' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or3_2' is defined in LEF but not in the timing library.
+[11/23 01:50:29     18s] Type 'man IMPVL-159' for more detail.
+[11/23 01:50:29     18s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[11/23 01:50:29     18s] To increase the message display limit, refer to the product command reference manual.
+[11/23 01:50:29     18s] Created 78 new cells from 1 timing libraries.
+[11/23 01:50:29     18s] Reading netlist ...
+[11/23 01:50:29     18s] Backslashed names will retain backslash and a trailing blank character.
+[11/23 01:50:29     18s] Reading verilog netlist '/home/e.radionova/Desktop/digital_flow_2026/lab3/run/genus/outputs/syn_opt/statistics_unit.v'
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] *** Memory Usage v#1 (Current mem = 804.883M, initial mem = 376.109M) ***
+[11/23 01:50:29     18s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=804.9M) ***
+[11/23 01:50:29     18s] #% End Load netlist data ... (date=11/23 01:50:29, total cpu=0:00:00.0, real=0:00:00.0, peak res=681.3M, current mem=681.3M)
+[11/23 01:50:29     18s] Set top cell to statistics_unit.
+[11/23 01:50:29     18s] Hooked 78 DB cells to tlib cells.
+[11/23 01:50:29     18s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=682.3M, current mem=682.3M)
+[11/23 01:50:29     18s] Starting recursive module instantiation check.
+[11/23 01:50:29     18s] No recursion found.
+[11/23 01:50:29     18s] Building hierarchical netlist for Cell statistics_unit ...
+[11/23 01:50:29     18s] *** Netlist is unique.
+[11/23 01:50:29     18s] Setting Std. cell height to 3780 DBU (smallest netlist inst).
+[11/23 01:50:29     18s] ** info: there are 79 modules.
+[11/23 01:50:29     18s] ** info: there are 779 stdCell insts.
+[11/23 01:50:29     18s] 
+[11/23 01:50:29     18s] *** Memory Usage v#1 (Current mem = 862.355M, initial mem = 376.109M) ***
+[11/23 01:50:29     18s] Adjust TopMetal1 preferred direction offset from 1.64 to 0.
+[11/23 01:50:29     18s] Start create_tracks
+[11/23 01:50:29     18s] Generated pitch 2.52 in TopMetal1 is different from 2.28 defined in technology file in preferred direction.
+[11/23 01:50:30     19s] Extraction setup Started 
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Trim Metal Layers:
+[11/23 01:50:30     19s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2773' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2776' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2776' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2776' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2776' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2776' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2776):	The via resistance between layers M6 and M7 is not defined in the capacitance table file. The via resistance of 2.2 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 01:50:30     19s] Type 'man IMPEXT-2776' for more detail.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.135 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.021 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.0145 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 01:50:30     19s] Summary of Active RC-Corners : 
+[11/23 01:50:30     19s]  
+[11/23 01:50:30     19s]  Analysis View: typ
+[11/23 01:50:30     19s]     RC-Corner Name        : typ
+[11/23 01:50:30     19s]     RC-Corner Index       : 0
+[11/23 01:50:30     19s]     RC-Corner Temperature : 25 Celsius
+[11/23 01:50:30     19s]     RC-Corner Cap Table   : ''
+[11/23 01:50:30     19s]     RC-Corner PreRoute Res Factor         : 1
+[11/23 01:50:30     19s]     RC-Corner PreRoute Cap Factor         : 1
+[11/23 01:50:30     19s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/23 01:50:30     19s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/23 01:50:30     19s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/23 01:50:30     19s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+[11/23 01:50:30     19s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+[11/23 01:50:30     19s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/23 01:50:30     19s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/23 01:50:30     19s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Trim Metal Layers:
+[11/23 01:50:30     19s] LayerId::1 widthSet size::1
+[11/23 01:50:30     19s] LayerId::2 widthSet size::1
+[11/23 01:50:30     19s] LayerId::3 widthSet size::1
+[11/23 01:50:30     19s] LayerId::4 widthSet size::1
+[11/23 01:50:30     19s] LayerId::5 widthSet size::1
+[11/23 01:50:30     19s] LayerId::6 widthSet size::1
+[11/23 01:50:30     19s] LayerId::7 widthSet size::1
+[11/23 01:50:30     19s] eee: pegSigSF::1.070000
+[11/23 01:50:30     19s] Updating RC grid for preRoute extraction ...
+[11/23 01:50:30     19s] Initializing multi-corner resistance tables ...
+[11/23 01:50:30     19s] eee: l::1 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] eee: l::2 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] eee: l::3 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] eee: l::4 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] eee: l::5 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] eee: l::6 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] eee: l::7 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[11/23 01:50:30     19s] {RT typ 0 7 7 {6 0} 1}
+[11/23 01:50:30     19s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 wcR=0.533800 newSi=0.000000 wHLS=1.334500 siPrev=0 viaL=0.000000
+[11/23 01:50:30     19s] *Info: initialize multi-corner CTS.
+[11/23 01:50:30     19s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=948.3M, current mem=725.7M)
+[11/23 01:50:30     19s] Reading timing constraints file '/home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/statistics_unit.sdc' ...
+[11/23 01:50:30     19s] Current (total cpu=0:00:19.3, real=0:00:21.0, peak res=964.1M, current mem=964.1M)
+[11/23 01:50:30     19s] INFO (CTE): Constraints read successfully.
+[11/23 01:50:30     19s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=981.6M, current mem=981.6M)
+[11/23 01:50:30     19s] Current (total cpu=0:00:19.4, real=0:00:21.0, peak res=981.6M, current mem=981.6M)
+[11/23 01:50:30     19s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[11/23 01:50:30     19s] Summary for sequential cells identification: 
+[11/23 01:50:30     19s]   Identified SBFF number: 3
+[11/23 01:50:30     19s]   Identified MBFF number: 0
+[11/23 01:50:30     19s]   Identified SB Latch number: 0
+[11/23 01:50:30     19s]   Identified MB Latch number: 0
+[11/23 01:50:30     19s]   Not identified SBFF number: 0
+[11/23 01:50:30     19s]   Not identified MBFF number: 0
+[11/23 01:50:30     19s]   Not identified SB Latch number: 0
+[11/23 01:50:30     19s]   Not identified MB Latch number: 0
+[11/23 01:50:30     19s]   Number of sequential cells which are not FFs: 7
+[11/23 01:50:30     19s] Total number of combinational cells: 62
+[11/23 01:50:30     19s] Total number of sequential cells: 10
+[11/23 01:50:30     19s] Total number of tristate cells: 6
+[11/23 01:50:30     19s] Total number of level shifter cells: 0
+[11/23 01:50:30     19s] Total number of power gating cells: 0
+[11/23 01:50:30     19s] Total number of isolation cells: 0
+[11/23 01:50:30     19s] Total number of power switch cells: 0
+[11/23 01:50:30     19s] Total number of pulse generator cells: 0
+[11/23 01:50:30     19s] Total number of always on buffers: 0
+[11/23 01:50:30     19s] Total number of retention cells: [11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+0
+[11/23 01:50:30     19s] List of usable buffers: sg13g2_buf_1 sg13g2_buf_16 sg13g2_buf_2 sg13g2_buf_4 sg13g2_buf_8
+[11/23 01:50:30     19s] Total number of usable buffers: 5
+[11/23 01:50:30     19s] List of unusable buffers:
+[11/23 01:50:30     19s] Total number of unusable buffers: 0
+[11/23 01:50:30     19s] List of usable inverters: sg13g2_inv_1 sg13g2_inv_16 sg13g2_inv_2 sg13g2_inv_4 sg13g2_inv_8
+[11/23 01:50:30     19s] Total number of usable inverters: 5
+[11/23 01:50:30     19s] List of unusable inverters:
+[11/23 01:50:30     19s] Total number of unusable inverters: 0
+[11/23 01:50:30     19s] List of identified usable delay cells: sg13g2_dlygate4sd2_1 sg13g2_dlygate4sd1_1 sg13g2_dlygate4sd3_1
+[11/23 01:50:30     19s] Total number of identified usable delay cells: 3
+[11/23 01:50:30     19s] List of identified unusable delay cells:
+[11/23 01:50:30     19s] Total number of identified unusable delay cells: 0
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] TimeStamp Deleting Cell Server Begin ...
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] TimeStamp Deleting Cell Server End ...
+[11/23 01:50:30     19s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1002.8M, current mem=1002.8M)
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[11/23 01:50:30     19s] Summary for sequential cells identification: 
+[11/23 01:50:30     19s]   Identified SBFF number: 3
+[11/23 01:50:30     19s]   Identified MBFF number: 0
+[11/23 01:50:30     19s]   Identified SB Latch number: 0
+[11/23 01:50:30     19s]   Identified MB Latch number: 0
+[11/23 01:50:30     19s]   Not identified SBFF number: 0
+[11/23 01:50:30     19s]   Not identified MBFF number: 0
+[11/23 01:50:30     19s]   Not identified SB Latch number: 0
+[11/23 01:50:30     19s]   Not identified MB Latch number: 0
+[11/23 01:50:30     19s]   Number of sequential cells which are not FFs: 7
+[11/23 01:50:30     19s]  Visiting view : typ
+[11/23 01:50:30     19s]    : PowerDomain = none : Weighted F : unweighted  = 25.20 (1.000) with rcCorner = 0
+[11/23 01:50:30     19s]    : PowerDomain = none : Weighted F : unweighted  = 23.30 (1.000) with rcCorner = -1
+[11/23 01:50:30     19s]  Visiting view : typ
+[11/23 01:50:30     19s]    : PowerDomain = none : Weighted F : unweighted  = 25.20 (1.000) with rcCorner = 0
+[11/23 01:50:30     19s]    : PowerDomain = none : Weighted F : unweighted  = 23.30 (1.000) with rcCorner = -1
+[11/23 01:50:30     19s] TLC MultiMap info (StdDelay):
+[11/23 01:50:30     19s]   : typ + typ + 1 + no RcCorner := 23.3ps
+[11/23 01:50:30     19s]   : typ + typ + 1 + typ := 25.2ps
+[11/23 01:50:30     19s]  Setting StdDelay to: 25.2ps
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[11/23 01:50:30     19s] @file 12:
+[11/23 01:50:30     19s] @file 13: # 4
+[11/23 01:50:30     19s] @file 14: # source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_4.tcl
+[11/23 01:50:30     19s] @file 15:
+[11/23 01:50:30     19s] @file 16: # 5
+[11/23 01:50:30     19s] @file 17: source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_5.tcl
+[11/23 01:50:30     19s] #@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/floorplan/statistic_unit_floorplan_5.tcl (pre)
+[11/23 01:50:30     19s] @@file 1: read_floorplan $::env(ENV_DESIGN_DIR)/floorplan/statistics_unit_floorplan_4.fp
+[11/23 01:50:30     19s] Reading floorplan file - /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/floorplan/statistics_unit_floorplan_4.fp (mem = 1145.8M).
+[11/23 01:50:30     19s] #% Begin Load floorplan data ... (date=11/23 01:50:30, mem=1003.5M)
+[11/23 01:50:30     19s] *info: reset 957 existing net BottomPreferredLayer and AvoidDetour
+[11/23 01:50:30     19s] Deleting old partition specification.
+[11/23 01:50:30     19s] Set FPlanBox to (0 0 200160 201180)
+[11/23 01:50:30     19s] Adjust TopMetal1 preferred direction offset from 1.64 to 0.
+[11/23 01:50:30     19s] Start create_tracks
+[11/23 01:50:30     19s] Generated pitch 2.52 in TopMetal1 is different from 2.28 defined in technology file in preferred direction.
+[11/23 01:50:30     19s]  ... processed partition successfully.
+[11/23 01:50:30     19s] Reading binary special route file /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/floorplan/statistics_unit_floorplan_4.fp.spr (Created by Innovus v21.14-s109_1 on Mon Nov 23 01:45:52 2026, version: 1)
+[11/23 01:50:30     19s] Convert 0 swires and 0 svias from compressed groups
+[11/23 01:50:30     19s] 18 swires and 20 svias were compressed
+[11/23 01:50:30     19s] 18 swires and 20 svias were decompressed from small or sparse groups
+[11/23 01:50:30     19s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1004.3M, current mem=1004.3M)
+[11/23 01:50:30     19s] Extracting standard cell pins and blockage ...... 
+[11/23 01:50:30     19s] **WARN: (IMPTR-2104):	Layer M6: Pitch=2280 is less than min width=1640 + min spacing=1640.
+[11/23 01:50:30     19s] Temporarily expand pitch on layer M6 from 2280 to 4560 (2x).
+[11/23 01:50:30     19s] **WARN: (IMPTR-2108):	For layer M6, the gaps of 78 out of 78 tracks are narrower than 3.280um (space 1.640 + width 1.640).
+[11/23 01:50:30     19s] Type 'man IMPTR-2108' for more detail.
+[11/23 01:50:30     19s]  As a result, your trialRoute congestion could be incorrect.
+[11/23 01:50:30     19s] Pin and blockage extraction finished
+[11/23 01:50:30     19s] Delete all existing relative floorplan constraints.
+[11/23 01:50:30     19s] #% End Load floorplan data ... (date=11/23 01:50:30, total cpu=0:00:00.0, real=0:00:00.0, peak res=1004.8M, current mem=1004.8M)
+[11/23 01:50:30     19s] @file 2: #=============================================================
+[11/23 01:50:30     19s] @file 3: # Reproduce core geometry
+[11/23 01:50:30     19s] @file 4: #=============================================================
+[11/23 01:50:30     19s] @@file 5: update_floorplan \
+[11/23 01:50:30     19s]     -core_to_left 13.92 \
+[11/23 01:50:30     19s]     -core_to_bottom 12.60 \
+[11/23 01:50:30     19s]     -core_to_right 13.92 \
+[11/23 01:50:30     19s]     -core_to_top 12.60
+[11/23 01:50:30     19s] @file 10:
+[11/23 01:50:30     19s] @file 11: #=============================================================
+[11/23 01:50:30     19s] @file 12: # One central pair of vertical VDD/VSS stripes
+[11/23 01:50:30     19s] @file 13: #=============================================================
+[11/23 01:50:30     19s] @@file 14: set_db add_stripes_ignore_block_check false
+[11/23 01:50:30     19s] When breaking rings, the power planner will consider the existence of blocks.
+[11/23 01:50:30     19s] @@file 15: set_db add_stripes_break_at none
+[11/23 01:50:30     19s] @@file 16: set_db add_stripes_route_over_rows_only false
+[11/23 01:50:30     19s] @@file 17: set_db add_stripes_rows_without_stripes_only false
+[11/23 01:50:30     19s] Stripes will not be created over regions without power planning wires.
+[11/23 01:50:30     19s] @@file 18: set_db add_stripes_extend_to_closest_target none
+[11/23 01:50:30     19s] Stripes will not extend to closest target.
+[11/23 01:50:30     19s] @@file 19: set_db add_stripes_stop_at_last_wire_for_area false
+[11/23 01:50:30     19s] Stripes will stop at the boundary of the specified area.
+[11/23 01:50:30     19s] @@file 20: set_db add_stripes_partial_set_through_domain false
+[11/23 01:50:30     19s] The entire stripe set will break at the domain if one of the nets is not in the domain.
+[11/23 01:50:30     19s] @@file 21: set_db add_stripes_ignore_non_default_domains false
+[11/23 01:50:30     19s] add_stripes will break automatically at non-default domains when generating global stripes over the core area or default domain.
+[11/23 01:50:30     19s] @@file 22: set_db add_stripes_trim_antenna_back_to_shape none
+[11/23 01:50:30     19s] The power planner will set stripe antenna targets to none (no trimming allowed).
+[11/23 01:50:30     19s] @@file 23: set_db add_stripes_spacing_type edge_to_edge
+[11/23 01:50:30     19s] @@file 24: set_db add_stripes_spacing_from_block 0
+[11/23 01:50:30     19s] Offset for stripe breaking is set to 0.
+[11/23 01:50:30     19s] @@file 25: set_db add_stripes_stripe_min_length stripe_width
+[11/23 01:50:30     19s] @@file 26: set_db add_stripes_stacked_via_top_layer TopMetal2
+[11/23 01:50:30     19s] @@file 27: set_db add_stripes_stacked_via_bottom_layer Metal1
+[11/23 01:50:30     19s] @@file 28: set_db add_stripes_via_using_exact_crossover_size false
+[11/23 01:50:30     19s] @@file 29: set_db add_stripes_split_vias false
+[11/23 01:50:30     19s] @@file 30: set_db add_stripes_orthogonal_only true
+[11/23 01:50:30     19s] @@file 31: set_db add_stripes_allow_jog { padcore_ring block_ring }
+[11/23 01:50:30     19s] add_stripes will allow jog to connect padcore ring and block ring.
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] @@file 32: set_db add_stripes_skip_via_on_pin { standardcell }
+[11/23 01:50:30     19s] @@file 33: set_db add_stripes_skip_via_on_wire_shape { noshape }
+[11/23 01:50:30     19s] @file 34:
+[11/23 01:50:30     19s] @@file 35: add_stripes -nets {VDD VSS} -layer TopMetal2 -direction vertical \
+[11/23 01:50:30     19s]     -width 4 -spacing 2 -number_of_sets 1 -start_from left \
+[11/23 01:50:30     19s]     -start_offset 81.16 -stop_offset 81.16 \
+[11/23 01:50:30     19s]     -switch_layer_over_obs false -max_same_layer_jog_length 2 \
+[11/23 01:50:30     19s]     -pad_core_ring_top_layer_limit TopMetal2 \
+[11/23 01:50:30     19s]     -pad_core_ring_bottom_layer_limit Metal1 \
+[11/23 01:50:30     19s]     -block_ring_top_layer_limit TopMetal2 \
+[11/23 01:50:30     19s]     -block_ring_bottom_layer_limit Metal1 \
+[11/23 01:50:30     19s]     -use_wire_group 0 -snap_wire_center_to_grid none
+[11/23 01:50:30     19s] #% Begin add_stripes (date=11/23 01:50:30, mem=1004.9M)
+[11/23 01:50:30     19s] set_db add_stripes_compress_pg true is set by default for compressed DB.
+[11/23 01:50:30     19s] set_db add_stripes_use_fgc 1 is set by default for add_stripes_compress_pg true.
+[11/23 01:50:30     19s] setAddStripeMode -use_exact_spacing true is set by default via -use_fgc true for setAddStripeMode -compress_pg true.
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Initialize fgc environment(mem: 1145.8M) ... [11/23 01:50:30     19s] #create default rule from bind_ndr_rule rule=0x2b1f68a51c90 0x2b1f7f93eaa8
+[11/23 01:50:30     19s] #WARNING (NRDB-407) pitch for LAYER TopMetal1 is defined too small, reset to 2280
+[11/23 01:50:30     19s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+ done(cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1149.8M)
+[11/23 01:50:30     19s] Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1149.8M)
+[11/23 01:50:30     19s] Loading wires (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1149.8M)
+[11/23 01:50:30     19s] Loading via instances (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1149.8M)
+[11/23 01:50:30     19s] Starting stripe generation ...
+[11/23 01:50:30     19s] Non-Default Mode Option Settings :
+[11/23 01:50:30     19s]   -use_exact_spacing  1
+[11/23 01:50:30     19s] Stripe generation is complete.
+[11/23 01:50:30     19s] vias are now being generated.
+[11/23 01:50:30     19s] add_stripes created 2 wires.
+[11/23 01:50:30     19s] ViaGen created 262 vias, deleted 0 via to avoid violation.
+[11/23 01:50:30     19s] +--------+----------------+----------------+
+[11/23 01:50:30     19s] |  Layer |     Created    |     Deleted    |
+[11/23 01:50:30     19s] +--------+----------------+----------------+
+[11/23 01:50:30     19s] |  Via1  |       43       |        0       |
+[11/23 01:50:30     19s] |  Via2  |       43       |        0       |
+[11/23 01:50:30     19s] |  Via3  |       43       |        0       |
+[11/23 01:50:30     19s] |  Via4  |       43       |        0       |
+[11/23 01:50:30     19s] | TopVia1|       43       |        0       |
+[11/23 01:50:30     19s] | TopVia2|       47       |        0       |
+[11/23 01:50:30     19s] |TopMetal2|        2       |       NA       |
+[11/23 01:50:30     19s] +--------+----------------+----------------+
+[11/23 01:50:30     19s] setAddStripeMode -compress_pg is reset to default value: false.
+[11/23 01:50:30     19s] set_db add_stripes_use_exact_spacing is reset to default value: false.
+[11/23 01:50:30     19s] set_db add_stripes_use_fgc is reset to default value: false.
+[11/23 01:50:30     19s] #% End add_stripes (date=11/23 01:50:30, total cpu=0:00:00.1, real=0:00:00.0, peak res=1015.3M, current mem=1015.3M)
+[11/23 01:50:30     19s] @file 44:
+[11/23 01:50:30     19s] @file 45: #=============================================================
+[11/23 01:50:30     19s] @file 46: # Cut peripheral rows
+[11/23 01:50:30     19s] @file 47: #=============================================================
+[11/23 01:50:30     19s] @@file 48: split_row -area 0 0 16 201.18
+[11/23 01:50:30     19s] @@file 49: split_row -area 184.16 0 200.16 201.18
+[11/23 01:50:30     19s] @@file 50: split_row -area 16 0 184.16 18
+[11/23 01:50:30     19s] @@file 51: split_row -area 16 182.18 184.16 201.18
+[11/23 01:50:30     19s] @file 52:
+[11/23 01:50:30     19s] @file 53: #=============================================================
+[11/23 01:50:30     19s] @file 54: # Internal blockages
+[11/23 01:50:30     19s] @file 55: #=============================================================
+[11/23 01:50:30     19s] @@file 56: create_place_blockage -type hard \
+[11/23 01:50:30     19s]     -rects {{40.032 114.673 72.058 148.873}}
+[11/23 01:50:30     19s] @@file 58: create_route_blockage -layers Metal3 \
+[11/23 01:50:30     19s]     -rects {{130.104 54.319 162.130 88.519}}
+[11/23 01:50:30     19s] @file 60:
+[11/23 01:50:30     19s] @file 61: #=============================================================
+[11/23 01:50:30     19s] @file 62: # Recheck floorplan and power network
+[11/23 01:50:30     19s] @file 63: #=============================================================
+[11/23 01:50:30     19s] @file 64: puts "Die:          [get_db current_design .bbox]"
+[11/23 01:50:30     19s] Die:          {0.0 0.0 200.16 201.18}
+[11/23 01:50:30     19s] @file 65: puts "Core:         [get_db current_design .core_bbox]"
+[11/23 01:50:30     19s] Core:         {13.92 12.6 186.24 188.58}
+[11/23 01:50:30     19s] @file 66: puts "Rows:         [llength [get_db rows]]"
+[11/23 01:50:30     19s] Rows:         42
+[11/23 01:50:30     19s] @file 67: puts "I/O ports:    [llength [get_db ports]]"
+[11/23 01:50:30     19s] I/O ports:    142
+[11/23 01:50:30     19s] @file 68: puts "Place blocks: [llength [get_db place_blockages]]"
+[11/23 01:50:30     19s] Place blocks: 1
+[11/23 01:50:30     19s] @file 69: puts "Route blocks: [llength [get_db route_blockages]]"
+[11/23 01:50:30     19s] Route blocks: 1
+[11/23 01:50:30     19s] @@file 70: check_drc -check_only special
+[11/23 01:50:30     19s] #-check_only special                     # enums={all regular special selected_net selected cell default}, default=regular+special, user setting
+[11/23 01:50:30     19s] #-check_same_via_cell true               # bool, default=false, user setting
+[11/23 01:50:30     19s]  *** Starting Verify DRC (MEM: 1151.8) ***
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] ### import design signature (2): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1
+[11/23 01:50:30     19s]   VERIFY DRC ...... Starting Verification
+[11/23 01:50:30     19s]   VERIFY DRC ...... Initializing
+[11/23 01:50:30     19s]   VERIFY DRC ...... Deleting Existing Violations
+[11/23 01:50:30     19s]   VERIFY DRC ...... Creating Sub-Areas
+[11/23 01:50:30     19s]   VERIFY DRC ...... Using new threading
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area: {0.000 0.000 100.640 100.640} 1 of 4
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area: {100.640 0.000 200.160 100.640} 2 of 4
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area: {0.000 100.640 100.640 201.180} 3 of 4
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area: {100.640 100.640 200.160 201.180} 4 of 4
+[11/23 01:50:30     19s]   VERIFY DRC ...... Sub-Area : 4 complete 0 Viols.
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s]   Verification Complete : 0 Viols.
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s]  *** End Verify DRC (CPU: 0:00:00.0  ELAPSED TIME: 0.00  MEM: 264.1M) ***
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] @@file 71: check_connectivity -nets {VDD VSS} -type special
+[11/23 01:50:30     19s] VERIFY_CONNECTIVITY use new engine.
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] ******** Start: VERIFY CONNECTIVITY ********
+[11/23 01:50:30     19s] Start Time: Mon Nov 23 01:50:30 2026
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Design Name: statistics_unit
+[11/23 01:50:30     19s] Database Units: 1000
+[11/23 01:50:30     19s] Design Boundary: (0.0000, 0.0000) (200.1600, 201.1800)
+[11/23 01:50:30     19s] Error Limit = 1000; Warning Limit = 50
+[11/23 01:50:30     19s] Check specified nets
+[11/23 01:50:30     19s] *** Checking Net VDD
+[11/23 01:50:30     19s] *** Checking Net VSS
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Begin Summary 
+[11/23 01:50:30     19s]   Found no problems or warnings.
+[11/23 01:50:30     19s] End Summary
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] End Time: Mon Nov 23 01:50:30 2026
+[11/23 01:50:30     19s] Time Elapsed: 0:00:00.0
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] ******** End: VERIFY CONNECTIVITY ********
+[11/23 01:50:30     19s]   Verification Complete : 0 Viols.  0 Wrngs.
+[11/23 01:50:30     19s]   (CPU Time: 0:00:00.0  MEM: 0.000M)
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] @@file 72: check_power_vias -nets {VDD VSS} -report ./power_vias_5_reproduced.rpt
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] ******** Start: VERIFY POWER VIA ********
+[11/23 01:50:30     19s] Start Time: Mon Nov 23 01:50:30 2026
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Check specified nets
+[11/23 01:50:30     19s] *** Checking Net VDD
+[11/23 01:50:30     19s] *** Checking Net VSS
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] Begin Summary 
+[11/23 01:50:30     19s]   Found no problems or warnings.
+[11/23 01:50:30     19s] End Summary
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] End Time: Mon Nov 23 01:50:30 2026
+[11/23 01:50:30     19s] ******** End: VERIFY POWER VIA ********
+[11/23 01:50:30     19s]   Verification Complete : 0 Viols.  0 Wrngs.
+[11/23 01:50:30     19s]   (CPU Time: 0:00:00.0  MEM: 0.004M)
+[11/23 01:50:30     19s] 
+[11/23 01:50:30     19s] @@file 73: write_floorplan ../../statistics_unit_floorplan_5_reproduced.fp
+[11/23 01:50:30     19s] Convert 0 swires and 0 svias from compressed groups
+[11/23 01:50:30     19s] @file 74:
+[11/23 01:50:30     19s] @file 75: #=============================================================
+[11/23 01:50:30     19s] @file 76: # Completed ! :3
+[11/23 01:50:30     19s] @file 77: #=============================================================
+[11/23 01:50:30     19s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/floorplan/statistic_unit_floorplan_5.tcl
+[11/23 01:50:30     19s] @file 18:
+[11/23 01:50:30     19s] @file 19: # Open GUI only after floorplan is completed
+[11/23 01:50:30     19s] @@file 20: gui_show
+[11/23 01:50:31     20s] @@file 21: gui_fit
+[11/23 01:50:31     20s] #@ End verbose source: /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl
+[11/23 01:50:31     20s] @innovus 2> set_layer_preference instanceCell -is_visible 1
+[11/23 01:50:36     24s] @innovus 3> set_layer_preference instanceCell -is_selectable 1
+[11/23 01:50:36     24s] @innovus 4> set_layer_preference instanceFunction -is_visible 1
+[11/23 01:50:36     24s] @innovus 5> set_layer_preference instanceFunction -is_selectable 1
+[11/23 01:50:36     24s] @innovus 6> set_layer_preference instanceStatus -is_visible 1
+[11/23 01:50:36     24s] @innovus 7> set_layer_preference instanceStatus -is_selectable 1
+[11/23 01:50:36     25s] @innovus 8> set_layer_preference layerBlk -is_visible 1
+[11/23 01:50:36     25s] @innovus 9> set_layer_preference layerBlk -is_selectable 1
+[11/23 01:50:36     25s] @innovus 10> gui_select -point {0.08500 0.08400}
+[11/23 01:50:38     25s] @innovus 11> write_floorplan ../../data/statistics_unit/floorplan/statistics_unit_floorplan_5.fp
+[11/23 01:51:10     28s] Convert 0 swires and 0 svias from compressed groups
+[11/23 01:51:10     28s] @innovus 12> 
+[11/23 01:51:22     30s] --------------------------------------------------------------------------------
+[11/23 01:51:22     30s] Exiting Innovus on Mon Nov 23 01:51:22 2026
+[11/23 01:51:22     30s]   Total CPU time:     0:00:30
+[11/23 01:51:22     30s]   Total real time:    0:01:14
+[11/23 01:51:22     30s]   Peak memory (main): 1216.10MB
+[11/23 01:51:22     30s] 
+[11/23 01:51:22     30s] 
+[11/23 01:51:22     30s] *** Memory Usage v#1 (Current mem = 1495.250M, initial mem = 376.109M) ***
+[11/23 01:51:22     30s] 
+[11/23 01:51:22     30s] *** Summary of all messages that are not suppressed in this session:
+[11/23 01:51:22     30s] Severity  ID               Count  Summary                                  
+[11/23 01:51:22     30s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/23 01:51:22     30s] WARNING   IMPEXT-2766          7  The sheet resistance for layer %s is not...
+[11/23 01:51:22     30s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[11/23 01:51:22     30s] WARNING   IMPEXT-2776          6  The via resistance between layers %s and...
+[11/23 01:51:22     30s] WARNING   IMPVL-159          156  Pin '%s' of cell '%s' is defined in LEF ...
+[11/23 01:51:22     30s] WARNING   IMPTR-2104           1  Layer %s: Pitch=%d is less than min widt...
+[11/23 01:51:22     30s] WARNING   IMPTR-2108           1  For layer M%d, the gaps of %d out of %d ...
+[11/23 01:51:22     30s] *** Message Summary: 173 warning(s), 0 error(s)
+[11/23 01:51:22     30s] 
+[11/23 01:51:22     30s] --- Ending "Innovus" (totcpu=0:00:30.3, real=0:01:13, mem=1495.2M) ---

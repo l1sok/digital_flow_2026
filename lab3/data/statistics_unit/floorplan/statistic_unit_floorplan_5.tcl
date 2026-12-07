@@ -1,5 +1,4 @@
-read_floorplan $::env(INNOVUS_FP_OUTPUT_DIR)/statistics_unit_floorplan_4.fp
-
+read_floorplan $::env(ENV_DESIGN_DIR)/floorplan/statistics_unit_floorplan_4.fp
 #=============================================================
 # Reproduce core geometry
 #=============================================================
@@ -48,7 +47,7 @@ add_stripes -nets {VDD VSS} -layer TopMetal2 -direction vertical \
 #=============================================================
 split_row -area 0 0 16 201.18
 split_row -area 184.16 0 200.16 201.18
-split_row -area 18 0 184.16 18
+split_row -area 16 0 184.16 18
 split_row -area 16 182.18 184.16 201.18
 
 #=============================================================

@@ -1,0 +1,82 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Nov-30 19:06:36 (2026-Nov-30 16:06:36 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: statistics_unit
+*
+*	Liberty Libraries used: 
+*	        typ: /home/e.radionova/Desktop/digital_flow_2026/lab4/../PDK//IHP_Open_PDK/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+*
+*	Power Domain used: 
+*
+*       Power View : typ
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: N.A.
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile ./reports/R.prePlace/report_power.rep
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.74248982 	   87.5566%
+Total Switching Power:       0.10536621 	   12.4251%
+Total Leakage Power:         0.00015510 	    0.0183%
+Total Power:                 0.84801113 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.6236     0.03613   8.431e-05      0.6598       77.81 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                     0.1189     0.06923    7.08e-05      0.1882       22.19 
+Clock (Combinational)                  0           0           0           0           0 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                             0.7425      0.1054   0.0001551       0.848         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Default                   1.2     0.7425      0.1054   0.0001551       0.848         100 
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:      core_count_ff_reg[8] (sg13g2_dfrbp_1):         0.006114 
+*                Highest Leakage Power:         data_in_ff_reg[0] (sg13g2_sdfbbp_1):        8.253e-07 
+*          Total Cap:      5.03649e-12 F
+*          Total instances in design:   727
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

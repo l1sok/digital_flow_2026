@@ -17,7 +17,7 @@ edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -l
 edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -layer 3 -spread_type start -spacing 0.48 -start 89.76 0.0 -pin valid_in
 
 # --- Left edge: data_in ----------------------------
-edit_pin -pin_width 0.16 -pin_depth 0.565 -fix_overlap 1 -unit micron -spread_direction clockwise -side Left -layer 3 -spread_type start -spacing 0.42 -start 0.0 93.66 \
+edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Left -layer 3 -spread_type start -spacing 0.48 -start 0.0 93.66 \
     -pin {{data_in[0]} {data_in[1]} {data_in[2]} {data_in[3]} \
           {data_in[4]} {data_in[5]} {data_in[6]} {data_in[7]} \
           {data_in[8]} {data_in[9]} {data_in[10]} {data_in[11]} \
@@ -31,13 +31,13 @@ edit_pin -pin_width 0.16 -pin_depth 0.565 -fix_overlap 1 -unit micron -spread_di
 # --- Right edge ---------------------------------
 
 # count[9:0]
-edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.42 -start 200.16 154.56 \
+edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.48 -start 200.16 154.56 \
     -pin {{count[0]} {count[1]} {count[2]} {count[3]} \
           {count[4]} {count[5]} {count[6]} {count[7]} \
           {count[8]} {count[9]}}
 
 # max[31:0]
-edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.42 -start 200.16 129.78 \
+edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.48 -start 200.16 129.78 \
     -pin {{max[0]} {max[1]} {max[2]} {max[3]} \
           {max[4]} {max[5]} {max[6]} {max[7]} \
           {max[8]} {max[9]} {max[10]} {max[11]} \
@@ -48,7 +48,7 @@ edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_dir
           {max[28]} {max[29]} {max[30]} {max[31]}}
 
 # min[31:0]
-edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.42 -start 200.16 99.96 \
+edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.48 -start 200.16 99.96 \
     -pin {{min[0]} {min[1]} {min[2]} {min[3]} \
           {min[4]} {min[5]} {min[6]} {min[7]} \
           {min[8]} {min[9]} {min[10]} {min[11]} \
@@ -60,7 +60,7 @@ edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_dir
 
 # sum[31:0]
 edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 \
-    -spread_type start -spacing 0.42 -start 200.16 69.72 \
+    -spread_type start -spacing 0.48 -start 200.16 69.72 \
     -pin {{sum[0]} {sum[1]} {sum[2]} {sum[3]} \
           {sum[4]} {sum[5]} {sum[6]} {sum[7]} \
           {sum[8]} {sum[9]} {sum[10]} {sum[11]} \

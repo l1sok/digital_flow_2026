@@ -1,0 +1,73 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Mon Nov 23 04:18:30 2026                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 23.10-p003_1 NR240109-1512/23_10-UB (database version 18.20.618) {superthreading v2.20}
+#@(#)CDS: AAE 23.10-p002 (64bit) 02/01/2024 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 23.10-p003_1 () Dec  5 2023 19:42:23 ( )
+#@(#)CDS: SYNTECH 23.10-p002_1 () Nov 29 2023 02:17:21 ( )
+#@(#)CDS: CPE v23.10-p004
+#@(#)CDS: IQuantus/TQuantus 22.1.1-s215 (64bit) Mon Nov 20 10:05:08 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+
+#@ source /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl
+#@ Begin verbose source (pre): source /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl
+read_db $::env(ENV_DB) 
+gui_show
+gui_fit
+#@ End verbose source: /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl
+get_db insts FE_ECOC0_FE_DBTN2_n_3
+set eco_tag resize_buf2_01
+set eco_report_dir ./reports/ECO.${eco_tag}
+file mkdir $eco_report_dir
+set eco_start {data_in_ff_reg[0]/CLK}
+set eco_end {core_sum_ff_reg[13]/D}
+set_db extract_rc_engine post_route
+set_db extract_rc_effort_level low
+reset_parasitics
+extract_rc
+report_timing \
+    -from $eco_start -to $eco_end \
+    -view typ -late -path_type full_clock \
+    > ${eco_report_dir}/before_resize.rpt
+delete_filler -prefix FILLER
+set_db eco_honor_dont_touch true
+set_db eco_honor_dont_use true
+set_db eco_honor_fixed_status true
+set_db eco_honor_fixed_wires true
+set_db eco_check_logical_equivalence true
+set_db eco_inherit_net_attribute true
+set_db eco_refine_place false
+set_db eco_update_timing false
+eco_update_cell \
+    -insts FE_ECOC0_FE_DBTN2_n_3 \
+    -cells sg13g2_buf_2
+place_detail -eco true
+check_place
+route_eco
+add_fillers \
+    -base_cells $::env(ENV_FILLER_CELLS) \
+    -prefix FILLER
+check_place
+check_connectivity -type all \
+    -out_file ${eco_report_dir}/connectivity.rpt
+check_drc -check_only all \
+    -out_file ${eco_report_dir}/drc.rpt
+reset_parasitics
+extract_rc
+time_design -post_route -report_only -expanded_views \
+    -report_dir $eco_report_dir \
+    -report_prefix setup
+time_design -post_route -report_only -expanded_views -hold \
+    -report_dir $eco_report_dir \
+    -report_prefix hold
+report_timing \
+    -from $eco_start -to $eco_end \
+    -view typ -late -path_type full_clock \
+    > ${eco_report_dir}/after_resize.rpt
+set_db eco_refine_place true
+set_db eco_update_timing true
+write_db ./db/DB.statistics_unit.ECO.resize_buf2_01.enc

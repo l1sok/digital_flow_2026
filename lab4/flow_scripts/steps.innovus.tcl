@@ -64,6 +64,8 @@ proc user_route {args} \
 
     route_design -global_detail
     add_fillers -base_cells $::env(ENV_FILLER_CELLS) -prefix FILLER 
+    global_net
+    route_eco
 
     # ------------------
     # reports

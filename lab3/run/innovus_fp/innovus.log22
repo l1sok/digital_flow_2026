@@ -1,0 +1,732 @@
+
+Cadence Innovus(TM) Implementation System.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.14-s109_1, built Wed Jun 29 09:53:08 PDT 2022
+Options:	-no_gui -stylus -files /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl 
+Date:		Mon Nov 23 01:44:42 2026
+Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+OS:		CentOS Linux release 7.9.2009 (Core)
+
+License:
+		[01:44:42.409467] Configured Lic search path (21.01-s002): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+
+		invs	Innovus Implementation System	21.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+Create and set the environment variable TMPDIR to /tmp/innovus_temp_5136_miet-cad-edu_e.radionova_3ykAZE.
+
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+
+**INFO:  MMMC transition support version v31-84 
+
+#@ Processing -files option
+@innovus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl
+#@ Begin verbose source (pre): source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl
+@file 1: #  ___       _ _   
+@file 2: # |_ _|_ __ (_) |_ 
+@file 3: #  | || '_ \| | __|
+@file 4: #  | || | | | | |_ 
+@file 5: # |___|_| |_|_|\__|
+@file 6:
+@file 7: # Load procedures
+@file 8: source $::env(FLOW_DIR)/steps.innovus.tcl
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/steps.innovus.tcl (pre)
+@file 1: proc user_init_design {} \
+{
+    # ------------------
+    # Init design
+    # ------------------
+    if {[info exists ::env(TECH_SIZE)] && $::env(TECH_SIZE) ne ""} {
+        set_db design_process_node $::env(TECH_SIZE)
+    }
+
+    set_db init_netlist_files  $::env(ENV_NETLIST)
+    set_db init_lef_files      $::env(ENV_LEF_FILES)
+    set_db init_power_nets     $::env(ENV_POWER_NETS)
+    set_db init_ground_nets    $::env(ENV_GROUND_NETS)
+    set_db init_mmmc_files     $::env(ENV_MMMC)
+
+    read_mmmc     $::env(ENV_MMMC)
+    read_physical -lef $::env(ENV_LEF_FILES)
+
+    read_netlist  $::env(ENV_NETLIST) -top $::env(ENV_DESIGN)
+    init_design
+
+
+}
+@file 24:
+@file 25: proc user_read_floorplan {} {
+    # ----------------------------------------------------------
+    # Floorplan file Ã¡Ã¥Ã°Â¸Ã¬ Ã¨Ã§ ENV_FLOORPLAN_FILE (Ã±Ã¬. Makefile)
+    # ENV_INNOVUS_FP Â Ã½Ã²Ã® Ã¨Ã¬Ã¿ Ã§Ã Ã¯Ã³Ã±ÃªÃ Ã¥Ã¬Ã®Ã© Ã³Ã²Ã¨Ã«Ã¨Ã²Ã», ÃÃ Ã´Ã Ã©Ã« floorplan
+    # ----------------------------------------------------------
+    set fp_file ""
+
+    if {[info exists ::env(ENV_FLOORPLAN_FILE)] && $::env(ENV_FLOORPLAN_FILE) ne ""} {
+        set fp_file $::env(ENV_FLOORPLAN_FILE)
+    }
+
+    if {$fp_file eq ""} {
+        puts "WARN: ENV_FLOORPLAN_FILE is not set, skip read_floorplan"
+        return
+    }
+
+    if {![file exists $fp_file]} {
+        puts "WARN: floorplan file not found: $fp_file"
+        return
+    }
+
+    # ÃÃ¨Ã²Ã Ã¥Ã¬ floorplan
+    read_floorplan $fp_file
+
+    # ÃÃ®Ã¯Ã¨Ã°Ã³Ã¥Ã¬ Ã¨Ã±ÃµÃ®Ã¤Ã­Ã»Ã© .fp Ã¨ Ã¥Ã£Ã® .spr (Ã¥Ã±Ã«Ã¨ Ã¥Ã±Ã²Ã¼) Ã¢ ./in
+    if {![file exists ./in]} {
+        file mkdir ./in
+    }
+
+    file copy -force $fp_file ./in
+    puts "INFO: copied floorplan  -> ./in/[file tail $fp_file]"
+
+    set spr_file "${fp_file}.spr"
+    if {[file exists $spr_file]} {
+        file copy -force $spr_file ./in
+        puts "INFO: copied floorplan  -> ./in/[file tail $spr_file]"
+    }
+}
+@file 63:
+@file 64:
+@file 65: proc global_net {} \
+{
+    connect_global_net VDD -type pg_pin -pin_base_name VDD -inst_base_name *
+    connect_global_net VSS -type pg_pin -pin_base_name VSS -inst_base_name *
+    #connect_global_net VSS -type pg_pin -pin_base_name gnd -inst_base_name *
+}
+@file 71:
+@file 72:
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/steps.innovus.tcl
+@file 9:
+@file 10: # Initialize design
+@file 11: user_init_design
+##  Process: 130           (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/mmmc.view (pre)
+@file 1:
+@file 2: # ################
+@file 3: # TYP
+@file 4: # ################
+@file 5: set lib_list_typ {}
+@file 6:
+@file 7: lappend lib_list_typ  " $::env(PDK_DIR)/IHP_Open_PDK/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib"
+@file 8:
+@@file 9: create_rc_corner -name typ -temperature {25} -pre_route_res {1} -pre_route_cap {1} -pre_route_clock_res {0} -pre_route_clock_cap {0} -post_route_res {1} -post_route_cap {1} -post_route_cross_cap {1} -post_route_clock_res {0} -post_route_clock_cap {0}
+@@file 10: create_library_set -name typ -timing $lib_list_typ
+@@file 11: create_opcond -name typ -process {1} -voltage {1.20} -temperature {25}
+@@file 12: create_timing_condition -name typ -opcond {typ} -library_sets {typ}
+@@file 13: create_delay_corner -name typ -timing_condition {typ} -rc_corner {typ}
+@file 14:
+@file 15:
+@file 16: # ################
+@file 17: # MAX
+@file 18: # ################
+@file 19: # set lib_list_max {}
+@file 20:
+@file 21: # lappend lib_list_max  <PLACEHOLDER>
+@file 22:
+@file 23: # create_rc_corner <PLACEHOLDER>
+@file 24: # create_library_set <PLACEHOLDER>
+@file 25: # create_opcond <PLACEHOLDER>
+@file 26: # create_timing_condition <PLACEHOLDER>
+@file 27: # create_delay_corner <PLACEHOLDER>
+@file 28:
+@file 29: # ################
+@file 30: # FINAL 
+@file 31: # ################
+@file 32:
+@@file 33: create_constraint_mode -name func -sdc_files "$::env(ENV_DESIGN_DIR)/$::env(ENV_DESIGN).sdc"
+@@file 34: create_analysis_view -name typ -constraint_mode {func} -delay_corner {typ}
+@@file 35: set_analysis_view -setup {typ} -hold {typ}
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/mmmc.view
+Reading typ timing library '/home/e.radionova/Desktop/digital_flow_2026/PDK/IHP_Open_PDK/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib' ...
+Read 78 cells in library 'sg13g2_stdcell_typ_1p20V_25C' 
+
+Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab3/../PDK//IHP_Open_PDK/sg13g2_stdcell/lef/sg13g2_tech.lef ...
+
+Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab3/../PDK//IHP_Open_PDK/sg13g2_stdcell/lef/sg13g2_stdcell.lef ...
+Set DBUPerIGU to M1 pitch 480.
+**WARN: (IMPLF-200):	Pin 'A' in macro 'sg13g2_antennanp' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+Type 'man IMPLF-200' for more detail.
+
+viaInitial starts at Mon Nov 23 01:45:00 2026
+viaInitial ends at Mon Nov 23 01:45:00 2026
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+#% Begin Load netlist data ... (date=11/23 01:45:00, mem=680.9M)
+*** Begin netlist parsing (mem=809.9M) ***
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_xor2_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_xor2_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_xnor2_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_xnor2_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_tielo' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_tielo' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_tiehi' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_tiehi' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_slgcp_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_slgcp_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_sighold' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_sighold' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_sdfbbp_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_sdfbbp_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or4_2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or4_2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or4_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or4_1' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or3_2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or3_2' is defined in LEF but not in the timing library.
+Type 'man IMPVL-159' for more detail.
+**WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Created 78 new cells from 1 timing libraries.
+Reading netlist ...
+Backslashed names will retain backslash and a trailing blank character.
+Reading verilog netlist '/home/e.radionova/Desktop/digital_flow_2026/lab3/run/genus/outputs/syn_opt/statistics_unit.v'
+
+*** Memory Usage v#1 (Current mem = 812.883M, initial mem = 376.109M) ***
+*** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=812.9M) ***
+#% End Load netlist data ... (date=11/23 01:45:00, total cpu=0:00:00.0, real=0:00:00.0, peak res=685.5M, current mem=685.5M)
+Set top cell to statistics_unit.
+Hooked 78 DB cells to tlib cells.
+Starting recursive module instantiation check.
+No recursion found.
+Building hierarchical netlist for Cell statistics_unit ...
+*** Netlist is unique.
+** info: there are 79 modules.
+** info: there are 779 stdCell insts.
+
+*** Memory Usage v#1 (Current mem = 870.355M, initial mem = 376.109M) ***
+Adjust TopMetal1 preferred direction offset from 1.64 to 0.
+Start create_tracks
+Generated pitch 2.52 in TopMetal1 is different from 2.28 defined in technology file in preferred direction.
+Extraction setup Started 
+Initializing multi-corner RC extraction with 1 active RC Corners ...
+**WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+Type 'man IMPEXT-2773' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2776):	The via resistance between layers M6 and M7 is not defined in the capacitance table file. The via resistance of 2.2 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+Type 'man IMPEXT-2776' for more detail.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.135 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.021 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+**WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.0145 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+Summary of Active RC-Corners : 
+ 
+ Analysis View: typ
+    RC-Corner Name        : typ
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PreRoute Res Factor         : 1
+    RC-Corner PreRoute Cap Factor         : 1
+    RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+    RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+    RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+    RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+    RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+    RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+    RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+    RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+Updating RC grid for preRoute extraction ...
+Initializing multi-corner resistance tables ...
+*Info: initialize multi-corner CTS.
+Reading timing constraints file '/home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/statistics_unit.sdc' ...
+Current (total cpu=0:00:19.0, real=0:00:19.0, peak res=967.8M, current mem=967.8M)
+INFO (CTE): Constraints read successfully.
+Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=985.5M, current mem=985.5M)
+Current (total cpu=0:00:19.1, real=0:00:19.0, peak res=985.5M, current mem=985.5M)
+Total number of combinational cells: 62
+Total number of sequential cells: 10
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+List of usable buffers: sg13g2_buf_1 sg13g2_buf_16 sg13g2_buf_2 sg13g2_buf_4 sg13g2_buf_8
+Total number of usable buffers: 5
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: sg13g2_inv_1 sg13g2_inv_16 sg13g2_inv_2 sg13g2_inv_4 sg13g2_inv_8
+Total number of usable inverters: 5
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells: sg13g2_dlygate4sd2_1 sg13g2_dlygate4sd1_1 sg13g2_dlygate4sd3_1
+Total number of identified usable delay cells: 3
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+@file 12:
+@file 13: # 4
+@file 14: source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_4.tcl
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl (pre)
+@file 1: #=============================================================
+@file 2: # Reproduce die/core geometry
+@file 3: #=============================================================
+@@file 4: create_floorplan -site CoreSite -die_size 200.16 201.18 20.16 20.16 20.16 20.16
+Adjust TopMetal1 preferred direction offset from 1.64 to 0.
+Start create_tracks
+Generated pitch 2.52 in TopMetal1 is different from 2.28 defined in technology file in preferred direction.
+**WARN: (IMPFP-325):	Floorplan of the design is resized. All current create_floorplan objects are automatically derived based on specified new create_floorplan. This may change blocks, fixed standard cells, existing routes and blockages.
+@file 5:
+@file 6: #=============================================================
+@file 7: # I/O pins
+@file 8: #=============================================================
+@@file 9: set_db assign_pins_edit_in_batch true
+@file 10:
+@file 11: # --- Clock, center of top side.-----------------
+@@file 12: edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Top -layer 3 -spread_type start -spacing 0.48 -start 101.0 0.0 -pin clk
+**WARN: (IMPTR-2104):	Layer M6: Pitch=2280 is less than min width=1640 + min spacing=1640.
+**WARN: (IMPTR-2108):	For layer M6, the gaps of 78 out of 78 tracks are narrower than 3.280um (space 1.640 + width 1.640).
+Type 'man IMPTR-2108' for more detail.
+ As a result, your trialRoute congestion could be incorrect.
+Successfully spread [1] pins.
+editPin : finished (cpu = 0:00:00.1 real = 0:00:00.0, mem = 1160.8M).
+@file 13:
+@file 14: # --- Control inputs, bottom ----------------------
+@@file 15: edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -layer 3 -spread_type start -spacing 0.48 -start 99.84 0.0 -pin rst_n
+Successfully spread [1] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1160.8M).
+@@file 16: edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -layer 3 -spread_type start -spacing 0.48 -start 109.92 0.0 -pin clear
+Successfully spread [1] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1160.8M).
+@@file 17: edit_pin -fix_overlap 1 -unit micron -spread_direction clockwise -side Bottom -layer 3 -spread_type start -spacing 0.48 -start 89.76 0.0 -pin valid_in
+Successfully spread [1] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1160.8M).
+@file 18:
+@file 19: # --- Left edge: data_in ----------------------------
+@@file 20: edit_pin -pin_width 0.20 -pin_depth 0.565 -fix_overlap 1 -unit micron -spread_direction clockwise -side Left -layer 3 -spread_type start -spacing 0.42 -start 0.0 93.66 \
+    -pin {{data_in[0]} {data_in[1]} {data_in[2]} {data_in[3]} \
+          {data_in[4]} {data_in[5]} {data_in[6]} {data_in[7]} \
+          {data_in[8]} {data_in[9]} {data_in[10]} {data_in[11]} \
+          {data_in[12]} {data_in[13]} {data_in[14]} {data_in[15]} \
+          {data_in[16]} {data_in[17]} {data_in[18]} {data_in[19]} \
+          {data_in[20]} {data_in[21]} {data_in[22]} {data_in[23]} \
+          {data_in[24]} {data_in[25]} {data_in[26]} {data_in[27]} \
+          {data_in[28]} {data_in[29]} {data_in[30]} {data_in[31]}}
+**WARN: (IMPPTN-3304):	Pin data_in[0] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[0]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[1] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[1]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[2] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[2]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[3] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[3]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[4] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[4]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[5] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[5]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[6] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[6]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[7] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[7]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[8] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[8]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[9] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[9]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[10] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[10]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[11] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[11]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[12] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[12]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[13] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[13]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[14] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[14]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[15] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[15]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[16] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[16]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[17] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[17]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[18] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[18]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-3304):	Pin data_in[19] has depth 0.56500 which is less than the minimum depth 0.72000 required to meet the min-area rule for layer 3. Change pin width and/or pin depth to meet minimum area rule.
+**WARN: (IMPPTN-1027):	Pin [data_in[19]] has area [0.1130] which is less than the minimum area [0.1440] required on layer [3]. Change pin width or pin depth to meet minimum area rule.
+**WARN: (EMS-27):	Message (IMPPTN-3304) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+**WARN: (EMS-27):	Message (IMPPTN-1027) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+Successfully spread [32] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1161.8M).
+@file 29:
+@file 30:
+@file 31: # --- Right edge ---------------------------------
+@file 32:
+@file 33: # count[9:0]
+@@file 34: edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.42 -start 200.16 154.56 \
+    -pin {{count[0]} {count[1]} {count[2]} {count[3]} \
+          {count[4]} {count[5]} {count[6]} {count[7]} \
+          {count[8]} {count[9]}}
+Successfully spread [10] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1161.8M).
+@file 38:
+@file 39: # max[31:0]
+@@file 40: edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.42 -start 200.16 129.78 \
+    -pin {{max[0]} {max[1]} {max[2]} {max[3]} \
+          {max[4]} {max[5]} {max[6]} {max[7]} \
+          {max[8]} {max[9]} {max[10]} {max[11]} \
+          {max[12]} {max[13]} {max[14]} {max[15]} \
+          {max[16]} {max[17]} {max[18]} {max[19]} \
+          {max[20]} {max[21]} {max[22]} {max[23]} \
+          {max[24]} {max[25]} {max[26]} {max[27]} \
+          {max[28]} {max[29]} {max[30]} {max[31]}}
+Successfully spread [32] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1161.8M).
+@file 49:
+@file 50: # min[31:0]
+@@file 51: edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 -spread_type start -spacing 0.42 -start 200.16 99.96 \
+    -pin {{min[0]} {min[1]} {min[2]} {min[3]} \
+          {min[4]} {min[5]} {min[6]} {min[7]} \
+          {min[8]} {min[9]} {min[10]} {min[11]} \
+          {min[12]} {min[13]} {min[14]} {min[15]} \
+          {min[16]} {min[17]} {min[18]} {min[19]} \
+          {min[20]} {min[21]} {min[22]} {min[23]} \
+          {min[24]} {min[25]} {min[26]} {min[27]} \
+          {min[28]} {min[29]} {min[30]} {min[31]}}
+Successfully spread [32] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1161.8M).
+@file 60:
+@file 61: # sum[31:0]
+@@file 62: edit_pin -pin_width 0.20 -pin_depth 0.72 -fix_overlap 1 -unit micron -spread_direction clockwise -side Right -layer 3 \
+    -spread_type start -spacing 0.42 -start 200.16 69.72 \
+    -pin {{sum[0]} {sum[1]} {sum[2]} {sum[3]} \
+          {sum[4]} {sum[5]} {sum[6]} {sum[7]} \
+          {sum[8]} {sum[9]} {sum[10]} {sum[11]} \
+          {sum[12]} {sum[13]} {sum[14]} {sum[15]} \
+          {sum[16]} {sum[17]} {sum[18]} {sum[19]} \
+          {sum[20]} {sum[21]} {sum[22]} {sum[23]} \
+          {sum[24]} {sum[25]} {sum[26]} {sum[27]} \
+          {sum[28]} {sum[29]} {sum[30]} {sum[31]}}
+Successfully spread [32] pins.
+editPin : finished (cpu = 0:00:00.0 real = 0:00:00.0, mem = 1161.8M).
+@file 72:
+@@file 73: set_db assign_pins_edit_in_batch false
+@file 74:
+@file 75: #=============================================================
+@file 76: # Power rings
+@file 77: #=============================================================
+@@file 78: set_db add_rings_target default
+The ring targets are set to core/block ring wires.
+@@file 79: set_db add_rings_extend_over_row 0
+add_rings command will disallow rings to go over rows.
+@@file 80: set_db add_rings_ignore_rows 0
+add_rings command will consider rows while creating rings.
+@@file 81: set_db add_rings_avoid_short 0
+add_rings command will ignore shorts while creating rings.
+@@file 82: set_db add_rings_skip_shared_inner_ring none
+@@file 83: set_db add_rings_stacked_via_top_layer TopMetal2
+@@file 84: set_db add_rings_stacked_via_bottom_layer Metal1
+@@file 85: set_db add_rings_via_using_exact_crossover_size 1
+@@file 86: set_db add_rings_orthogonal_only true
+@@file 87: set_db add_rings_skip_via_on_pin {  standardcell }
+@@file 88: set_db add_rings_skip_via_on_wire_shape {  noshape }
+@@file 89: add_rings -nets {VDD VSS} -type core_rings -follow core \
+    -layer {top TopMetal1 bottom TopMetal1 left TopMetal2 right TopMetal2} \
+    -width {top 4 bottom 4 left 4 right 4} \
+    -spacing {top 2 bottom 2 left 2 right 2} \
+    -offset {top 6 bottom 6 left 6 right 6} \
+    -center 0 -threshold 0 -jog_distance 0 -snap_wire_center_to_grid none
+#% Begin add_rings (date=11/23 01:45:01, mem=1018.1M)
+
+Loading cell geometries (cpu: 0:00:00.0, real: 0:00:00.0, peak mem: 1161.8M)
+Ring generation is complete.
+vias are now being generated.
+add_rings created 8 wires.
+ViaGen created 8 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+|TopMetal1|        4       |       NA       |
+| TopVia2|        8       |        0       |
+|TopMetal2|        4       |       NA       |
++--------+----------------+----------------+
+#% End add_rings (date=11/23 01:45:01, total cpu=0:00:00.0, real=0:00:00.0, peak res=1020.3M, current mem=1020.3M)
+@file 95:
+@file 96:
+@file 97: #=============================================================
+@file 98: # rails and connections from core pins to the rings
+@file 99: #=============================================================
+@@file 100: set_db route_special_via_connect_to_shape { noshape }
+@@file 101: route_special -connect core_pin -layer_change_range { Metal1(1) TopMetal2(7) } \
+    -block_pin_target nearest_target \
+    -core_pin_target first_after_row_end \
+    -allow_jogging 1 \
+    -crossover_via_layer_range { Metal1(1) TopMetal2(7) } \
+    -nets { VDD VSS } \
+    -allow_layer_change 1 \
+    -target_via_layer_range { Metal1(1) TopMetal2(7) }
+#% Begin route_special (date=11/23 01:45:01, mem=1020.4M)
+**WARN: (IMPSR-4058):	Route_special option: blockPinTarget should be used in conjunction with option: -connect blockPin. 
+*** Begin SPECIAL ROUTE on Mon Nov 23 01:45:01 2026 ***
+SPECIAL ROUTE ran on directory: /home/e.radionova/Desktop/digital_flow_2026/lab3/run/innovus_fp
+SPECIAL ROUTE ran on machine: miet-cad-edu (Linux 3.10.0-1160.119.1.el7.x86_64 x86_64 2.45Ghz)
+
+Begin option processing ...
+srouteConnectPowerBump set to false
+routeSelectNet set to "VDD VSS"
+routeSpecial set to true
+srouteBottomLayerLimit set to 1
+srouteBottomTargetLayerLimit set to 1
+srouteConnectBlockPin set to false
+srouteConnectConverterPin set to false
+srouteConnectPadPin set to false
+srouteConnectStripe set to false
+srouteCrossoverViaBottomLayer set to 1
+srouteCrossoverViaTopLayer set to 7
+srouteFollowCorePinEnd set to 3
+srouteFollowPadPin set to false
+srouteJogControl set to "preferWithChanges differentLayer"
+srouteNoViaOnWireShape set to "padring ring stripe blockring blockpin coverpin blockwire corewire followpin iowire"
+sroutePadPinAllPorts set to true
+sroutePreserveExistingRoutes set to true
+srouteRoutePowerBarPortOnBothDir set to true
+srouteStopBlockPin set to "nearestTarget"
+srouteTopLayerLimit set to 7
+srouteTopTargetLayerLimit set to 7
+End option processing: cpu: 0:00:00, real: 0:00:00, peak: 2474.00 megs.
+
+Reading DB technology information...
+Finished reading DB technology information.
+Reading floorplan and netlist information...
+Finished reading floorplan and netlist information.
+Read in 15 layers, 7 routing layers, 1 overlap layer
+Read in 78 macros, 21 used
+Read in 20 components
+  20 core components: 20 unplaced, 0 placed, 0 fixed
+Read in 142 physical pins
+  142 physical pins: 0 unplaced, 142 placed, 0 fixed
+Read in 142 nets
+Read in 2 special nets, 2 routed
+Read in 142 terminals
+2 nets selected.
+
+Begin power routing ...
+**WARN: (IMPSR-1253):	Unable to find any standard cell pin connected to the VDD net.
+ Run the connect_global_net command or change the CPF file to ensure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as 'USE POWER' or 'USE GROUND' for the connection.
+**WARN: (IMPSR-1253):	Unable to find any standard cell pin connected to the VSS net.
+ Run the connect_global_net command or change the CPF file to ensure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as 'USE POWER' or 'USE GROUND' for the connection.
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VDD.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VDD.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VSS.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VSS.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VDD.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VSS.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VDD.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+CPU time for VDD FollowPin 0 seconds
+**WARN: (IMPSR-468):	Cannot find any standard cell pin connected to net VSS.
+Use set_db route_special_core_pin_reference_macro <standard cell> to specify a reference macro for followpin connection, or run connect_global_net command or change CPF file to make sure that the netlist reflects the correct power ground connections. The standard cell pins must be defined as "USE POWER" or "USE GROUND".
+CPU time for VSS FollowPin 0 seconds
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (IMPPP-531):	ViaGen Warning: Due to SPACING rule violation, viaGen fail to generate via on layer TopVia1 at (-100.90, -101.41) (-99.26, -99.77).
+**WARN: (EMS-27):	Message (IMPPP-531) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+  Number of Core ports routed: 86
+  Number of Followpin connections: 43
+End power routing: cpu: 0:00:00, real: 0:00:00, peak: 2480.00 megs.
+
+
+
+ Begin updating DB with routing results ...
+ Updating DB with 142 io pins ...
+ Updating DB with 0 via definition ...Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+
+route_special created 215 wires.
+ViaGen created 516 vias, deleted 0 via to avoid violation.
++--------+----------------+----------------+
+|  Layer |     Created    |     Deleted    |
++--------+----------------+----------------+
+| Metal1 |       129      |       NA       |
+|  Via1  |       86       |        0       |
+| Metal2 |       86       |       NA       |
+|  Via2  |       86       |        0       |
+|  Via3  |       86       |        0       |
+|  Via4  |       86       |        0       |
+| TopVia1|       86       |        0       |
+| TopVia2|       86       |        0       |
++--------+----------------+----------------+
+#% End route_special (date=11/23 01:45:01, total cpu=0:00:00.2, real=0:00:00.0, peak res=1031.1M, current mem=1025.2M)
+@file 109:
+@file 110: #=============================================================
+@file 111: # Recheck floorplan and power network
+@file 112: #=============================================================
+@file 113: puts "Die:     [get_db current_design .bbox]"
+Die:     {0.0 0.0 200.16 201.18}
+@file 114: puts "Core:    [get_db current_design .core_bbox]"
+Core:    {20.16 20.16 180.0 181.02}
+@file 115: puts "Rows:    [llength [get_db rows]]"
+Rows:    42
+@file 116: puts "I/O pins:[llength [get_db ports]]"
+I/O pins:142
+@@file 117: check_drc -check_only special
+#-check_only special                     # enums={all regular special selected_net selected cell default}, default=regular+special, user setting
+#-check_same_via_cell true               # bool, default=false, user setting
+ *** Starting Verify DRC (MEM: 1169.1) ***
+
+  VERIFY DRC ...... Starting Verification
+  VERIFY DRC ...... Initializing
+  VERIFY DRC ...... Deleting Existing Violations
+  VERIFY DRC ...... Creating Sub-Areas
+  VERIFY DRC ...... Using new threading
+
+  Verification Complete : 0 Viols.
+
+ *** End Verify DRC (CPU: 0:00:00.0  ELAPSED TIME: 0.00  MEM: 256.1M) ***
+
+@@file 118: check_connectivity -nets {VDD VSS} -type special
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Mon Nov 23 01:45:01 2026
+
+Design Name: statistics_unit
+Database Units: 1000
+Design Boundary: (0.0000, 0.0000) (200.1600, 201.1800)
+Error Limit = 1000; Warning Limit = 50
+Check specified nets
+*** Checking Net VDD
+*** Checking Net VSS
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov 23 01:45:01 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.000M)
+
+@@file 119: check_power_vias -nets {VDD VSS} -report ./power_vias_4.rpt
+
+******** Start: VERIFY POWER VIA ********
+Start Time: Mon Nov 23 01:45:01 2026
+
+Check specified nets
+*** Checking Net VDD
+*** Checking Net VSS
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Mon Nov 23 01:45:01 2026
+******** End: VERIFY POWER VIA ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.004M)
+
+@file 120:
+@file 121: #=============================================================
+@file 122: # Completed ! :3
+@file 123: #=============================================================
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab3/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl
+@file 15:
+@file 16: # 5
+@file 17: # source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_5.tcl
+@file 18:
+@file 19: # Open GUI only after floorplan is completed
+@@file 20: gui_show
+@@file 21: gui_fit
+#@ End verbose source: /home/e.radionova/Desktop/digital_flow_2026/lab3/flow_scripts/flow.innovus.fp.tcl
+@innovus 2> set_layer_preference instanceCell -is_visible 1
+@innovus 3> set_layer_preference instanceCell -is_selectable 1
+@innovus 4> set_layer_preference instanceFunction -is_visible 1
+@innovus 5> set_layer_preference instanceFunction -is_selectable 1
+@innovus 6> set_layer_preference instanceStatus -is_visible 1
+@innovus 7> set_layer_preference instanceStatus -is_selectable 1
+@innovus 8> set_layer_preference layerBlk -is_visible 1
+@innovus 9> set_layer_preference layerBlk -is_selectable 1
+@innovus 10> gui_select -rect {0.08900 0.06100 0.09100 0.06100}
+@innovus 11> write_floorplan ../../data/statistics_unit/floorplan/statistics_unit_floorplan_4.fp
+@innovus 12> 
+--------------------------------------------------------------------------------
+Exiting Innovus on Mon Nov 23 01:45:57 2026
+  Total CPU time:     0:00:29
+  Total real time:    0:01:16
+  Peak memory (main): 1222.14MB
+
+
+*** Memory Usage v#1 (Current mem = 1503.547M, initial mem = 376.109M) ***
+*** Message Summary: 335 warning(s), 0 error(s)
+
+--- Ending "Innovus" (totcpu=0:00:29.5, real=0:01:15, mem=1503.5M) ---

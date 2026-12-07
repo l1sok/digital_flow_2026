@@ -23,7 +23,7 @@ export INNOVUS_FP_SCRIPT        = $(FLOW_DIR)/flow.innovus.fp.tcl
 # ============================================================
 # Genus Synthesis settings
 # ============================================================
-export GENUS_RUN_DIR            = $(PWD)/run/genus.syn
+export GENUS_RUN_DIR            = $(PWD)/run/genus
 export GENUS_OUTPUT_DIR         = $(GENUS_RUN_DIR)/outputs
 export GENUS_REPORT_DIR         = $(GENUS_RUN_DIR)/reports
 export GENUS_LOG_DIR            = $(GENUS_RUN_DIR)/logs
@@ -48,7 +48,7 @@ export LEC_FILE                 = $(GENUS_OUTPUT_DIR)/rtl2final.lec.do
 # ============================================================
 export TECH_SIZE                = 130
 export ENV_NETLIST              = $(GENUS_OUTPUT_DIR)/syn_opt/$(ENV_DESIGN).v
-export ENV_FLOORPLAN_FILE       = $(ENV_DESIGN_DIR)/floorplan/s13207.fp
+export ENV_FLOORPLAN_FILE       = $(ENV_DESIGN_DIR)/floorplan/statistics_unit_floorplan_5.fp
 export ENV_LEF_FILES            = $(PDK_DIR)/IHP_Open_PDK/sg13g2_stdcell/lef/sg13g2_tech.lef $(PDK_DIR)/IHP_Open_PDK/sg13g2_stdcell/lef/sg13g2_stdcell.lef
 export ENV_POWER_NETS           = VDD
 export ENV_GROUND_NETS          = VSS
@@ -95,7 +95,7 @@ export INNOVUS_IMPL_OPTS        = -stylus
 # ============================================================
 # Innovus Debug
 # ============================================================
-export ENV_DB                   = $(PWD)/run/innovus_impl/db/DB.$(ENV_DESIGN_DIR).Route.enc
+export ENV_DB                   = $(PWD)/run/innovus_impl/db/DB.$(ENV_DESIGN).final.enc
 export ENV_INNOVUS_DEBUG        = innovus
 export INNOVUS_DEBUG_OPTS       = -stylus
 export INNOVUS_DEBUG_SCRIPT     = $(FLOW_DIR)/flow.innovus.debug.tcl

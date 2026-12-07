@@ -1,0 +1,2135 @@
+[11/23 04:18:06      0s] 
+[11/23 04:18:06      0s] Cadence Innovus(TM) Implementation System.
+[11/23 04:18:06      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[11/23 04:18:06      0s] 
+[11/23 04:18:06      0s] Version:	v23.10-p003_1, built Thu Feb 1 13:54:57 PST 2024
+[11/23 04:18:06      0s] Options:	-stylus -files /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl 
+[11/23 04:18:06      0s] Date:		Mon Nov 23 04:18:06 2026
+[11/23 04:18:06      0s] Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+[11/23 04:18:06      0s] OS:		CentOS Linux 7 (Core)
+[11/23 04:18:06      0s] 
+[11/23 04:18:06      0s] License:
+[11/23 04:18:06      0s] 		[04:18:06.357275] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+[11/23 04:18:06      0s] 
+[11/23 04:18:06      0s] 		invs	Innovus Implementation System	23.1	checkout succeeded
+[11/23 04:18:06      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[11/23 04:18:08      3s] {{{ isCertus 0,  isCertusOrDistOptClient = 0, isInnovusCertusClient = 0}}}
+[11/23 04:18:23     34s] 
+[11/23 04:18:23     34s] 
+[11/23 04:18:26     36s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
+[11/23 04:18:29     39s] @(#)CDS: NanoRoute 23.10-p003_1 NR240109-1512/23_10-UB (database version 18.20.618) {superthreading v2.20}
+[11/23 04:18:29     39s] @(#)CDS: AAE 23.10-p002 (64bit) 02/01/2024 (Linux 3.10.0-693.el7.x86_64)
+[11/23 04:18:29     39s] @(#)CDS: CTE 23.10-p003_1 () Dec  5 2023 19:42:23 ( )
+[11/23 04:18:29     39s] @(#)CDS: SYNTECH 23.10-p002_1 () Nov 29 2023 02:17:21 ( )
+[11/23 04:18:29     39s] @(#)CDS: CPE v23.10-p004
+[11/23 04:18:29     39s] @(#)CDS: IQuantus/TQuantus 22.1.1-s215 (64bit) Mon Nov 20 10:05:08 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[11/23 04:18:29     39s] @(#)CDS: OA 22.61-p007 Wed Sep 27 19:40:10 2023
+[11/23 04:18:29     39s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[11/23 04:18:29     39s] @(#)CDS: RCDB 11.15.0
+[11/23 04:18:29     39s] @(#)CDS: STYLUS 23.10-a001_1 (12/04/2023 04:39 PST)
+[11/23 04:18:29     39s] @(#)CDS: IntegrityPlanner-23.10-12651 (23.10) (2023-09-06 08:32:42+0800)
+[11/23 04:18:29     39s] @(#)CDS: SYNTHESIS_ENGINE 23.10-b027
+[11/23 04:18:29     39s] Create and set the environment variable TMPDIR to /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX.
+
+[11/23 04:18:29     39s] Create and set the environment variable TMPDIR to /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX.
+[11/23 04:18:29     39s] 
+[11/23 04:18:29     39s] The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+[11/23 04:18:31     41s] 
+[11/23 04:18:31     41s] **INFO:  MMMC transition support version v31-84 
+[11/23 04:18:31     41s] 
+[11/23 04:18:35     45s] #@ Processing -files option
+[11/23 04:18:35     45s] @innovus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl
+[11/23 04:18:35     45s] #@ Begin verbose source (pre): source /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl
+[11/23 04:18:35     45s] @file 1:
+[11/23 04:18:35     45s] @@file 2: read_db $::env(ENV_DB) 
+[11/23 04:18:35     45s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[11/23 04:18:35     45s] #% Begin load design ... (date=11/23 04:18:35, mem=1488.7M)
+[11/23 04:18:36     46s] Set Default Input Pin Transition as 0.1 ps.
+[11/23 04:18:36     46s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:36     46s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:36     46s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:36     46s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:36     46s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:36     46s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] Set Default Net Delay as 1000 ps.
+[11/23 04:18:37     47s] Set Default Net Load as 0.5 pF. 
+[11/23 04:18:37     47s] Set Default Input Pin Transition as 0.1 ps.
+[11/23 04:18:37     47s] Set Using Default Delay Limit as 1000.
+[11/23 04:18:37     47s] ##  Process: 130           (User Set)               
+[11/23 04:18:37     47s] ##     Node: (not set)                           
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] ##  Check design process and node:  
+[11/23 04:18:37     47s] ##  Design tech node is not set.
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[11/23 04:18:37     47s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[11/23 04:18:37     47s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[11/23 04:18:37     47s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[11/23 04:18:37     47s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] **WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+[11/23 04:18:37     47s] Loading design 'statistics_unit' saved by 'Innovus' '23.10-p003_1' on 'Mon Nov 23 04:11:41 2026'.
+[11/23 04:18:37     47s] Reading typ timing library '/home/e.radionova/Desktop/digital_flow_2026/PDK/IHP_Open_PDK/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib' ...
+[11/23 04:18:37     47s] Read 78 cells in library 'sg13g2_stdcell_typ_1p20V_25C' 
+[11/23 04:18:37     47s] Ending "PreSetAnalysisView" (total cpu=0:00:00.2, real=0:00:00.0, peak res=1529.1M, current mem=1498.5M)
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/libs/lef/sg13g2_tech.lef ...
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/libs/lef/sg13g2_stdcell.lef ...
+[11/23 04:18:37     47s] Set DBUPerIGU to M1 pitch 480.
+[11/23 04:18:37     47s] **WARN: (IMPLF-200):	Pin 'A' in macro 'sg13g2_antennanp' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[11/23 04:18:37     47s] Type 'man IMPLF-200' for more detail.
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] ##  Check design process and node:  
+[11/23 04:18:37     47s] ##  Design tech node is not set.
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] Loading view definition file from /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/viewDefinition.tcl
+[11/23 04:18:37     47s] % Begin Load netlist data ... (date=11/23 04:18:37, mem=1505.4M)
+[11/23 04:18:37     47s] *** Begin netlist parsing (mem=1604.0M) ***
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_xor2_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_xor2_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_xnor2_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_xnor2_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_tielo' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_tielo' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_tiehi' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_tiehi' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_slgcp_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_slgcp_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_sighold' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_sighold' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_sdfbbp_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_sdfbbp_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or4_2' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or4_2' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or4_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or4_1' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'sg13g2_or3_2' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'sg13g2_or3_2' is defined in LEF but not in the timing library.
+[11/23 04:18:37     47s] Type 'man IMPVL-159' for more detail.
+[11/23 04:18:37     47s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[11/23 04:18:37     47s] To increase the message display limit, refer to the product command reference manual.
+[11/23 04:18:37     47s] Created 78 new cells from 1 timing libraries.
+[11/23 04:18:37     47s] Reading netlist ...
+[11/23 04:18:37     47s] Backslashed names will retain backslash and a trailing blank character.
+[11/23 04:18:37     47s] Reading verilogBinary netlist '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.v.bin'
+[11/23 04:18:37     47s] 
+[11/23 04:18:37     47s] *** Memory Usage v#2 (Current mem = 1615.000M, initial mem = 799.633M) ***
+[11/23 04:18:37     47s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1615.0M) ***
+[11/23 04:18:37     47s] % End Load netlist data ... (date=11/23 04:18:37, total cpu=0:00:00.0, real=0:00:00.0, peak res=1509.8M, current mem=1509.8M)
+[11/23 04:18:37     47s] Set top cell to statistics_unit.
+[11/23 04:18:38     48s] Hooked 78 DB cells to tlib cells.
+[11/23 04:18:38     48s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1517.6M, current mem=1517.6M)
+[11/23 04:18:38     48s] Starting recursive module instantiation check.
+[11/23 04:18:38     48s] No recursion found.
+[11/23 04:18:38     48s] Building hierarchical netlist for Cell statistics_unit ...
+[11/23 04:18:38     48s] ***** UseNewTieNetMode *****.
+[11/23 04:18:38     48s] *** Netlist is unique.
+[11/23 04:18:38     48s] Setting Std. cell height to 3780 DBU (smallest netlist inst).
+[11/23 04:18:38     48s] ** info: there are 79 modules.
+[11/23 04:18:38     48s] ** info: there are 732 stdCell insts.
+[11/23 04:18:38     48s] ** info: there are 0 insts with no signal pins.
+[11/23 04:18:38     48s] 
+[11/23 04:18:38     48s] *** Memory Usage v#2 (Current mem = 1671.473M, initial mem = 799.633M) ***
+[11/23 04:18:38     48s] *info: set bottom ioPad orient R0
+[11/23 04:18:38     48s] Adjust TopMetal1 preferred direction offset from 1.64 to 0.
+[11/23 04:18:38     48s] Start create_tracks
+[11/23 04:18:38     48s] Generated pitch 2.52 in TopMetal1 is different from 2.28 defined in technology file in preferred direction.
+[11/23 04:18:38     48s] Loading preference file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/gui.pref.tcl ...
+[11/23 04:18:38     49s] ##  Process: 130           (User Set)               
+[11/23 04:18:38     49s] ##     Node: (not set)                           
+[11/23 04:18:38     49s] 
+[11/23 04:18:38     49s] ##  Check design process and node:  
+[11/23 04:18:38     49s] ##  Design tech node is not set.
+[11/23 04:18:38     49s] 
+[11/23 04:18:38     49s] Applying the recommended capacitance filtering threshold values for 130nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.4.
+[11/23 04:18:38     49s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[11/23 04:18:38     49s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[11/23 04:18:38     49s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'standard'.
+[11/23 04:18:38     49s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode is 'low'.
+[11/23 04:18:38     49s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[11/23 04:18:38     49s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[11/23 04:18:38     49s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[11/23 04:18:38     49s] Change floorplan default-technical-site to 'CoreSite'.
+[11/23 04:18:39     49s] Extraction setup Delayed 
+[11/23 04:18:39     49s] *Info: initialize multi-corner CTS.
+[11/23 04:18:39     49s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1843.4M, current mem=1570.9M)
+[11/23 04:18:39     49s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/23 04:18:39     49s] Summary for sequential cells identification: 
+[11/23 04:18:39     49s]   Identified SBFF number: 3
+[11/23 04:18:39     49s]   Identified MBFF number: 0
+[11/23 04:18:39     49s]   Identified SB Latch number: 5
+[11/23 04:18:39     49s]   Identified MB Latch number: 0
+[11/23 04:18:39     49s]   Not identified SBFF number: 0
+[11/23 04:18:39     49s]   Not identified MBFF number: 0
+[11/23 04:18:39     49s]   Not identified SB Latch number: 0
+[11/23 04:18:39     49s]   Not identified MB Latch number: 0
+[11/23 04:18:39     49s]   Number of sequential cells which are not FFs: 2
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[11/23 04:18:39     49s] Total number of combinational cells: 56
+[11/23 04:18:39     49s] Total number of sequential cells: 10
+[11/23 04:18:39     49s] Total number of tristate cells: 6
+[11/23 04:18:39     49s] Total number of level shifter cells: 0
+[11/23 04:18:39     49s] Total number of power gating cells: 0
+[11/23 04:18:39     49s] Total number of isolation cells: 0
+[11/23 04:18:39     49s] Total number of power switch cells: 0
+[11/23 04:18:39     49s] Total number of pulse generator cells: 0
+[11/23 04:18:39     49s] Total number of always on buffers: 0
+[11/23 04:18:39     49s] Total number of retention cells: 0
+[11/23 04:18:39     49s] Total number of physical cells: 6
+[11/23 04:18:39     49s] List of usable buffers: sg13g2_buf_1 sg13g2_buf_16 sg13g2_buf_2 sg13g2_buf_4 sg13g2_buf_8
+[11/23 04:18:39     49s] Total number of usable buffers: 5
+[11/23 04:18:39     49s] List of unusable buffers:
+[11/23 04:18:39     49s] Total number of unusable buffers: 0
+[11/23 04:18:39     49s] List of usable inverters: sg13g2_inv_1 sg13g2_inv_16 sg13g2_inv_2 sg13g2_inv_4 sg13g2_inv_8
+[11/23 04:18:39     49s] Total number of usable inverters: 5
+[11/23 04:18:39     49s] List of unusable inverters:
+[11/23 04:18:39     49s] Total number of unusable inverters: 0
+[11/23 04:18:39     49s] List of identified usable delay cells: sg13g2_dlygate4sd2_1 sg13g2_dlygate4sd1_1 sg13g2_dlygate4sd3_1
+[11/23 04:18:39     49s] Total number of identified usable delay cells: 3
+[11/23 04:18:39     49s] List of identified unusable delay cells:
+[11/23 04:18:39     49s] Total number of identified unusable delay cells: 0
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Deleting Cell Server Begin ...
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Deleting Cell Server End ...
+[11/23 04:18:39     49s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1851.2M, current mem=1851.2M)
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/23 04:18:39     49s] Summary for sequential cells identification: 
+[11/23 04:18:39     49s]   Identified SBFF number: 3
+[11/23 04:18:39     49s]   Identified MBFF number: 0
+[11/23 04:18:39     49s]   Identified SB Latch number: 5
+[11/23 04:18:39     49s]   Identified MB Latch number: 0
+[11/23 04:18:39     49s]   Not identified SBFF number: 0
+[11/23 04:18:39     49s]   Not identified MBFF number: 0
+[11/23 04:18:39     49s]   Not identified SB Latch number: 0
+[11/23 04:18:39     49s]   Not identified MB Latch number: 0
+[11/23 04:18:39     49s]   Number of sequential cells which are not FFs: 2
+[11/23 04:18:39     49s]  Visiting view : typ
+[11/23 04:18:39     49s]    : PowerDomain = none : Weighted F : unweighted  = 25.20 (1.000) with rcCorner = 0
+[11/23 04:18:39     49s]    : PowerDomain = none : Weighted F : unweighted  = 23.30 (1.000) with rcCorner = -1
+[11/23 04:18:39     49s]  Visiting view : typ
+[11/23 04:18:39     49s]    : PowerDomain = none : Weighted F : unweighted  = 25.20 (1.000) with rcCorner = 0
+[11/23 04:18:39     49s]    : PowerDomain = none : Weighted F : unweighted  = 23.30 (1.000) with rcCorner = -1
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Deleting Cell Server Begin ...
+[11/23 04:18:39     49s] 
+[11/23 04:18:39     49s] TimeStamp Deleting Cell Server End ...
+[11/23 04:18:39     49s] Reading floorplan file - /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.fp.gz (mem = 1966.0M).
+[11/23 04:18:39     49s] % Begin Load floorplan data ... (date=11/23 04:18:39, mem=1852.0M)
+[11/23 04:18:39     49s] *info: reset 910 existing net BottomPreferredLayer and AvoidDetour
+[11/23 04:18:39     49s] Deleting old partition specification.
+[11/23 04:18:39     49s] Set FPlanBox to (0 0 200160 201180)
+[11/23 04:18:39     49s] Adjust TopMetal1 preferred direction offset from 1.64 to 0.
+[11/23 04:18:39     49s] Start create_tracks
+[11/23 04:18:39     49s] Generated pitch 2.52 in TopMetal1 is different from 2.28 defined in technology file in preferred direction.
+[11/23 04:18:39     49s]  ... processed partition successfully.
+[11/23 04:18:39     49s] Reading binary special route file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.fp.spr.gz (Created by Innovus v23.10-p003_1 on Mon Nov 23 04:11:40 2026, version: 1)
+[11/23 04:18:39     49s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1852.9M, current mem=1852.9M)
+[11/23 04:18:39     49s] There are 5 nets with weight being set
+[11/23 04:18:39     49s] There are 5 nets with bottomPreferredRoutingLayer being set
+[11/23 04:18:39     49s] There are 5 nets with avoidDetour being set
+[11/23 04:18:39     49s] Extracting standard cell pins and blockage ...... 
+[11/23 04:18:39     49s] **WARN: (IMPTR-2104):	Layer M6: Pitch=2280 is less than min width=1640 + min spacing=1640.
+[11/23 04:18:39     49s] Temporarily expand pitch on layer M6 from 2280 to 4560 (2x).
+[11/23 04:18:39     49s] **WARN: (IMPTR-2108):	For layer M6, the gaps of 78 out of 78 tracks are narrower than 3.280um (space 1.640 + width 1.640).
+[11/23 04:18:39     49s] Type 'man IMPTR-2108' for more detail.
+[11/23 04:18:39     49s]  As a result, your trialRoute congestion could be incorrect.
+[11/23 04:18:39     49s] Pin and blockage extraction finished
+[11/23 04:18:39     49s] Delete all existing relative floorplan constraints.
+[11/23 04:18:39     49s] % End Load floorplan data ... (date=11/23 04:18:39, total cpu=0:00:00.1, real=0:00:00.0, peak res=1853.2M, current mem=1853.1M)
+[11/23 04:18:39     49s] Reading congestion map file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.route.congmap.gz ...
+[11/23 04:18:39     49s] % Begin Load SymbolTable ... (date=11/23 04:18:39, mem=1853.2M)
+[11/23 04:18:39     49s] Suppress "**WARN ..." messages.
+[11/23 04:18:39     49s] routingBox: (0 0) (200160 201180)
+[11/23 04:18:39     49s] coreBox:    (13920 12600) (186240 188580)
+[11/23 04:18:39     49s] Un-suppress "**WARN ..." messages.
+[11/23 04:18:39     49s] % End Load SymbolTable ... (date=11/23 04:18:39, total cpu=0:00:00.0, real=0:00:00.0, peak res=1853.9M, current mem=1853.9M)
+[11/23 04:18:39     49s] Loading place ...
+[11/23 04:18:39     49s] % Begin Load placement data ... (date=11/23 04:18:39, mem=1853.9M)
+[11/23 04:18:39     49s] Reading placement file - /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.place.gz.
+[11/23 04:18:39     49s] ** Reading stdCellPlacement_binary (Created by Innovus v23.10-p003_1 on Mon Nov 23 04:11:40 2026, version# 2) ...
+[11/23 04:18:39     49s] Read Views for adaptive view pruning ...
+[11/23 04:18:39     49s] Read 0 views from Binary DB for adaptive view pruning
+[11/23 04:18:39     49s] *** applyConnectGlobalNets disabled.
+[11/23 04:18:39     49s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1970.0M) ***
+[11/23 04:18:39     49s] Total net length = 2.367e+04 (1.574e+04 7.928e+03) (ext = 1.130e+04)
+[11/23 04:18:39     49s] % End Load placement data ... (date=11/23 04:18:39, total cpu=0:00:00.0, real=0:00:00.0, peak res=1854.5M, current mem=1854.4M)
+[11/23 04:18:39     49s] Reading PG file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.pg.gz, version#2, (Created by Innovus v23.10-p003_1 on       Mon Nov 23 04:11:40 2026)
+[11/23 04:18:39     49s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1967.0M) ***
+[11/23 04:18:39     49s] % Begin Load routing data ... (date=11/23 04:18:39, mem=1854.5M)
+[11/23 04:18:39     49s] Reading routing file - /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.route.gz.
+[11/23 04:18:40     49s] Reading Innovus routing data (Created by Innovus v23.10-p003_1 on Mon Nov 23 04:11:40 2026 Format: 23.1) ...
+[11/23 04:18:40     49s] *** Total 910 nets are successfully restored.
+[11/23 04:18:40     49s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:01.0 mem=1967.0M) ***
+[11/23 04:18:40     49s] % End Load routing data ... (date=11/23 04:18:40, total cpu=0:00:00.0, real=0:00:01.0, peak res=1855.9M, current mem=1854.9M)
+[11/23 04:18:40     49s] TAT_INFO: ::restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[11/23 04:18:40     49s] Reading property file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.prop
+[11/23 04:18:40     49s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1970.0M) ***
+[11/23 04:18:40     49s] Reading dirtyarea snapshot file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.db.da.gz (Create by Innovus v23.10-p003_1 on Mon Nov 23 04:11:40 2026, version: 7).
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2523):	Option 'extract_rc_cap_table_basic' should not be used for post_route (extract_rc_effort_level low) mode. It should be used only for  diagnostic or debugging purposes.
+[11/23 04:18:40     49s] Change floorplan default-technical-site to 'CoreSite'.
+[11/23 04:18:40     49s] eee: Design meta data file: /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/extraction/extractionMetaData.gz doesn't exist
+[11/23 04:18:40     49s] Extraction setup Started for TopCell statistics_unit 
+[11/23 04:18:40     49s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2773' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2776):	The via resistance between layers M1 and M2 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2776' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2776):	The via resistance between layers M2 and M3 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2776' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2776):	The via resistance between layers M3 and M4 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2776' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2776):	The via resistance between layers M4 and M5 is not defined in the capacitance table file. The via resistance of 20 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2776' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2776):	The via resistance between layers M5 and M6 is not defined in the capacitance table file. The via resistance of 4 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2776' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2776):	The via resistance between layers M6 and M7 is not defined in the capacitance table file. The via resistance of 2.2 Ohms defined in the LEF technology file will be used as via resistance between these layers.
+[11/23 04:18:40     49s] Type 'man IMPEXT-2776' for more detail.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.135 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.103 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.021 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.0145 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[11/23 04:18:40     49s] Summary of Active RC-Corners : 
+[11/23 04:18:40     49s]  
+[11/23 04:18:40     49s]  Analysis View: typ
+[11/23 04:18:40     49s]     RC-Corner Name        : typ
+[11/23 04:18:40     49s]     RC-Corner Index       : 0
+[11/23 04:18:40     49s]     RC-Corner Temperature : 25 Celsius
+[11/23 04:18:40     49s]     RC-Corner Cap Table   : ''
+[11/23 04:18:40     49s]     RC-Corner PreRoute Res Factor         : 1
+[11/23 04:18:40     49s]     RC-Corner PreRoute Cap Factor         : 1
+[11/23 04:18:40     49s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[11/23 04:18:40     49s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[11/23 04:18:40     49s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[11/23 04:18:40     49s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+[11/23 04:18:40     49s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+[11/23 04:18:40     49s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[11/23 04:18:40     49s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[11/23 04:18:40     49s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[11/23 04:18:40     49s] eee: RC Grid memory allocated = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:18:40     49s] eee: pegSigSF=1.070000
+[11/23 04:18:40     49s] Initializing multi-corner resistance tables ...
+[11/23 04:18:40     49s] eee: Grid unit RC data computation started
+[11/23 04:18:40     49s] eee: Grid unit RC data computation completed
+[11/23 04:18:40     49s] eee: l=1 avDens=0.013882 usedTrk=30.610714 availTrk=2205.000000 sigTrk=30.610714
+[11/23 04:18:40     49s] eee: l=2 avDens=0.118630 usedTrk=309.625293 availTrk=2610.000000 sigTrk=309.625293
+[11/23 04:18:40     49s] eee: l=3 avDens=0.106963 usedTrk=220.973279 availTrk=2065.885398 sigTrk=220.973279
+[11/23 04:18:40     49s] eee: l=4 avDens=0.132497 usedTrk=298.117406 availTrk=2250.000000 sigTrk=298.117406
+[11/23 04:18:40     49s] eee: l=5 avDens=0.033147 usedTrk=44.376137 availTrk=1338.750000 sigTrk=44.376137
+[11/23 04:18:40     49s] eee: l=6 avDens=0.104232 usedTrk=28.142513 availTrk=270.000000 sigTrk=28.142513
+[11/23 04:18:40     49s] eee: l=7 avDens=0.157191 usedTrk=53.476482 availTrk=340.200000 sigTrk=53.476482
+[11/23 04:18:40     49s] eee: LAM-FP: thresh=1 ; dimX=476.571429 ; dimY=479.000000 ; multX=1.000000 ; multY=1.000000 ; minP=420 ; fpMult=1.000000 ;
+[11/23 04:18:40     49s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.267251 uaWl=1.000000 uaWlH=0.384900 aWlH=0.000000 lMod=0 pMax=0.874900 pMod=80 pModAss=50 wcR=0.533800 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.334500 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/23 04:18:40     49s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(200.160000, 201.180000)], Layers = [f(7) b(0)], Grid size = 37.800000 um, Grid Dim = (6 X 6)
+[11/23 04:18:40     49s] eee: Metal Layers Info:
+[11/23 04:18:40     49s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:40     49s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/23 04:18:40     49s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:40     49s] eee: |   Metal1 |   1 |   0.160 |   0.180 |   0.480 |  0.000 |   0.84 | V | 0 |  1 |
+[11/23 04:18:40     49s] eee: |   Metal2 |   2 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:18:40     49s] eee: |   Metal3 |   3 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:18:40     49s] eee: |   Metal4 |   4 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:18:40     49s] eee: |   Metal5 |   5 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:18:40     49s] eee: | TopMetal1 |   6 |   1.640 |   1.640 |   2.520 |  0.000 |   0.01 | H | 0 |  1 |
+[11/23 04:18:40     49s] eee: | TopMetal2 |   7 |   2.000 |   2.000 |   4.000 |  0.000 |   0.01 | V | 0 |  1 |
+[11/23 04:18:40     49s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:40     49s] eee: uC/uR for corner typ, min-width/min-spacing, 30 perc over/under densities.
+[11/23 04:18:40     49s] Start generating vias ..
+[11/23 04:18:40     49s] #WARNING (NRDB-407) pitch for LAYER TopMetal1 is defined too small, reset to 2280
+[11/23 04:18:40     50s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 inst_orient=1 via=2143274293 routing_via=1 timing=1 sns=1
+[11/23 04:18:40     50s] #Skip building auto via since it is not turned on.
+[11/23 04:18:40     50s] Extracting standard cell pins and blockage ...... 
+[11/23 04:18:40     50s] **WARN: (IMPTR-2104):	Layer M6: Pitch=2280 is less than min width=1640 + min spacing=1640.
+[11/23 04:18:40     50s] Temporarily expand pitch on layer M6 from 2280 to 4560 (2x).
+[11/23 04:18:40     50s] **WARN: (IMPTR-2108):	For layer M6, the gaps of 78 out of 78 tracks are narrower than 3.280um (space 1.640 + width 1.640).
+[11/23 04:18:40     50s] Type 'man IMPTR-2108' for more detail.
+[11/23 04:18:40     50s]  As a result, your trialRoute congestion could be incorrect.
+[11/23 04:18:40     50s] Pin and blockage extraction finished
+[11/23 04:18:40     50s] Via generation completed.
+[11/23 04:18:40     50s] % Begin Load power constraints ... (date=11/23 04:18:40, mem=1861.4M)
+[11/23 04:18:40     50s] source /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit_power_constraints.tcl
+[11/23 04:18:40     50s] 'set_default_switching_activity' finished successfully.
+[11/23 04:18:40     50s] % End Load power constraints ... (date=11/23 04:18:40, total cpu=0:00:00.0, real=0:00:00.0, peak res=1867.9M, current mem=1867.9M)
+[11/23 04:18:40     50s] % Begin load AAE data ... (date=11/23 04:18:40, mem=1882.5M)
+[11/23 04:18:41     50s] **WARN: (IMPESI-3505):	set_db delaycal_eng_enablePrePlacedFlow false (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[11/23 04:18:41     50s] **WARN: (IMPESI-3505):	set_db delaycal_eng_taskCompressionMode 2 (default=2) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[11/23 04:18:41     50s] AAE DB initialization (MEM=2020.48 CPU=0:00:00.0 REAL=0:00:00.0) 
+[11/23 04:18:41     50s] % End load AAE data ... (date=11/23 04:18:41, total cpu=0:00:00.6, real=0:00:01.0, peak res=1887.9M, current mem=1887.9M)
+[11/23 04:18:41     50s] Restoring CCOpt config...
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[11/23 04:18:41     50s] Summary for sequential cells identification: 
+[11/23 04:18:41     50s]   Identified SBFF number: 3
+[11/23 04:18:41     50s]   Identified MBFF number: 0
+[11/23 04:18:41     50s]   Identified SB Latch number: 5
+[11/23 04:18:41     50s]   Identified MB Latch number: 0
+[11/23 04:18:41     50s]   Not identified SBFF number: 0
+[11/23 04:18:41     50s]   Not identified MBFF number: 0
+[11/23 04:18:41     50s]   Not identified SB Latch number: 0
+[11/23 04:18:41     50s]   Not identified MB Latch number: 0
+[11/23 04:18:41     50s]   Number of sequential cells which are not FFs: 2
+[11/23 04:18:41     50s]  Visiting view : typ
+[11/23 04:18:41     50s]    : PowerDomain = none : Weighted F : unweighted  = 25.20 (1.000) with rcCorner = 0
+[11/23 04:18:41     50s]    : PowerDomain = none : Weighted F : unweighted  = 23.30 (1.000) with rcCorner = -1
+[11/23 04:18:41     50s]  Visiting view : typ
+[11/23 04:18:41     50s]    : PowerDomain = none : Weighted F : unweighted  = 25.20 (1.000) with rcCorner = 0
+[11/23 04:18:41     50s]    : PowerDomain = none : Weighted F : unweighted  = 23.30 (1.000) with rcCorner = -1
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[11/23 04:18:41     50s]   Extracting original clock gating for clk...
+[11/23 04:18:41     50s]     clock_tree clk contains 140 sinks and 0 clock gates.
+[11/23 04:18:41     50s]   Extracting original clock gating for clk done.
+[11/23 04:18:41     50s]   The skew group clk/func was created. It contains 140 sinks and 1 sources.
+[11/23 04:18:41     50s]   The skew group clk/func was created. It contains 140 sinks and 1 sources.
+[11/23 04:18:41     50s] Restoring CCOpt config done.
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Deleting Cell Server Begin ...
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Deleting Cell Server End ...
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[11/23 04:18:41     50s] Summary for sequential cells identification: 
+[11/23 04:18:41     50s]   Identified SBFF number: 3
+[11/23 04:18:41     50s]   Identified MBFF number: 0
+[11/23 04:18:41     50s]   Identified SB Latch number: 5
+[11/23 04:18:41     50s]   Identified MB Latch number: 0
+[11/23 04:18:41     50s]   Not identified SBFF number: 0
+[11/23 04:18:41     50s]   Not identified MBFF number: 0
+[11/23 04:18:41     50s]   Not identified SB Latch number: 0
+[11/23 04:18:41     50s]   Not identified MB Latch number: 0
+[11/23 04:18:41     50s]   Number of sequential cells which are not FFs: 2
+[11/23 04:18:41     50s] Total number of combinational cells: 56
+[11/23 04:18:41     50s] Total number of sequential cells: 10
+[11/23 04:18:41     50s] Total number of tristate cells: 6
+[11/23 04:18:41     50s] Total number of level shifter cells: 0
+[11/23 04:18:41     50s] Total number of power gating cells: 0
+[11/23 04:18:41     50s] Total number of isolation cells: 0
+[11/23 04:18:41     50s] Total number of power switch cells: 0
+[11/23 04:18:41     50s] Total number of pulse generator cells: 0
+[11/23 04:18:41     50s] Total number of always on buffers: 0
+[11/23 04:18:41     50s] Total number of retention cells: 0
+[11/23 04:18:41     50s] Total number of physical cells: 6
+[11/23 04:18:41     50s] List of usable buffers: sg13g2_buf_1 sg13g2_buf_16 sg13g2_buf_2 sg13g2_buf_4 sg13g2_buf_8
+[11/23 04:18:41     50s] Total number of usable buffers: 5
+[11/23 04:18:41     50s] List of unusable buffers:
+[11/23 04:18:41     50s] Total number of unusable buffers: 0
+[11/23 04:18:41     50s] List of usable inverters:[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+ sg13g2_inv_1 sg13g2_inv_16 sg13g2_inv_2 sg13g2_inv_4 sg13g2_inv_8
+[11/23 04:18:41     50s] Total number of usable inverters: 5
+[11/23 04:18:41     50s] List of unusable inverters:
+[11/23 04:18:41     50s] Total number of unusable inverters: 0
+[11/23 04:18:41     50s] List of identified usable delay cells: sg13g2_dlygate4sd2_1 sg13g2_dlygate4sd1_1 sg13g2_dlygate4sd3_1
+[11/23 04:18:41     50s] Total number of identified usable delay cells: 3
+[11/23 04:18:41     50s] List of identified unusable delay cells:
+[11/23 04:18:41     50s] Total number of identified unusable delay cells: 0
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Deleting Cell Server Begin ...
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] TimeStamp Deleting Cell Server End ...
+[11/23 04:18:41     50s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[11/23 04:18:41     50s] timing_aocv_enable_gba_combine_launch_capture
+[11/23 04:18:41     50s] timing_enable_backward_compatible_latch_thru_mt_mode
+[11/23 04:18:41     50s] timing_enable_separate_device_slew_effect_sensitivities
+[11/23 04:18:41     50s] #% End load design ... (date=11/23 04:18:41, total cpu=0:00:05.1, real=0:00:06.0, peak res=1913.0M, current mem=1891.5M)
+[11/23 04:18:41     50s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] *** Summary of all messages that are not suppressed in this session:
+[11/23 04:18:41     50s] Severity  ID               Count  Summary                                  
+[11/23 04:18:41     50s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/23 04:18:41     50s] WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+[11/23 04:18:41     50s] WARNING   IMPEXT-2766          7  The sheet resistance for layer %s is not...
+[11/23 04:18:41     50s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[11/23 04:18:41     50s] WARNING   IMPEXT-2776          6  The via resistance between layers %s and...
+[11/23 04:18:41     50s] WARNING   IMPEXT-2523          1  Option 'extract_rc_cap_table_basic' shou...
+[11/23 04:18:41     50s] WARNING   IMPVL-159          156  Pin '%s' of cell '%s' is defined in LEF ...
+[11/23 04:18:41     50s] WARNING   IMPESI-3505          2  set_db delaycal_eng_%s (default=%s) will...
+[11/23 04:18:41     50s] WARNING   IMPTR-2104           2  Layer %s: Pitch=%d is less than min widt...
+[11/23 04:18:41     50s] WARNING   IMPTR-2108           2  For layer M%d, the gaps of %d out of %d ...
+[11/23 04:18:41     50s] WARNING   NRDB-407             1  pitch for %s %s is defined too small, re...
+[11/23 04:18:41     50s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[11/23 04:18:41     50s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[11/23 04:18:41     50s] *** Message Summary: 196 warning(s), 0 error(s)
+[11/23 04:18:41     50s] 
+[11/23 04:18:41     50s] @file 3:
+[11/23 04:18:41     50s] @@file 4: gui_show
+[11/23 04:18:41     50s] @@file 5: gui_fit
+[11/23 04:18:41     50s] #@ End verbose source: /home/e.radionova/Desktop/digital_flow_2026/lab4/flow_scripts/flow.innovus.debug.tcl
+[11/23 04:18:41     50s] @innovus 2> # ????????? ??????? ??????
+@innovus 3> get_db insts FE_ECOC0_FE_DBTN2_n_3
+get_db insts FE_ECOC0_FE_DBTN2_n_3
+[11/23 04:18:50     51s] inst:statistics_unit/FE_ECOC0_FE_DBTN2_n_3
+[11/23 04:18:50     51s] @innovus 4> 
+
+[11/23 04:18:50     51s] @innovus 4> # ????????? ????????????
+# ????????? ????????????
+[11/23 04:18:50     51s] @innovus 5> set eco_tag resize_buf2_01
+set eco_tag resize_buf2_01
+[11/23 04:18:50     51s] resize_buf2_01
+[11/23 04:18:50     51s] @innovus 6> set eco_report_dir ./reports/ECO.${eco_tag}
+set eco_report_dir ./reports/ECO.${eco_tag}
+[11/23 04:18:50     51s] ./reports/ECO.resize_buf2_01
+[11/23 04:18:50     51s] @innovus 7> file mkdir $eco_report_dir
+file mkdir $eco_report_dir
+[11/23 04:18:50     51s] @innovus 8> 
+
+[11/23 04:18:50     51s] @innovus 8> set eco_start {data_in_ff_reg[0]/CLK}
+set eco_start {data_in_ff_reg[0]/CLK}
+[11/23 04:18:50     51s] data_in_ff_reg[0]/CLK
+[11/23 04:18:50     51s] @innovus 9> set eco_end {core_sum_ff_reg[13]/D}
+set eco_end {core_sum_ff_reg[13]/D}
+[11/23 04:18:50     51s] core_sum_ff_reg[13]/D
+[11/23 04:18:50     51s] @innovus 10> 
+
+[11/23 04:18:50     51s] @innovus 10> set_db extract_rc_engine post_route
+set_db extract_rc_engine post_route
+[11/23 04:18:50     51s] 1 post_route
+[11/23 04:18:50     51s] @innovus 11> set_db extract_rc_effort_level low
+set_db extract_rc_effort_level low
+[11/23 04:18:50     51s] 1 low
+[11/23 04:18:50     51s] @innovus 12> reset_parasitics
+reset_parasitics
+[11/23 04:18:50     51s] Reset Parastics called with the command reset_parasitics[11/23 04:18:50     51s] 0
+[11/23 04:18:50     51s] @innovus 13> extract_rc
+extract_rc
+[11/23 04:18:50     51s] Extraction called for design 'statistics_unit' of instances=3646 and nets=910 using extraction engine 'post_route' at effort level 'low' .
+[11/23 04:18:50     51s] post_route (extract_rc_effort_level low) RC Extraction called for design statistics_unit.
+[11/23 04:18:50     51s] RC Extraction called in multi-corner(1) mode.
+[11/23 04:18:50     51s] **WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using pre_route extraction or post_route extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'write_cap_table' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+[11/23 04:18:50     51s] Type 'man IMPEXT-6197' for more detail.
+[11/23 04:18:50     51s] **WARN: (IMPEXT-3032):	Because the cap table file was not provided, it will be created internally with the following process info:
+[11/23 04:18:50     51s] * Layer Id             : 1 - M1
+[11/23 04:18:50     51s]       Thickness        : 0.4
+[11/23 04:18:50     51s]       Min Width        : 0.16
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] * Layer Id             : 2 - M2
+[11/23 04:18:50     51s]       Thickness        : 0.45
+[11/23 04:18:50     51s]       Min Width        : 0.2
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] * Layer Id             : 3 - M3
+[11/23 04:18:50     51s]       Thickness        : 0.45
+[11/23 04:18:50     51s]       Min Width        : 0.2
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] * Layer Id             : 4 - M4
+[11/23 04:18:50     51s]       Thickness        : 0.45
+[11/23 04:18:50     51s]       Min Width        : 0.2
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] * Layer Id             : 5 - M5
+[11/23 04:18:50     51s]       Thickness        : 0.45
+[11/23 04:18:50     51s]       Min Width        : 0.2
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] * Layer Id             : 6 - M6
+[11/23 04:18:50     51s]       Thickness        : 2
+[11/23 04:18:50     51s]       Min Width        : 1.64
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] * Layer Id             : 7 - M7
+[11/23 04:18:50     51s]       Thickness        : 3
+[11/23 04:18:50     51s]       Min Width        : 2
+[11/23 04:18:50     51s]       Layer Dielectric : 4.1
+[11/23 04:18:50     51s] extractDetailRC Option : -outfile /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d  -basic
+[11/23 04:18:50     51s] RC Mode: PostRoute extract_rc_effort_level low [Basic CapTable, LEF Resistances]
+[11/23 04:18:50     51s]       RC Corner Indexes            0   
+[11/23 04:18:50     51s] Capacitance Scaling Factor   : 1.00000 
+[11/23 04:18:50     51s] Coupling Cap. Scaling Factor : 1.00000 
+[11/23 04:18:50     51s] Resistance Scaling Factor    : 1.00000 
+[11/23 04:18:50     51s] Clock Cap. Scaling Factor    : 1.00000 
+[11/23 04:18:50     51s] Clock Res. Scaling Factor    : 1.00000 
+[11/23 04:18:50     51s] Shrink Factor                : 1.00000
+eee: RC Grid memory freed = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:18:50     51s] eee: RC Grid memory allocated = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:18:50     51s] eee: pegSigSF=1.070000
+[11/23 04:18:50     51s] Initializing multi-corner resistance tables ...
+[11/23 04:18:50     51s] eee: Grid unit RC data computation started
+[11/23 04:18:50     51s] eee: Grid unit RC data computation completed
+[11/23 04:18:50     51s] eee: l=1 avDens=0.013882 usedTrk=30.610714 availTrk=2205.000000 sigTrk=30.610714
+[11/23 04:18:50     51s] eee: l=2 avDens=0.118630 usedTrk=309.625293 availTrk=2610.000000 sigTrk=309.625293
+[11/23 04:18:50     51s] eee: l=3 avDens=0.106963 usedTrk=220.973279 availTrk=2065.885398 sigTrk=220.973279
+[11/23 04:18:50     51s] eee: l=4 avDens=0.132497 usedTrk=298.117406 availTrk=2250.000000 sigTrk=298.117406
+[11/23 04:18:50     51s] eee: l=5 avDens=0.033147 usedTrk=44.376137 availTrk=1338.750000 sigTrk=44.376137
+[11/23 04:18:50     51s] eee: l=6 avDens=0.104232 usedTrk=28.142513 availTrk=270.000000 sigTrk=28.142513
+[11/23 04:18:50     51s] eee: l=7 avDens=0.157191 usedTrk=53.476482 availTrk=340.200000 sigTrk=53.476482
+[11/23 04:18:50     51s] eee: LAM-FP: thresh=1 ; dimX=476.571429 ; dimY=479.000000 ; multX=1.000000 ; multY=1.000000 ; minP=420 ; fpMult=1.000000 ;
+[11/23 04:18:50     51s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.267251 uaWl=1.000000 uaWlH=0.384900 aWlH=0.000000 lMod=0 pMax=0.874900 pMod=80 pModAss=50 wcR=0.533800 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.334500 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/23 04:18:50     51s] eee: NetCapCache creation started. (Current Mem: 2173.898M) 
+[11/23 04:18:50     51s] eee: NetCapCache completed. (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  Curr Mem: 2173.898M) 
+[11/23 04:18:50     51s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(200.160000, 201.180000)], Layers = [f(7) b(0)], Grid size = 37.800000 um, Grid Dim = (6 X 6)
+[11/23 04:18:50     51s] eee: Metal Layers Info:
+[11/23 04:18:50     51s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:50     51s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/23 04:18:50     51s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:50     51s] eee: |   Metal1 |   1 |   0.160 |   0.180 |   0.480 |  0.000 |   0.84 | V | 0 |  1 |
+[11/23 04:18:50     51s] eee: |   Metal2 |   2 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:18:50     51s] eee: |   Metal3 |   3 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:18:50     51s] eee: |   Metal4 |   4 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:18:50     51s] eee: |   Metal5 |   5 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:18:50     51s] eee: | TopMetal1 |   6 |   1.640 |   1.640 |   2.520 |  0.000 |   0.01 | H | 0 |  1 |
+[11/23 04:18:50     51s] eee: | TopMetal2 |   7 |   2.000 |   2.000 |   4.000 |  0.000 |   0.01 | V | 0 |  1 |
+[11/23 04:18:50     51s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:50     51s] eee: uC/uR for corner typ, min-width/min-spacing, 30 perc over/under densities.
+[11/23 04:18:50     51s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 2173.9M)
+[11/23 04:18:50     51s] Creating parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d' for storing RC.
+[11/23 04:18:50     51s] Extracted 10.0168% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 20.0224% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 30.0168% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 40.0224% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 50.0168% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 60.0224% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 70.0168% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 80.0224% (CPU Time= 0:00:00.0  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 90.0168% (CPU Time= 0:00:00.1  MEM= 2197.9M)
+[11/23 04:18:50     51s] Extracted 100% (CPU Time= 0:00:00.1  MEM= 2197.9M)
+[11/23 04:18:50     51s] eee: RC Grid memory freed = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:18:50     51s] Number of Extracted Resistors     : 14628
+[11/23 04:18:50     51s] Number of Extracted Ground Cap.   : 14744
+[11/23 04:18:50     51s] Number of Extracted Coupling Cap. : 28320
+[11/23 04:18:50     51s] Opening parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d' for reading (mem: 2209.930M)
+[11/23 04:18:50     51s] Filtering XCap in 'relativeAndCoupling' mode using values coupling_c_threshold=3fF, relative_c_threshold=0.03, and total_c_threshold=5fF.
+[11/23 04:18:50     51s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 2209.9M)
+[11/23 04:18:50     51s] Creating parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb_Filter.rcdb.d' for storing RC.
+[11/23 04:18:50     51s] Closing parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d': 788 access done (mem: 2219.934M)
+[11/23 04:18:50     51s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=2219.934M)
+[11/23 04:18:50     51s] Opening parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d' for reading (mem: 2219.934M)
+[11/23 04:18:50     51s] processing rcdb (/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d) for hinst (top) of cell (statistics_unit);
+[11/23 04:18:50     52s] Closing parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d': 0 access done (mem: 2237.969M)
+[11/23 04:18:50     52s] Lumped Parasitic Loading Completed (total cpu=0:00:00.2, real=0:00:00.0, current mem=2237.969M)
+[11/23 04:18:50     52s] PostRoute (extract_rc_effort_level low) RC Extraction DONE (CPU Time: 0:00:00.4  Real Time: 0:00:00.0  MEM: 2237.969M)
+[11/23 04:18:50     52s] false
+[11/23 04:18:50     52s] @innovus 14> 
+
+[11/23 04:18:50     52s] @innovus 14> # Timing ????? ???????
+# Timing ????? ???????
+[11/23 04:18:50     52s] @innovus 15> report_timing \
+[11/23 04:18:50     52s] +     -from $eco_start -to $eco_end \
+[11/23 04:18:50     52s] +     -view typ -late -path_type full_clock \
+[11/23 04:18:50     52s] +     > ${eco_report_dir}/before_resize.rptreport_timing \
+    -from $eco_start -to $eco_end \
+    -view typ -late -path_type full_clock \
+    > ${eco_report_dir}/before_resize.rpt
+AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/23 04:18:56     52s] #################################################################################
+[11/23 04:18:56     52s] # Design Stage: PostRoute
+[11/23 04:18:56     52s] # Design Name: statistics_unit
+[11/23 04:18:56     52s] # Design Mode: 130nm
+[11/23 04:18:56     52s] # Analysis Mode: MMMC Non-OCV 
+[11/23 04:18:56     52s] # Parasitics Mode: SPEF/RCDB 
+[11/23 04:18:56     52s] # Signoff Settings: SI Off 
+[11/23 04:18:56     52s] #################################################################################
+[11/23 04:18:57     52s] Calculate delays in Single mode...
+[11/23 04:18:57     52s] Topological Sorting (REAL = 0:00:00.0, MEM = 2326.3M, InitMEM = 2324.3M)
+[11/23 04:18:57     52s] Start delay calculation (fullDC) (1 T). (MEM=2139.79)
+[11/23 04:18:57     52s] eee: RC Grid memory allocated = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:18:57     52s] eee: pegSigSF=1.070000
+[11/23 04:18:57     52s] Initializing multi-corner resistance tables ...
+[11/23 04:18:57     52s] eee: Grid unit RC data computation started
+[11/23 04:18:57     52s] eee: Grid unit RC data computation completed
+[11/23 04:18:57     52s] eee: l=1 avDens=0.013882 usedTrk=30.610714 availTrk=2205.000000 sigTrk=30.610714
+[11/23 04:18:57     52s] eee: l=2 avDens=0.118630 usedTrk=309.625293 availTrk=2610.000000 sigTrk=309.625293
+[11/23 04:18:57     52s] eee: l=3 avDens=0.106963 usedTrk=220.973279 availTrk=2065.885398 sigTrk=220.973279
+[11/23 04:18:57     52s] eee: l=4 avDens=0.132497 usedTrk=298.117406 availTrk=2250.000000 sigTrk=298.117406
+[11/23 04:18:57     52s] eee: l=5 avDens=0.033147 usedTrk=44.376137 availTrk=1338.750000 sigTrk=44.376137
+[11/23 04:18:57     52s] eee: l=6 avDens=0.104232 usedTrk=28.142513 availTrk=270.000000 sigTrk=28.142513
+[11/23 04:18:57     52s] eee: l=7 avDens=0.157191 usedTrk=53.476482 availTrk=340.200000 sigTrk=53.476482
+[11/23 04:18:57     52s] eee: LAM-FP: thresh=1 ; dimX=476.571429 ; dimY=479.000000 ; multX=1.000000 ; multY=1.000000 ; minP=420 ; fpMult=1.000000 ;
+[11/23 04:18:57     52s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.267251 uaWl=1.000000 uaWlH=0.384900 aWlH=0.000000 lMod=0 pMax=0.874900 pMod=80 pModAss=50 wcR=0.533800 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.334500 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/23 04:18:57     52s] eee: NetCapCache creation started. (Current Mem: 2326.289M) 
+[11/23 04:18:57     52s] eee: NetCapCache completed. (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  Curr Mem: 2326.289M) 
+[11/23 04:18:57     52s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(200.160000, 201.180000)], Layers = [f(7) b(0)], Grid size = 37.800000 um, Grid Dim = (6 X 6)
+[11/23 04:18:57     52s] eee: Metal Layers Info:
+[11/23 04:18:57     52s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:57     52s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/23 04:18:57     52s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:57     52s] eee: |   Metal1 |   1 |   0.160 |   0.180 |   0.480 |  0.000 |   0.84 | V | 0 |  1 |
+[11/23 04:18:57     52s] eee: |   Metal2 |   2 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:18:57     52s] eee: |   Metal3 |   3 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:18:57     52s] eee: |   Metal4 |   4 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:18:57     52s] eee: |   Metal5 |   5 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:18:57     52s] eee: | TopMetal1 |   6 |   1.640 |   1.640 |   2.520 |  0.000 |   0.01 | H | 0 |  1 |
+[11/23 04:18:57     52s] eee: | TopMetal2 |   7 |   2.000 |   2.000 |   4.000 |  0.000 |   0.01 | V | 0 |  1 |
+[11/23 04:18:57     52s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:18:57     52s] eee: uC/uR for corner typ, min-width/min-spacing, 30 perc over/under densities.
+[11/23 04:18:57     52s] siFlow : Timing analysis mode is single, using late cdB files
+[11/23 04:18:57     52s] Start AAE Lib Loading. (MEM=2337.8)
+[11/23 04:18:57     52s] End AAE Lib Loading. (MEM=2538.8 CPU=0:00:00.0 Real=0:00:00.0)
+[11/23 04:18:57     52s] End AAE Lib Interpolated Model. (MEM=2538.8 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/23 04:18:57     52s] Opening parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d' for reading (mem: 2567.422M)
+[11/23 04:18:57     52s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2569.4M)
+[11/23 04:18:57     52s] Total number of fetched objects 908
+[11/23 04:18:57     52s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[11/23 04:18:57     52s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/23 04:18:57     52s] End delay calculation. (MEM=2157.56 CPU=0:00:00.2 REAL=0:00:00.0)
+[11/23 04:18:57     53s] End delay calculation (fullDC). (MEM=2156.33 CPU=0:00:00.4 REAL=0:00:00.0)
+[11/23 04:18:57     53s] *** CDM Built up (cpu=0:00:00.7  real=0:00:01.0  mem= 2468.2M) ***
+[11/23 04:18:57     53s] @innovus 16> delete_filler -prefix FILLER
+[11/23 04:19:09     53s] OPERPROF: Starting Placement-Del-Filler at level 1, MEM:2468.2M, EPOCH TIME: 1795396749.918851
+[11/23 04:19:09     53s] Info: dbgTechHead->isTsmcN2Feature() is false. 
+[11/23 04:19:09     53s]  Deleted 2914 physical insts (cell - / prefix FILLER).
+OPERPROF: Finished Placement-Del-Filler at level 1, CPU:0.010, REAL:0.014, MEM:2468.2M, EPOCH TIME: 1795396749.933143
+[11/23 04:19:09     53s] 2914
+[11/23 04:19:09     53s] @innovus 17> 
+
+[11/23 04:19:09     53s] @innovus 17> set_db eco_honor_dont_touch true
+set_db eco_honor_dont_touch true
+[11/23 04:19:09     53s] 1 true
+[11/23 04:19:09     53s] @innovus 18> set_db eco_honor_dont_use true
+set_db eco_honor_dont_use true
+[11/23 04:19:09     53s] 1 true
+[11/23 04:19:09     53s] @innovus 19> set_db eco_honor_fixed_status true
+set_db eco_honor_fixed_status true
+[11/23 04:19:09     53s] 1 true
+[11/23 04:19:09     53s] @innovus 20> set_db eco_honor_fixed_wires true
+set_db eco_honor_fixed_wires true
+[11/23 04:19:09     53s] 1 true
+[11/23 04:19:09     53s] @innovus 21> set_db eco_check_logical_equivalence true
+set_db eco_check_logical_equivalence true
+[11/23 04:19:09     53s] 1 true
+[11/23 04:19:09     53s] @innovus 22> set_db eco_inherit_net_attribute true
+set_db eco_inherit_net_attribute true
+[11/23 04:19:09     53s] 1 true
+[11/23 04:19:09     53s] @innovus 23> set_db eco_refine_place falseset_db eco_refine_place false
+
+[11/23 04:19:09     53s] 1 false
+[11/23 04:19:09     53s] @innovus 24> set_db eco_update_timing false
+set_db eco_update_timing false
+[11/23 04:19:09     53s] 1 false
+[11/23 04:19:09     53s] @innovus 25> 
+
+[11/23 04:19:09     53s] @innovus 25> eco_update_cell \
+[11/23 04:19:09     53s] +     -insts FE_ECOC0_FE_DBTN2_n_3 \
+[11/23 04:19:09     53s] +     -cells sg13g2_buf_2eco_update_cell \
+    -insts FE_ECOC0_FE_DBTN2_n_3 \
+    -cells sg13g2_buf_2
+#################################################################################
+[11/23 04:19:12     54s] # Design Stage: PostRoute
+[11/23 04:19:12     54s] # Design Name: statistics_unit
+[11/23 04:19:12     54s] # Design Mode: 130nm
+[11/23 04:19:12     54s] # Analysis Mode: MMMC Non-OCV 
+[11/23 04:19:12     54s] # Parasitics Mode: SPEF/RCDB 
+[11/23 04:19:12     54s] # Signoff Settings: SI Off 
+[11/23 04:19:12     54s] #################################################################################
+[11/23 04:19:12     54s] Resize FE_ECOC0_FE_DBTN2_n_3 (sg13g2_buf_4) to sg13g2_buf_2.
+[11/23 04:19:12     54s] @innovus 26> place_detail -eco true
+[11/23 04:22:47     65s] OPERPROF: Starting Refine-Place-V2 at level 1, MEM:2458.7M, EPOCH TIME: 1795396967.633891
+[11/23 04:22:47     65s] OPERPROF:   Starting Refine-Place-Init at level 2, MEM:2458.7M, EPOCH TIME: 1795396967.634058
+[11/23 04:22:47     65s] OPERPROF:     Starting DPlace-Init at level 3, MEM:2458.7M, EPOCH TIME: 1795396967.634198
+[11/23 04:22:47     65s] # Init pin-track-align, new floorplan.
+[11/23 04:22:47     65s] Processing tracks to init pin-track alignment.
+[11/23 04:22:47     65s] z: 1, totalTracks: 1
+[11/23 04:22:47     65s] z: 3, totalTracks: 1
+[11/23 04:22:47     65s] z: 5, totalTracks: 1
+[11/23 04:22:47     65s] z: 7, totalTracks: 1
+[11/23 04:22:47     65s] #spOpts: N=130 hrOri=1 hrSnap=1 rpCkHalo=4 
+[11/23 04:22:47     65s] Cell statistics_unit LLGs are deleted
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] # Building statistics_unit llgBox search-tree.
+[11/23 04:22:47     65s] OPERPROF:       Starting SiteArray-Init at level 4, MEM:2458.7M, EPOCH TIME: 1795396967.638053
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] OPERPROF:         Starting SiteArray-Init-FPlan at level 5, MEM:2458.7M, EPOCH TIME: 1795396967.638275
+[11/23 04:22:47     65s] Max number of tech site patterns supported in site array is 256.
+[11/23 04:22:47     65s] Core basic site is CoreSite
+[11/23 04:22:47     65s] DP-Init: Signature of floorplan is 23d022b3a632cf00. Signature of routing blockage is 28fac5287adca518.
+[11/23 04:22:47     65s] After signature check, allow fast init is false, keep pre-filter is false.
+[11/23 04:22:47     65s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[11/23 04:22:47     65s] Use non-trimmed site array because memory saving is not enough.
+[11/23 04:22:47     65s] SiteArray: non-trimmed site array dimensions = 42 x 349
+[11/23 04:22:47     65s] SiteArray: use 110,592 bytes
+[11/23 04:22:47     65s] SiteArray: current memory after site array memory allocation 2458.8M
+[11/23 04:22:47     65s] SiteArray: FP blocked sites are writable
+[11/23 04:22:47     65s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x4717e3e0): Create thread pool 0x2b4227dadac0.
+[11/23 04:22:47     65s] SY_THREAD_POOL_QUEUE SY-GLB-THREAD-POOL (0x4717e3e0): 0 out of 1 thread pools are available.
+[11/23 04:22:47     65s] Estimated cell power/ground rail width = 0.531 um
+[11/23 04:22:47     65s] Layer info - lib-1st H=2, V=3.  Cell-FPin=1. Top-pin=2
+[11/23 04:22:47     65s] OPERPROF:           Starting Routing-Blockage-From-Wire-Via-StBox at level 6, MEM:2570.9M, EPOCH TIME: 1795396967.646953
+[11/23 04:22:47     65s] Process 561 wires and vias for routing blockage analysis
+[11/23 04:22:47     65s] OPERPROF:           Finished Routing-Blockage-From-Wire-Via-StBox at level 6, CPU:0.000, REAL:0.000, MEM:2570.9M, EPOCH TIME: 1795396967.647222
+[11/23 04:22:47     65s] SiteArray: number of non floorplan blocked sites for llg default is 14055
+[11/23 04:22:47     65s] Atter site array init, number of instance map data is 0.
+[11/23 04:22:47     65s] OPERPROF:         Finished SiteArray-Init-FPlan at level 5, CPU:0.000, REAL:0.009, MEM:2570.9M, EPOCH TIME: 1795396967.647617
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] Scanning PG Shapes for Pre-Colorizing...Done.
+[11/23 04:22:47     65s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:22:47     65s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:22:47     65s] OPERPROF:         Starting CMU at level 5, MEM:2570.9M, EPOCH TIME: 1795396967.648432
+[11/23 04:22:47     65s] OPERPROF:         Finished CMU at level 5, CPU:0.000, REAL:0.001, MEM:2570.9M, EPOCH TIME: 1795396967.648960
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] Bad Lib Cell Checking (CMU) is done! (0)
+[11/23 04:22:47     65s] OPERPROF:       Finished SiteArray-Init at level 4, CPU:0.000, REAL:0.011, MEM:2570.9M, EPOCH TIME: 1795396967.649363
+[11/23 04:22:47     65s] OPERPROF:       Starting Placement-Init-SB-Tree at level 4, MEM:2570.9M, EPOCH TIME: 1795396967.649440
+[11/23 04:22:47     65s] OPERPROF:       Finished Placement-Init-SB-Tree at level 4, CPU:0.000, REAL:0.000, MEM:2570.9M, EPOCH TIME: 1795396967.649584
+[11/23 04:22:47     65s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2570.9MB).
+[11/23 04:22:47     65s] OPERPROF:     Finished DPlace-Init at level 3, CPU:0.010, REAL:0.016, MEM:2570.9M, EPOCH TIME: 1795396967.650209
+[11/23 04:22:47     65s] OPERPROF:   Finished Refine-Place-Init at level 2, CPU:0.010, REAL:0.016, MEM:2570.9M, EPOCH TIME: 1795396967.650328
+[11/23 04:22:47     65s] TDRefine: refinePlace mode is spiral
+[11/23 04:22:47     65s] GigaOpt Checkpoint: Intermediate DB Saving Point beforeRefinePlace.1959.1
+[11/23 04:22:47     65s] OPERPROF:   Starting Refine-Place at level 2, MEM:2570.9M, EPOCH TIME: 1795396967.650608
+*** Starting place_detail (0:01:05 mem=2570.9M) ***
+[11/23 04:22:47     65s] Total net bbox length = 2.367e+04 (1.574e+04 7.928e+03) (ext = 8.884e+03)
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:22:47     65s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:22:47     65s] Set min layer with default ( 2 )
+[11/23 04:22:47     65s] Set max layer with default ( 127 )
+[11/23 04:22:47     65s] Min route layer (adjusted) = 2
+[11/23 04:22:47     65s] Max route layer (adjusted) = 7
+[11/23 04:22:47     65s] Max route layer is changed from 127 to 7 because there is no routing track above this layer
+[11/23 04:22:47     65s] Set min layer with default ( 2 )
+[11/23 04:22:47     65s] Set max layer with default ( 127 )
+[11/23 04:22:47     65s] Min route layer (adjusted) = 2
+[11/23 04:22:47     65s] Max route layer (adjusted) = 7
+[11/23 04:22:47     65s] Max route layer is changed from 127 to 7 because there is no routing track above this layer
+[11/23 04:22:47     65s] OPERPROF:     Starting Refine-Place-V2 at level 3, MEM:2570.9M, EPOCH TIME: 1795396967.659520
+[11/23 04:22:47     65s] Starting refinePlace ...
+[11/23 04:22:47     65s] Set min layer with default ( 2 )
+[11/23 04:22:47     65s] Set max layer with default ( 127 )
+[11/23 04:22:47     65s] Min route layer (adjusted) = 2
+[11/23 04:22:47     65s] Max route layer (adjusted) = 7
+[11/23 04:22:47     65s] One DDP V2 for no tweak run.
+[11/23 04:22:47     65s] Max route layer is changed from 127 to 7 because there is no routing track above this layer
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s]  === Spiral for Logical I: (movable: 728) ===
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] FGC Caching: map cells: 1 total: 1  non_cacheable: 0
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s]  Info: 0 filler has been deleted!
+[11/23 04:22:47     65s] Move report: legalization moves 0 insts, mean move: 0.00 um, max move: 0.00 um spiral
+[11/23 04:22:47     65s] [CPU] RefinePlace/Spiral (cpu=0:00:00.0, real=0:00:00.0)
+[11/23 04:22:47     65s] [CPU] RefinePlace/Commit (cpu=0:00:00.0, real=0:00:00.0), EEQ(cpu=0:00:00.0, real=0:00:00.0), MTComit(cpu=0:00:00.0, real=0:00:00.0), leftOver(cpu=0:00:00.0, real=0:00:00.0)
+[11/23 04:22:47     65s] [CPU] RefinePlace/Legalization (cpu=0:00:00.0, real=0:00:00.0, mem=2570.9MB) @(0:01:05 - 0:01:05).
+[11/23 04:22:47     65s] Move report: Detail placement moves 0 insts, mean move: 0.00 um, max move: 0.00 um 
+[11/23 04:22:47     65s] 	Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 2570.9MB
+[11/23 04:22:47     65s] Statistics of distance of Instance movement in refine placement:
+[11/23 04:22:47     65s]   maximum (X+Y) =         0.00 um
+[11/23 04:22:47     65s]   mean    (X+Y) =         0.00 um
+[11/23 04:22:47     65s] Total instances moved : 0
+[11/23 04:22:47     65s] Summary Report:
+[11/23 04:22:47     65s] Instances move: 0 (out of 728 movable)
+[11/23 04:22:47     65s] Instances flipped: 0
+[11/23 04:22:47     65s] Mean displacement: 0.00 um
+[11/23 04:22:47     65s] Max displacement: 0.00 um 
+[11/23 04:22:47     65s] Physical-only instances move: 0 (out of 0 movable physical-only)
+[11/23 04:22:47     65s] OPERPROF:     Finished Refine-Place-V2 at level 3, CPU:0.020, REAL:0.012, MEM:2570.9M, EPOCH TIME: 1795396967.671655
+[11/23 04:22:47     65s] Total net bbox length = 2.367e+04 (1.574e+04 7.928e+03) (ext = 8.884e+03)
+[11/23 04:22:47     65s] Runtime: CPU: 0:00:00.0 REAL: 0:00:00.0 MEM: 2570.9MB
+[11/23 04:22:47     65s] [CPU] RefinePlace/total (cpu=0:00:00.0, real=0:00:00.0, mem=2570.9MB) @(0:01:05 - 0:01:05).
+[11/23 04:22:47     65s] GigaOpt Checkpoint: Intermediate DB Saving Point afterRefinePlace.1959.1
+[11/23 04:22:47     65s] *** Finished place_detail (0:01:05 mem=2570.9M) ***
+[11/23 04:22:47     65s] OPERPROF:   Finished Refine-Place at level 2, CPU:0.030, REAL:0.022, MEM:2570.9M, EPOCH TIME: 1795396967.672690
+[11/23 04:22:47     65s] OPERPROF:   Starting DPlace-Cleanup(auto) at level 2, MEM:2570.9M, EPOCH TIME: 1795396967.672905
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:741).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] Cell statistics_unit LLGs are deleted
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] # Resetting pin-track-align track data.
+[11/23 04:22:47     65s] OPERPROF:   Finished DPlace-Cleanup(auto) at level 2, CPU:0.010, REAL:0.004, MEM:2499.9M, EPOCH TIME: 1795396967.677335
+[11/23 04:22:47     65s] OPERPROF: Finished Refine-Place-V2 at level 1, CPU:0.050, REAL:0.044, MEM:2499.9M, EPOCH TIME: 1795396967.677436
+[11/23 04:22:47     65s] 1
+[11/23 04:22:47     65s] @innovus 27> check_place
+check_place
+[11/23 04:22:47     65s] OPERPROF: Starting checkPlace at level 1, MEM:2499.9M, EPOCH TIME: 1795396967.679195
+[11/23 04:22:47     65s] Processing tracks to init pin-track alignment.
+[11/23 04:22:47     65s] z: 1, totalTracks: 1
+[11/23 04:22:47     65s] z: 3, totalTracks: 1
+[11/23 04:22:47     65s] z: 5, totalTracks: 1
+[11/23 04:22:47     65s] z: 7, totalTracks: 1
+[11/23 04:22:47     65s] #spOpts: N=130 hrOri=1 hrSnap=1 rpCkHalo=4 
+[11/23 04:22:47     65s] Cell statistics_unit LLGs are deleted
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] # Building statistics_unit llgBox search-tree.
+[11/23 04:22:47     65s] OPERPROF:   Starting SiteArray-Init at level 2, MEM:2499.9M, EPOCH TIME: 1795396967.680500
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] OPERPROF:     Starting SiteArray-Init-FPlan at level 3, MEM:2499.9M, EPOCH TIME: 1795396967.680640
+[11/23 04:22:47     65s] Max number of tech site patterns supported in site array is 256.
+[11/23 04:22:47     65s] Core basic site is CoreSite
+[11/23 04:22:47     65s] After signature check, allow fast init is false, keep pre-filter is true.
+[11/23 04:22:47     65s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[11/23 04:22:47     65s] SiteArray: non-trimmed site array dimensions = 42 x 349
+[11/23 04:22:47     65s] SiteArray: use 110,592 bytes
+[11/23 04:22:47     65s] SiteArray: current memory after site array memory allocation 2499.9M
+[11/23 04:22:47     65s] SiteArray: FP blocked sites are writable
+[11/23 04:22:47     65s] Layer info - lib-1st H=2, V=3.  Cell-FPin=1. Top-pin=2
+[11/23 04:22:47     65s] OPERPROF:       Starting Routing-Blockage-From-Wire-Via-StBox at level 4, MEM:2499.9M, EPOCH TIME: 1795396967.682734
+[11/23 04:22:47     65s] Process 561 wires and vias for routing blockage analysis
+[11/23 04:22:47     65s] OPERPROF:       Finished Routing-Blockage-From-Wire-Via-StBox at level 4, CPU:0.000, REAL:0.000, MEM:2499.9M, EPOCH TIME: 1795396967.682973
+[11/23 04:22:47     65s] SiteArray: number of non floorplan blocked sites for llg default is 14055
+[11/23 04:22:47     65s] Atter site array init, number of instance map data is 0.
+[11/23 04:22:47     65s] OPERPROF:     Finished SiteArray-Init-FPlan at level 3, CPU:0.000, REAL:0.003, MEM:2499.9M, EPOCH TIME: 1795396967.683161
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:22:47     65s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:22:47     65s] OPERPROF:   Finished SiteArray-Init at level 2, CPU:0.000, REAL:0.003, MEM:2499.9M, EPOCH TIME: 1795396967.683421
+[11/23 04:22:47     65s] Begin checking placement ... (start mem=2499.9M, init mem=2499.9M)
+[11/23 04:22:47     65s] Begin checking exclusive groups violation ...
+[11/23 04:22:47     65s] There are 0 groups to check, max #box is 0, total #box is 0
+[11/23 04:22:47     65s] Finished checking exclusive groups violations. Found 0 Vio.
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] Running CheckPlace using 1 thread in normal mode...
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] ...checkPlace normal is done!
+[11/23 04:22:47     65s] OPERPROF:   Starting checkPlace/Vio-Check at level 2, MEM:2499.9M, EPOCH TIME: 1795396967.694632
+[11/23 04:22:47     65s] OPERPROF:   Finished checkPlace/Vio-Check at level 2, CPU:0.000, REAL:0.001, MEM:2499.9M, EPOCH TIME: 1795396967.695211
+[11/23 04:22:47     65s] *info: Placed = 732            (Fixed = 4)
+[11/23 04:22:47     65s] *info: Unplaced = 0           
+[11/23 04:22:47     65s] Placement Density:49.98%(12746/25501)
+[11/23 04:22:47     65s] Placement Density (including fixed std cells):49.98%(12746/25501)
+[11/23 04:22:47     65s] Cell statistics_unit LLGs are deleted
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:741).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] # Resetting pin-track-align track data.
+[11/23 04:22:47     65s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:22:47     65s] Finished check_place (total: cpu=0:00:00.0, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=2499.9M)
+[11/23 04:22:47     65s] OPERPROF: Finished checkPlace at level 1, CPU:0.010, REAL:0.018, MEM:2499.9M, EPOCH TIME: 1795396967.697099
+[11/23 04:22:47     65s] 0
+[11/23 04:22:47     65s] @innovus 28> 
+
+[11/23 04:22:47     65s] @innovus 28> route_eco
+route_eco
+[11/23 04:22:47     65s] ### Time Record (ecoRoute) is installed.
+[11/23 04:22:47     65s] **INFO: User settings:
+[11/23 04:22:47     65s] design_process_node                                                                 130
+[11/23 04:22:47     65s] route_detail_antenna_factor                                                         1.0
+[11/23 04:22:47     65s] route_detail_exp_enable_adv_polygon_checker                                         false
+[11/23 04:22:47     65s] route_detail_post_route_spread_wire                                                 auto
+[11/23 04:22:47     65s] route_detail_use_min_spacing_for_blockage                                           auto
+[11/23 04:22:47     65s] route_extract_third_party_compatible                                                false
+[11/23 04:22:47     65s] route_global_exp_timing_driven_std_delay                                            25.2
+[11/23 04:22:47     65s] route_global_exp_timing_driven_use_tif_timing_engine_for_import_design              false
+[11/23 04:22:47     65s] route_strict_honor_route_rule                                                       false
+[11/23 04:22:47     65s] setNanoRouteMode -drouteStartIteration                                              0
+[11/23 04:22:47     65s] setActiveLogicViewMode -keepHighFanoutCriticalInsts                                 false
+[11/23 04:22:47     65s] getDelayCalMode -engine                                                             aae
+[11/23 04:22:47     65s] getExtractRCMode -minNetTermNrToBeInMem                                             50
+[11/23 04:22:47     65s] getIlmMode -keepHighFanoutCriticalInsts                                             false
+[11/23 04:22:47     65s] getImportMode -config                                                               true
+[11/23 04:22:47     65s] get_power_analysis_mode -honor_net_activity_for_tcf                                 false
+[11/23 04:22:47     65s] get_power_analysis_mode -honor_sublevel_activity                                    true
+[11/23 04:22:47     65s] getNanoRouteMode -drouteStartIteration                                              0
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] route_global_detail
+[11/23 04:22:47     65s] 
+[11/23 04:22:47     65s] #Start route_global_detail on Mon Nov 23 04:22:47 2026
+[11/23 04:22:47     65s] #
+[11/23 04:22:47     65s] ### Time Record (route_global_detail) is installed.
+[11/23 04:22:47     65s] ### Time Record (Pre Callback) is installed.
+[11/23 04:22:47     65s] Closing parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_fL5q7F.rcdb.d': 788 access done (mem: 2499.859M)
+[11/23 04:22:47     65s] eee: RC Grid memory freed = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:22:47     65s] ### Time Record (Pre Callback) is uninstalled.
+[11/23 04:22:47     65s] ### Time Record (DB Import) is installed.
+[11/23 04:22:47     65s] ### Time Record (Timing Data Generation) is installed.
+[11/23 04:22:47     65s] ### Time Record (Timing Data Generation) is uninstalled.
+[11/23 04:22:47     65s] #WARNING (NRDB-407) pitch for LAYER TopMetal1 is defined too small, reset to 2280
+[11/23 04:22:47     65s] ### Net info: total nets: 910
+[11/23 04:22:47     65s] ### Net info: dirty nets: 0
+[11/23 04:22:47     65s] ### Net info: marked as disconnected nets: 0
+[11/23 04:22:47     65s] ### Net info: fully routed nets: 788
+[11/23 04:22:47     65s] ### Net info: trivial (< 2 pins) nets: 122
+[11/23 04:22:47     65s] ### Net info: unrouted nets: 0
+[11/23 04:22:47     65s] ### Net info: re-extraction nets: 0
+[11/23 04:22:47     65s] ### Net info: ignored nets: 0
+[11/23 04:22:47     65s] ### Net info: skip routing nets: 0
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] ### import design signature (2): route=71728060 fixed_route=433560872 flt_obj=0 vio=1905142130 swire=282492057 shield_wire=1 net_attr=1689195271 dirty_area=0 del_dirty_area=0 cell=176194941 placement=1704396812 pin_access=1 inst_pattern=1 inst_orient=1 via=2143274293 routing_via=1 timing=433560872 sns=433560872
+[11/23 04:22:47     65s] ### Time Record (DB Import) is uninstalled.
+[11/23 04:22:47     65s] #NanoRoute Version 23.10-p003_1 NR240109-1512/23_10-UB
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] #Skip comparing routing design signature in db-snapshot flow
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] ### Time Record (Data Preparation) is installed.
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] ### Time Record (Data Preparation) is uninstalled.
+[11/23 04:22:47     65s] ### Time Record (Global Routing) is installed.
+[11/23 04:22:47     65s] ### Time Record (Global Routing) is uninstalled.
+[11/23 04:22:47     65s] #Total number of trivial nets (e.g. < 2 pins) = 122 (skipped).
+[11/23 04:22:47     65s] #Total number of routable nets = 788.
+[11/23 04:22:47     65s] #Total number of nets in the design = 910.
+[11/23 04:22:47     65s] #2 routable nets do not have any wires.
+[11/23 04:22:47     65s] #786 routable nets have routed wires.
+[11/23 04:22:47     65s] #2 nets will be global routed.
+[11/23 04:22:47     65s] #5 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+[11/23 04:22:47     65s] ### Time Record (Data Preparation) is installed.
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] #Start routing data preparation on Mon Nov 23 04:22:47 2026
+[11/23 04:22:47     65s] #
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:47     65s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:48     65s] ### Time Record (Cell Pin Access) is installed.
+[11/23 04:22:48     65s] #Restoring pin access data from file /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/db/DB.statistics_unit.ECO.insert_buf4_01.enc/statistics_unit.apa ...
+[11/23 04:22:48     65s] #Done restoring pin access data
+[11/23 04:22:48     65s] #Initial pin access analysis.
+[11/23 04:22:48     66s] #Detail pin access analysis.
+[11/23 04:22:48     66s] ### Time Record (Cell Pin Access) is uninstalled.
+[11/23 04:22:48     66s] # Metal1       V   Track-Pitch = 0.4800    Line-2-Via Pitch = 0.3650
+[11/23 04:22:48     66s] # Metal2       H   Track-Pitch = 0.4200    Line-2-Via Pitch = 0.4100
+[11/23 04:22:48     66s] # Metal3       V   Track-Pitch = 0.4800    Line-2-Via Pitch = 0.4100
+[11/23 04:22:48     66s] # Metal4       H   Track-Pitch = 0.4200    Line-2-Via Pitch = 0.4100
+[11/23 04:22:48     66s] # Metal5       V   Track-Pitch = 0.4800    Line-2-Via Pitch = 0.4100
+[11/23 04:22:48     66s] # TopMetal1    H   Track-Pitch = 2.5200    Line-2-Via Pitch = 3.2800
+[11/23 04:22:48     66s] #WARNING (NRAG-44) Track pitch is too small compared with line-2-via pitch.
+[11/23 04:22:48     66s] # TopMetal2    V   Track-Pitch = 4.0000    Line-2-Via Pitch = 4.0000
+[11/23 04:22:48     66s] #Bottom routing layer index=1(Metal1), bottom routing layer for shielding=1(Metal1), bottom shield layer=1(Metal1)
+[11/23 04:22:48     66s] #shield_bottom_stripe_layer=1(Metal1), shield_top_stripe_layer=7(TopMetal2)
+[11/23 04:22:48     66s] #pin_access_rlayer=2(Metal2)
+[11/23 04:22:48     66s] #shield_top_dpt_rlayer=-1 top_rlayer=7 top_trim_metal_rlayer=-1 rlayer_lowest=1 bottom_rlayer=1
+[11/23 04:22:48     66s] #enable_trim_layer_shield=F enable_dpt_layer_shield=F has_line_end_grid=F
+[11/23 04:22:48     66s] #enable_dpt_layer_shield=F
+[11/23 04:22:48     66s] #has_line_end_grid=F
+[11/23 04:22:48     66s] #Processed 1/0 dirty instance, 1/5 dirty terms, 0/0 dirty fterms, 0/0 dirty pgterms, 0/0 misc dirty regions(1 inst marked dirty, reset pre-exisiting dirty flag on 1 inst, 0 nets marked need extraction)
+[11/23 04:22:48     66s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2162.89 (MB), peak = 2196.43 (MB)
+[11/23 04:22:48     66s] #Regenerating Ggrids automatically.
+[11/23 04:22:48     66s] #Auto generating G-grids with size=15 tracks, using layer Metal3's pitch = 0.4800.
+[11/23 04:22:48     66s] #Using automatically generated G-grids.
+[11/23 04:22:57     75s] #Done routing data preparation.
+[11/23 04:22:57     75s] #cpu time = 00:00:10, elapsed time = 00:00:10, memory = 2306.85 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Finished routing data preparation on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Cpu time = 00:00:10
+[11/23 04:22:57     75s] #Elapsed time = 00:00:10
+[11/23 04:22:57     75s] #Increased memory = 154.93 (MB)
+[11/23 04:22:57     75s] #Total memory = 2306.94 (MB)
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is uninstalled.
+[11/23 04:22:57     75s] #Peak memory = 2307.36 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### Time Record (Global Routing) is installed.
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Start global routing on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Start global routing initialization on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Number of eco nets is 2
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Start global routing data preparation on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### build_merged_routing_blockage_rect_list starts on Mon Nov 23 04:22:57 2026 with memory = 2307.02 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### build_merged_routing_blockage_rect_list cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #Start routing resource analysis on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### init_is_bin_blocked starts on Mon Nov 23 04:22:57 2026 with memory = 2307.04 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### init_is_bin_blocked cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### PDHT_Row_Thread::compute_flow_cap starts on Mon Nov 23 04:22:57 2026 with memory = 2307.16 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### PDHT_Row_Thread::compute_flow_cap cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### adjust_flow_cap starts on Mon Nov 23 04:22:57 2026 with memory = 2307.26 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### adjust_flow_cap cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### adjust_flow_per_partial_route_obs starts on Mon Nov 23 04:22:57 2026 with memory = 2307.26 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### adjust_flow_per_partial_route_obs cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### set_via_blocked starts on Mon Nov 23 04:22:57 2026 with memory = 2307.26 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### set_via_blocked cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### copy_flow starts on Mon Nov 23 04:22:57 2026 with memory = 2307.26 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### copy_flow cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #Routing resource analysis is done on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### report_flow_cap starts on Mon Nov 23 04:22:57 2026 with memory = 2307.27 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] #  Resource Analysis:
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #               Routing  #Avail      #Track     #Total     %Gcell
+[11/23 04:22:57     75s] #  Layer      Direction   Track     Blocked      Gcell    Blocked
+[11/23 04:22:57     75s] #  --------------------------------------------------------------
+[11/23 04:22:57     75s] #  Metal1         V         131         285         784    64.54%
+[11/23 04:22:57     75s] #  Metal2         H         288         190         784     0.00%
+[11/23 04:22:57     75s] #  Metal3         V         268         148         784     3.06%
+[11/23 04:22:57     75s] #  Metal4         H         386          92         784     0.00%
+[11/23 04:22:57     75s] #  Metal5         V         357          59         784     0.00%
+[11/23 04:22:57     75s] #  TopMetal1       H          38          18         784    23.09%
+[11/23 04:22:57     75s] #  TopMetal2       V          38          12         784    20.92%
+[11/23 04:22:57     75s] #  --------------------------------------------------------------
+[11/23 04:22:57     75s] #  Total                   1507      33.31%        5488    15.94%
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### report_flow_cap cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### analyze_m2_tracks starts on Mon Nov 23 04:22:57 2026 with memory = 2307.27 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### analyze_m2_tracks cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### report_initial_resource starts on Mon Nov 23 04:22:57 2026 with memory = 2307.28 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### report_initial_resource cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### mark_pg_pins_accessibility starts on Mon Nov 23 04:22:57 2026 with memory = 2307.29 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### mark_pg_pins_accessibility cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### set_net_region starts on Mon Nov 23 04:22:57 2026 with memory = 2307.29 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### set_net_region cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Global routing data preparation is done on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2307.30 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### prepare_level starts on Mon Nov 23 04:22:57 2026 with memory = 2307.30 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### init level 1 starts on Mon Nov 23 04:22:57 2026 with memory = 2307.32 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### init level 1 cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### Level 1 hgrid = 28 X 28
+[11/23 04:22:57     75s] ### prepare_level_flow starts on Mon Nov 23 04:22:57 2026 with memory = 2307.36 (MB), peak = 2307.36 (MB)
+[11/23 04:22:57     75s] ### prepare_level_flow cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### prepare_level cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Global routing initialization is done on Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2307.37 (MB), peak = 2307.37 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #start global routing iteration 1...
+[11/23 04:22:57     75s] ### init_flow_edge starts on Mon Nov 23 04:22:57 2026 with memory = 2307.43 (MB), peak = 2307.43 (MB)
+[11/23 04:22:57     75s] ### init_flow_edge cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### routing at level 1 (topmost level) iter 0
+[11/23 04:22:57     75s] ### measure_qor starts on Mon Nov 23 04:22:57 2026 with memory = 2308.00 (MB), peak = 2308.00 (MB)
+[11/23 04:22:57     75s] ### measure_congestion starts on Mon Nov 23 04:22:57 2026 with memory = 2308.00 (MB), peak = 2308.00 (MB)
+[11/23 04:22:57     75s] ### measure_congestion cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### measure_qor cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2308.00 (MB), peak = 2308.00 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #start global routing iteration 2...
+[11/23 04:22:57     75s] ### routing at level 1 (topmost level) iter 1
+[11/23 04:22:57     75s] ### measure_qor starts on Mon Nov 23 04:22:57 2026 with memory = 2308.00 (MB), peak = 2308.00 (MB)
+[11/23 04:22:57     75s] ### measure_congestion starts on Mon Nov 23 04:22:57 2026 with memory = 2308.00 (MB), peak = 2308.00 (MB)
+[11/23 04:22:57     75s] ### measure_congestion cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### measure_qor cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2308.00 (MB), peak = 2308.00 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### route_end starts on Mon Nov 23 04:22:57 2026 with memory = 2308.02 (MB), peak = 2308.02 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Total number of trivial nets (e.g. < 2 pins) = 122 (skipped).
+[11/23 04:22:57     75s] #Total number of routable nets = 788.
+[11/23 04:22:57     75s] #Total number of nets in the design = 910.
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #788 routable nets have routed wires.
+[11/23 04:22:57     75s] #5 detail routed (routable) nets have been constrained (e.g. have preferred extra spacing, require shielding etc.)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Routed nets constraints summary:
+[11/23 04:22:57     75s] #-----------------------------
+[11/23 04:22:57     75s] #        Rules   Unconstrained  
+[11/23 04:22:57     75s] #-----------------------------
+[11/23 04:22:57     75s] #      Default               2  
+[11/23 04:22:57     75s] #     CTS_2W2S               0  
+[11/23 04:22:57     75s] #-----------------------------
+[11/23 04:22:57     75s] #        Total               2  
+[11/23 04:22:57     75s] #-----------------------------
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Routing constraints summary of the whole design:
+[11/23 04:22:57     75s] #---------------------------------------------------------
+[11/23 04:22:57     75s] #        Rules   Pref Layer   Avoid Detour   Unconstrained  
+[11/23 04:22:57     75s] #---------------------------------------------------------
+[11/23 04:22:57     75s] #      Default            0              0             783  
+[11/23 04:22:57     75s] #     CTS_2W2S            5              5               0  
+[11/23 04:22:57     75s] #---------------------------------------------------------
+[11/23 04:22:57     75s] #        Total            5              5             783  
+[11/23 04:22:57     75s] #---------------------------------------------------------
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### adjust_flow_per_partial_route_obs starts on Mon Nov 23 04:22:57 2026 with memory = 2308.03 (MB), peak = 2308.03 (MB)
+[11/23 04:22:57     75s] ### adjust_flow_per_partial_route_obs cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### cal_base_flow starts on Mon Nov 23 04:22:57 2026 with memory = 2308.03 (MB), peak = 2308.03 (MB)
+[11/23 04:22:57     75s] ### init_flow_edge starts on Mon Nov 23 04:22:57 2026 with memory = 2308.03 (MB), peak = 2308.03 (MB)
+[11/23 04:22:57     75s] ### init_flow_edge cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### cal_flow starts on Mon Nov 23 04:22:57 2026 with memory = 2308.03 (MB), peak = 2308.28 (MB)
+[11/23 04:22:57     75s] ### cal_flow cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### cal_base_flow cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### report_overcon starts on Mon Nov 23 04:22:57 2026 with memory = 2308.05 (MB), peak = 2308.28 (MB)
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #  Congestion Analysis: [11/23 04:22:57     75s]   Flow/Cap(blocked Gcells are excluded)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #                 OverCon          
+[11/23 04:22:57     75s] #                  #Gcell    %Gcell
+[11/23 04:22:57     75s] #     Layer           (1)--------------   OverCon
+[11/23 04:22:57     75s] #  --------------------------------
+[11/23 04:22:57     75s] #  Metal1       0.34        0(0.00%)   (0.00%)
+     0.40  [11/23 04:22:57     75s] #  Metal2        0(0.00%)   (0.00%)
+     0.33  [11/23 04:22:57     75s] #  Metal3        0(0.00%)   (0.00%)
+     0.19  [11/23 04:22:57     75s] #  Metal4        0(0.00%)   (0.00%)
+     0.14  [11/23 04:22:57     75s] #  Metal5        0(0.00%)   (0.00%)
+     0.19  [11/23 04:22:57     75s] #  TopMetal1      0(0.00%)   (0.00%)
+     0.00  [11/23 04:22:57     75s] #  TopMetal2      0(0.00%)   (0.00%)
+--------------[11/23 04:22:57     75s] #  --------------------------------
+[11/23 04:22:57     75s] #     Total      0(0.00%)   (0.00%)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #  The worst congested Gcell overcon (routing demand over resource in number of tracks) = 1
+[11/23 04:22:57     75s] #  Overflow after GR: 0.00% H + 0.00% V
+[11/23 04:22:57     75s] #
+### report_overcon cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### cal_base_flow starts on Mon Nov 23 04:22:57 2026 with memory = 2308.08 (MB), peak = 2308.28 (MB)
+[11/23 04:22:57     75s] ### init_flow_edge starts on Mon Nov 23 04:22:57 2026 with memory = 2308.08 (MB), peak = 2308.28 (MB)
+[11/23 04:22:57     75s] ### init_flow_edge cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### cal_flow starts on Mon Nov 23 04:22:57 2026 with memory = 2308.08 (MB), peak = 2308.34 (MB)
+[11/23 04:22:57     75s] ### cal_flow cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### cal_base_flow cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### generate_cong_map_content starts on Mon Nov 23 04:22:57 2026 with memory = 2308.08 (MB), peak = 2308.34 (MB)
+[11/23 04:22:57     75s] ### generate_cong_map_content cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### update starts on Mon Nov 23 04:22:57 2026 with memory = 2308.09 (MB), peak = 2308.34 (MB)
+[11/23 04:22:57     75s] #Complete Global Routing.
+[11/23 04:22:57     75s] #Total number of nets with non-default rule or having extra spacing = 5
+[11/23 04:22:57     75s] #Total wire length = 28621 um.
+[11/23 04:22:57     75s] #Total half perimeter of net bounding box = 25350 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal1 = 822 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal2 = 9199 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal3 = 7703 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal4 = 9542 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal5 = 1355 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER TopMetal1 = 0 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER TopMetal2 = 0 um.
+[11/23 04:22:57     75s] #Total number of vias = 5099
+[11/23 04:22:57     75s] #Up-Via Summary (total 5099):
+[11/23 04:22:57     75s] #           
+[11/23 04:22:57     75s] #-----------------------
+[11/23 04:22:57     75s] # Metal1           2550
+[11/23 04:22:57     75s] # Metal2           1942
+[11/23 04:22:57     75s] # Metal3            487
+[11/23 04:22:57     75s] # Metal4            120
+[11/23 04:22:57     75s] #-----------------------
+[11/23 04:22:57     75s] #                  5099 
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### update cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### report_overcon starts on Mon Nov 23 04:22:57 2026 with memory = 2308.12 (MB), peak = 2308.54 (MB)
+[11/23 04:22:57     75s] ### report_overcon cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### report_overcon starts on Mon Nov 23 04:22:57 2026 with memory = 2308.12 (MB), peak = 2308.54 (MB)
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] #Max overcon = 0 track.
+[11/23 04:22:57     75s] #Total overcon = 0.00%.
+[11/23 04:22:57     75s] #Worst layer Gcell overcon rate = 0.00%.
+[11/23 04:22:57     75s] ### report_overcon cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### route_end cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### global_route design signature (5): route=1835562594 net_attr=2066565123
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Global routing statistics:
+[11/23 04:22:57     75s] #Cpu time = 00:00:00
+[11/23 04:22:57     75s] #Elapsed time = 00:00:00
+[11/23 04:22:57     75s] #Increased memory = 1.20 (MB)
+[11/23 04:22:57     75s] #Total memory = 2308.14 (MB)
+[11/23 04:22:57     75s] ### Time Record (Global Routing) is uninstalled.
+[11/23 04:22:57     75s] #Peak memory = 2308.54 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Finished global routing on [11/23 04:22:57     75s] ### Time Record (Data Preparation) is installed.
+Mon Nov 23 04:22:57 2026
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is uninstalled.
+[11/23 04:22:57     75s] ### track-assign external-init starts on Mon Nov 23 04:22:57 2026 with memory = 2308.15 (MB), peak = 2308.54 (MB)
+[11/23 04:22:57     75s] ### Time Record (Track Assignment) is installed.
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is installed.
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is uninstalled.
+[11/23 04:22:57     75s] ### Time Record (Track Assignment) is uninstalled.
+[11/23 04:22:57     75s] ### track-assign external-init cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2308.15 (MB), peak = 2308.54 (MB)
+[11/23 04:22:57     75s] ### track-assign engine-init starts on Mon Nov 23 04:22:57 2026 with memory = 2308.16 (MB), peak = 2308.54 (MB)
+[11/23 04:22:57     75s] ### Time Record (Track Assignment) is installed.
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### track-assign engine-init cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### track-assign core-engine starts on Mon Nov 23 04:22:57 2026 with memory = 2308.22 (MB), peak = 2308.54 (MB)
+[11/23 04:22:57     75s] #Start Track Assignment.
+[11/23 04:22:57     75s] #Done with 0 horizontal wires in 1 hboxes and 0 vertical wires in 1 hboxes.
+[11/23 04:22:57     75s] #Done with 0 horizontal wires in 1 hboxes and 0 vertical wires in 1 hboxes.
+[11/23 04:22:57     75s] #Complete Track Assignment.
+[11/23 04:22:57     75s] #Total number of nets with non-default rule or having extra spacing = 5
+[11/23 04:22:57     75s] #Total wire length = 28621 um.
+[11/23 04:22:57     75s] #Total half perimeter of net bounding box = 25350 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal1 = 822 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal2 = 9199 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal3 = 7703 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal4 = 9542 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal5 = 1355 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER TopMetal1 = 0 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER TopMetal2 = 0 um.
+[11/23 04:22:57     75s] #Total number of vias = 5099
+[11/23 04:22:57     75s] #Up-Via Summary (total 5099):
+[11/23 04:22:57     75s] #           
+[11/23 04:22:57     75s] #-----------------------
+[11/23 04:22:57     75s] # Metal1           2550
+[11/23 04:22:57     75s] # Metal2           1942
+[11/23 04:22:57     75s] # Metal3            487
+[11/23 04:22:57     75s] # Metal4            120
+[11/23 04:22:57     75s] #-----------------------
+[11/23 04:22:57     75s] #                  5099 
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] ### track_assign design signature (8): route=1835562594
+[11/23 04:22:57     75s] ### track-assign core-engine cpu:00:00:00, real:00:00:00, mem:2.3 GB, peak:2.3 GB
+[11/23 04:22:57     75s] ### Time Record (Track Assignment) is uninstalled.
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2308.57 (MB), peak = 2308.99 (MB)
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #number of short segments in preferred routing layers
+[11/23 04:22:57     75s] #	
+[11/23 04:22:57     75s] #	
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Routing data preparation, pin analysis, global routing and track assignment statistics:
+[11/23 04:22:57     75s] #Cpu time = 00:00:10
+[11/23 04:22:57     75s] #Elapsed time = 00:00:10
+[11/23 04:22:57     75s] #Increased memory = 156.70 (MB)
+[11/23 04:22:57     75s] #Total memory = 2308.61 (MB)
+[11/23 04:22:57     75s] #Peak memory = 2308.99 (MB)
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Detail Routing) is installed.
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is installed.
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is uninstalled.
+[11/23 04:22:57     75s] ### drc_pitch = 4000 (  4.0000 um) drc_range = 3000 (  3.0000 um) route_pitch = 3900 (  3.9000 um) patch_pitch = 8720 (  8.7200 um) top_route_layer = 7 top_pin_layer = 7
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Start Detail Routing..
+[11/23 04:22:57     75s] #start initial detail routing ...
+[11/23 04:22:57     75s] ### Design has 0 dirty nets, 2 dirty-areas)
+[11/23 04:22:57     75s] # ECO: 4.00% of the total area was rechecked for DRC, and 4.00% required routing.
+[11/23 04:22:57     75s] #   number of violations = 0
+[11/23 04:22:57     75s] #1 out of 732 instances (0.1%) need to be verified(marked ipoed), dirty area = 0.0%.
+[11/23 04:22:57     75s] #0.00% of the total area is being checked for drcs
+[11/23 04:22:57     75s] #0.0% of the total area was checked
+[11/23 04:22:57     75s] ### Gcell dirty-map stats: routing = 6.25%, drc-check-only = 5.36%, dirty-area = 0.26%
+[11/23 04:22:57     75s] #   number of violations = 0
+[11/23 04:22:57     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2318.17 (MB), peak = 2352.10 (MB)
+[11/23 04:22:57     75s] #Complete Detail Routing.
+[11/23 04:22:57     75s] #Total number of nets with non-default rule or having extra spacing = 5
+[11/23 04:22:57     75s] #Total wire length = 28622 um.
+[11/23 04:22:57     75s] #Total half perimeter of net bounding box = 25350 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal1 = 822 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal2 = 9200 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal3 = 7703 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal4 = 9542 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER Metal5 = 1355 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER TopMetal1 = 0 um.
+[11/23 04:22:57     75s] #Total wire length on LAYER TopMetal2 = 0 um.
+[11/23 04:22:57     75s] #Total number of vias = 5099
+[11/23 04:22:57     75s] #Up-Via Summary (total 5099):
+[11/23 04:22:57     75s] #           
+[11/23 04:22:57     75s] #-----------------------
+[11/23 04:22:57     75s] # Metal1           2550
+[11/23 04:22:57     75s] # Metal2           1942
+[11/23 04:22:57     75s] # Metal3            487
+[11/23 04:22:57     75s] # Metal4            120
+[11/23 04:22:57     75s] #-----------------------
+[11/23 04:22:57     75s] #                  5099 
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #Total number of DRC violations = 0
+[11/23 04:22:57     75s] ### Time Record (Detail Routing) is uninstalled.
+[11/23 04:22:57     75s] #Cpu time = 00:00:00
+[11/23 04:22:57     75s] #Elapsed time = 00:00:00
+[11/23 04:22:57     75s] #Increased memory = 9.46 (MB)
+[11/23 04:22:57     75s] #Total memory = 2318.08 (MB)
+[11/23 04:22:57     75s] #Peak memory = 2352.10 (MB)
+[11/23 04:22:57     75s] ### Time Record (Antenna Fixing) is installed.
+[11/23 04:22:57     75s] #
+[11/23 04:22:57     75s] #start routing for process antenna violation fix ...
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is installed.
+[11/23 04:22:57     75s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:22:57     75s] ### Time Record (Data Preparation) is uninstalled.
+[11/23 04:22:57     75s] ### drc_pitch = 4000 (  4.0000 um) drc_range = 3000 (  3.0000 um) route_pitch = 3900 (  3.9000 um) patch_pitch = 8720 (  8.7200 um) top_route_layer = 7 top_pin_layer = 7
+[11/23 04:22:57     75s] #WARNING (EMS-27) Message (NRIF-95) has exceeded the current message display limit of 20.
+[11/23 04:22:57     75s] #To increase the message display limit, refer to the product command reference manual.
+[11/23 04:22:58     75s] #cpu time = 00:00:00, elapsed time = 00:00:00, memory = 2317.51 (MB), peak = 2352.10 (MB)
+[11/23 04:22:58     75s] #
+[11/23 04:22:58     75s] #Total number of nets with non-default rule or having extra spacing = 5
+[11/23 04:22:58     75s] #Total wire length = 28622 um.
+[11/23 04:22:58     75s] #Total half perimeter of net bounding box = 25350 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal1 = 822 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal2 = 9200 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal3 = 7703 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal4 = 9542 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal5 = 1355 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER TopMetal1 = 0 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER TopMetal2 = 0 um.
+[11/23 04:22:58     75s] #Total number of vias = 5099
+[11/23 04:22:58     75s] #Up-Via Summary (total 5099):
+[11/23 04:22:58     75s] #           
+[11/23 04:22:58     75s] #-----------------------
+[11/23 04:22:58     75s] # Metal1           2550
+[11/23 04:22:58     75s] # Metal2           1942
+[11/23 04:22:58     75s] # Metal3            487
+[11/23 04:22:58     75s] # Metal4            120
+[11/23 04:22:58     75s] #-----------------------
+[11/23 04:22:58     75s] #                  5099 
+[11/23 04:22:58     75s] #
+[11/23 04:22:58     75s] #Total number of DRC violations = 0
+[11/23 04:22:58     75s] #Total number of process antenna violations = 0
+[11/23 04:22:58     75s] #Total number of net violated process antenna rule = 0
+[11/23 04:22:58     75s] #
+[11/23 04:22:58     75s] #
+[11/23 04:22:58     75s] #Total number of nets with non-default rule or having extra spacing = 5
+[11/23 04:22:58     75s] #Total wire length = 28622 um.
+[11/23 04:22:58     75s] #Total half perimeter of net bounding box = 25350 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal1 = 822 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal2 = 9200 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal3 = 7703 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal4 = 9542 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER Metal5 = 1355 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER TopMetal1 = 0 um.
+[11/23 04:22:58     75s] #Total wire length on LAYER TopMetal2 = 0 um.
+[11/23 04:22:58     75s] #Total number of vias = 5099
+[11/23 04:22:58     75s] #Up-Via Summary (total 5099):
+[11/23 04:22:58     75s] #           
+[11/23 04:22:58     75s] #-----------------------
+[11/23 04:22:58     75s] # Metal1           2550
+[11/23 04:22:58     75s] # Metal2           1942
+[11/23 04:22:58     75s] # Metal3            487
+[11/23 04:22:58     75s] # Metal4            120
+[11/23 04:22:58     75s] #-----------------------
+[11/23 04:22:58     75s] #                  5099 
+[11/23 04:22:58     75s] #
+[11/23 04:22:58     75s] #Total number of DRC violations = 0
+[11/23 04:22:58     75s] #Total number of process antenna violations = 0
+[11/23 04:22:58     75s] #Total number of net violated process antenna rule = 0
+[11/23 04:22:58     75s] ### Gcell dirty-map stats: routing = 6.25%, drc-check-only = 5.36%, dirty-area = 0.26%
+[11/23 04:22:58     75s] #
+[11/23 04:22:58     75s] ### Time Record (Antenna Fixing) is uninstalled.
+[11/23 04:22:58     75s] #route_detail Statistics:
+[11/23 04:22:58     75s] #Cpu time = 00:00:00
+[11/23 04:22:58     75s] #Elapsed time = 00:00:00
+[11/23 04:22:58     75s] #Increased memory = 9.00 (MB)
+[11/23 04:22:58     75s] #Total memory = 2317.60 (MB)
+[11/23 04:22:58     75s] #Peak memory = 2352.10 (MB)
+[11/23 04:22:58     75s] ### global_detail_route design signature (17): route=1971568618 flt_obj=0 vio=1905142130 shield_wire=1
+[11/23 04:22:58     76s] ### Time Record (DB Export) is installed.
+[11/23 04:22:58     76s] ### export design design signature (18): route=1971568618 fixed_route=433560872 flt_obj=0 vio=1905142130 swire=282492057 shield_wire=1 net_attr=2140335376 dirty_area=0 del_dirty_area=0 cell=176194941 placement=1704397068 pin_access=1656040860 inst_pattern=1 inst_orient=1 via=2143274293 routing_via=1794334330 timing=433560872 sns=433560872
+[11/23 04:22:58     76s] ### Time Record (DB Export) is uninstalled.
+[11/23 04:22:58     76s] ### Time Record (Post Callback) is installed.
+[11/23 04:22:58     76s] ### Time Record (Post Callback) is uninstalled.
+[11/23 04:22:58     76s] #
+[11/23 04:22:58     76s] #route_global_detail statistics:
+[11/23 04:22:58     76s] #Cpu time = 00:00:10
+[11/23 04:22:58     76s] #Elapsed time = 00:00:10
+[11/23 04:22:58     76s] #Increased memory = 109.99 (MB)
+[11/23 04:22:58     76s] #Total memory = 2256.29 (MB)
+[11/23 04:22:58     76s] #Peak memory = 2352.10 (MB)
+[11/23 04:22:58     76s] #Number of warnings = 23
+[11/23 04:22:58     76s] #Total number of warnings = 24
+[11/23 04:22:58     76s] #Number of fails = 0
+[11/23 04:22:58     76s] #Total number of fails = 0
+[11/23 04:22:58     76s] #Complete route_global_detail on Mon Nov 23 04:22:58 2026
+[11/23 04:22:58     76s] #
+[11/23 04:22:58     76s] ### Time Record (route_global_detail) is uninstalled.
+[11/23 04:22:58     76s] ### Time Record (ecoRoute) is uninstalled.
+[11/23 04:22:58     76s] #
+[11/23 04:22:58     76s] #  Scalability Statistics
+[11/23 04:22:58     76s] #
+[11/23 04:22:58     76s] #-------------------------+---------+-------------+------------+
+[11/23 04:22:58     76s] #  ecoRoute               | cpu time| elapsed time| scalability|
+[11/23 04:22:58     76s] #-------------------------+---------+-------------+------------+
+[11/23 04:22:58     76s] #  Pre Callback           | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Post Callback          | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Timing Data Generation | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  DB Import              | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  DB Export              | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Cell Pin Access        | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Data Preparation       | 00:00:10|     00:00:10|         1.0|
+[11/23 04:22:58     76s] #  Global Routing         | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Track Assignment       | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Detail Routing         | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Antenna Fixing         | 00:00:00|     00:00:00|         1.0|
+[11/23 04:22:58     76s] #  Entire Command         | 00:00:11|     00:00:11|         1.0|
+[11/23 04:22:58     76s] #-------------------------+---------+-------------+------------+
+[11/23 04:22:58     76s] #
+[11/23 04:22:58     76s] @innovus 29> 
+
+[11/23 04:22:58     76s] @innovus 29> add_fillers \
+[11/23 04:22:58     76s] +     -base_cells $::env(ENV_FILLER_CELLS) \
+[11/23 04:22:58     76s] +     -prefix FILLERadd_fillers \
+    -base_cells $::env(ENV_FILLER_CELLS) \
+    -prefix FILLER
+**WARN: (IMPSP-5217):	add_fillers command is running on a postRoute database. It is recommended to be followed by eco_route -target command to make the DRC clean.
+[11/23 04:23:01     76s] Type 'man IMPSP-5217' for more detail.
+[11/23 04:23:01     76s] **Info: (IMPSP-2055): Transparent Filler Flow is OFF !
+[11/23 04:23:01     76s] 
+[11/23 04:23:01     76s] OPERPROF: Starting Placement-Add-Filler-Core-Engine
+ at level 1, MEM:2634.8M, EPOCH TIME: 1795396981.320850
+[11/23 04:23:01     76s] INFO: Restore Filler Flow is ON!
+[11/23 04:23:01     76s] OPERPROF:   Starting DPlace-Init-For-Physical at level 2, MEM:2634.8M, EPOCH TIME: 1795396981.321114
+[11/23 04:23:01     76s] OPERPROF:     Starting DPlace-Init at level 3, MEM:2634.8M, EPOCH TIME: 1795396981.321236
+[11/23 04:23:01     76s] Processing tracks to init pin-track alignment.
+[11/23 04:23:01     76s] z: 1, totalTracks: 1
+[11/23 04:23:01     76s] z: 3, totalTracks: 1
+[11/23 04:23:01     76s] z: 5, totalTracks: 1
+[11/23 04:23:01     76s] z: 7, totalTracks: 1
+[11/23 04:23:01     76s] #spOpts: N=130 hrOri=1 hrSnap=1 rpCkHalo=4 
+[11/23 04:23:01     76s] Cell statistics_unit LLGs are deleted
+[11/23 04:23:01     76s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] # Building statistics_unit llgBox search-tree.
+[11/23 04:23:01     76s] OPERPROF:       Starting SiteArray-Init at level 4, MEM:2634.8M, EPOCH TIME: 1795396981.322287
+[11/23 04:23:01     76s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] OPERPROF:         Starting SiteArray-Init-FPlan at level 5, MEM:2634.8M, EPOCH TIME: 1795396981.322442
+[11/23 04:23:01     76s] Max number of tech site patterns supported in site array is 256.
+[11/23 04:23:01     76s] Core basic site is CoreSite
+[11/23 04:23:01     76s] After signature check, allow fast init is false, keep pre-filter is true.
+[11/23 04:23:01     76s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[11/23 04:23:01     76s] SiteArray: non-trimmed site array dimensions = 42 x 349
+[11/23 04:23:01     76s] SiteArray: use 110,592 bytes
+[11/23 04:23:01     76s] SiteArray: current memory after site array memory allocation 2634.8M
+[11/23 04:23:01     76s] SiteArray: FP blocked sites are writable
+[11/23 04:23:01     76s] Layer info - lib-1st H=2, V=3.  Cell-FPin=1. Top-pin=2
+[11/23 04:23:01     76s] OPERPROF:           Starting Routing-Blockage-From-Wire-Via-StBox at level 6, MEM:2634.8M, EPOCH TIME: 1795396981.327681
+[11/23 04:23:01     76s] Process 14386 wires and vias for routing blockage analysis
+[11/23 04:23:01     76s] OPERPROF:           Finished Routing-Blockage-From-Wire-Via-StBox at level 6, CPU:0.000, REAL:0.004, MEM:2634.8M, EPOCH TIME: 1795396981.331526
+[11/23 04:23:01     76s] SiteArray: number of non floorplan blocked sites for llg default is 14055
+[11/23 04:23:01     76s] Atter site array init, number of instance map data is 0.
+[11/23 04:23:01     76s] OPERPROF:         Finished SiteArray-Init-FPlan at level 5, CPU:0.010, REAL:0.009, MEM:2634.8M, EPOCH TIME: 1795396981.331769
+[11/23 04:23:01     76s] 
+[11/23 04:23:01     76s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:23:01     76s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:23:01     76s] OPERPROF:       Finished SiteArray-Init at level 4, CPU:0.010, REAL:0.010, MEM:2634.8M, EPOCH TIME: 1795396981.332532
+[11/23 04:23:01     76s] OPERPROF:       Starting Placement-Init-SB-Tree at level 4, MEM:2634.8M, EPOCH TIME: 1795396981.332613
+[11/23 04:23:01     76s] OPERPROF:       Finished Placement-Init-SB-Tree at level 4, CPU:0.000, REAL:0.000, MEM:2634.8M, EPOCH TIME: 1795396981.332771
+[11/23 04:23:01     76s] [CPU] DPlace-Init (cpu=0:00:00.0, real=0:00:00.0, mem=2634.8MB).
+[11/23 04:23:01     76s] OPERPROF:     Finished DPlace-Init at level 3, CPU:0.010, REAL:0.012, MEM:2634.8M, EPOCH TIME: 1795396981.333009
+[11/23 04:23:01     76s] OPERPROF:   Finished DPlace-Init-For-Physical at level 2, CPU:0.010, REAL:0.012, MEM:2634.8M, EPOCH TIME: 1795396981.333064
+[11/23 04:23:01     76s] OPERPROF:   Starting Placement-Init-Reg-Wire-Search-Tree at level 2, MEM:2634.8M, EPOCH TIME: 1795396981.333115
+[11/23 04:23:01     76s]   Signal wire search tree: 14628 elements. (cpu=0:00:00.0, mem=0.0M)
+[11/23 04:23:01     76s] OPERPROF:   Finished Placement-Init-Reg-Wire-Search-Tree at level 2, CPU:0.000, REAL:0.004, MEM:2634.8M, EPOCH TIME: 1795396981.336687
+[11/23 04:23:01     76s] Restore filler instances time, CPU:0.030s,REAL:0.027s.
+[11/23 04:23:01     76s] *INFO: Total 2914 filler insts restored.
+[11/23 04:23:01     76s] For 2914 new insts, [11/23 04:23:01     76s] OPERPROF:   Starting Placement-Init-Reg-Wire-Search-Tree at level 2, MEM:2634.8M, EPOCH TIME: 1795396981.367916
+[11/23 04:23:01     76s] OPERPROF:   Finished Placement-Init-Reg-Wire-Search-Tree at level 2, CPU:0.000, REAL:0.000, MEM:2634.8M, EPOCH TIME: 1795396981.368056
+[11/23 04:23:01     76s] OPERPROF:   Starting Add-Filler-With-Cell-Map at level 2, MEM:2634.8M, EPOCH TIME: 1795396981.370468
+[11/23 04:23:01     76s] OPERPROF:     Starting Add-Filler-With-Cell-Map-Iter-1 at level 3, MEM:2634.8M, EPOCH TIME: 1795396981.370585
+[11/23 04:23:01     76s] OPERPROF:       Starting Add-Filler-With-Cell-Map/BatchGNCProcess-Beg at level 4, MEM:2634.8M, EPOCH TIME: 1795396981.370659
+[11/23 04:23:01     76s] OPERPROF:       Finished Add-Filler-With-Cell-Map/BatchGNCProcess-Beg at level 4, CPU:0.010, REAL:0.000, MEM:2634.8M, EPOCH TIME: 1795396981.370777
+[11/23 04:23:01     76s] OPERPROF:       Starting Add-Filler-With-Cell-Map/AddFiller at level 4, MEM:2634.8M, EPOCH TIME: 1795396981.370859
+[11/23 04:23:01     76s] OPERPROF:         Starting Add-Filler-Inst-In-Box at level 5, MEM:2634.8M, EPOCH TIME: 1795396981.371002
+[11/23 04:23:01     76s] AddFiller init all instances time CPU:0.000, REAL:0.000
+[11/23 04:23:01     76s] AddFiller main function time CPU:0.001, REAL:0.010
+[11/23 04:23:01     76s] Filler instance commit time CPU:0.000, REAL:0.000
+*INFO: Adding fillers to top-module.
+[11/23 04:23:01     76s] *INFO:   Added 1371 filler insts (cell sg13g2_decap_4 / prefix FILLER).
+[11/23 04:23:01     76s] *INFO:   Added 1546 filler insts (cell sg13g2_fill_1 / prefix FILLER).
+[11/23 04:23:01     76s] OPERPROF:         Finished Add-Filler-Inst-In-Box at level 5, CPU:0.020, REAL:0.011, MEM:2612.7M, EPOCH TIME: 1795396981.381747
+[11/23 04:23:01     76s] *INFO: Total 2917 filler insts added - prefix FILLER (CPU: 0:00:00.1).
+[11/23 04:23:01     76s] OPERPROF:       Finished Add-Filler-With-Cell-Map/AddFiller at level 4, CPU:0.020, REAL:0.011, MEM:2612.7M, EPOCH TIME: 1795396981.381914
+[11/23 04:23:01     76s] OPERPROF:       Starting Add-Filler-With-Cell-Map/BatchGNCProcess-End at level 4, MEM:2612.7M, EPOCH TIME: 1795396981.382028
+[11/23 04:23:01     76s] For 3 new insts, [11/23 04:23:01     76s] OPERPROF:       Finished Add-Filler-With-Cell-Map/BatchGNCProcess-End at level 4, CPU:0.000, REAL:0.000, MEM:2612.7M, EPOCH TIME: 1795396981.382194
+[11/23 04:23:01     76s] OPERPROF:     Finished Add-Filler-With-Cell-Map-Iter-1 at level 3, CPU:0.030, REAL:0.012, MEM:2612.7M, EPOCH TIME: 1795396981.382288
+[11/23 04:23:01     76s] OPERPROF:   Finished Add-Filler-With-Cell-Map at level 2, CPU:0.030, REAL:0.012, MEM:2612.7M, EPOCH TIME: 1795396981.382347
+[11/23 04:23:01     76s] OPERPROF:   Starting DPlace-Cleanup(full) at level 2, MEM:2612.7M, EPOCH TIME: 1795396981.382404
+[11/23 04:23:01     76s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:3658).
+[11/23 04:23:01     76s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] Cell statistics_unit LLGs are deleted
+[11/23 04:23:01     76s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:01     76s] # Resetting pin-track-align track data.
+[11/23 04:23:01     76s] OPERPROF:   Finished DPlace-Cleanup(full) at level 2, CPU:0.000, REAL:0.004, MEM:2596.6M, EPOCH TIME: 1795396981.386171
+[11/23 04:23:01     76s] OPERPROF: Finished Placement-Add-Filler-Core-Engine
+ at level 1, CPU:0.070, REAL:0.065, MEM:2596.6M, EPOCH TIME: 1795396981.386270
+@innovus 30> check_place
+[11/23 04:23:11     77s] OPERPROF: Starting checkPlace at level 1, MEM:2600.7M, EPOCH TIME: 1795396991.278207
+[11/23 04:23:11     77s] Processing tracks to init pin-track alignment.
+[11/23 04:23:11     77s] z: 1, totalTracks: 1
+[11/23 04:23:11     77s] z: 3, totalTracks: 1
+[11/23 04:23:11     77s] z: 5, totalTracks: 1
+[11/23 04:23:11     77s] z: 7, totalTracks: 1
+[11/23 04:23:11     77s] #spOpts: N=130 hrOri=1 hrSnap=1 rpCkHalo=4 
+[11/23 04:23:11     77s] Cell statistics_unit LLGs are deleted
+[11/23 04:23:11     77s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] # Building statistics_unit llgBox search-tree.
+[11/23 04:23:11     77s] OPERPROF:   Starting SiteArray-Init at level 2, MEM:2600.7M, EPOCH TIME: 1795396991.282418
+[11/23 04:23:11     77s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] OPERPROF:     Starting SiteArray-Init-FPlan at level 3, MEM:2600.7M, EPOCH TIME: 1795396991.282687
+[11/23 04:23:11     77s] Max number of tech site patterns supported in site array is 256.
+[11/23 04:23:11     77s] Core basic site is CoreSite
+[11/23 04:23:11     77s] After signature check, allow fast init is false, keep pre-filter is true.
+[11/23 04:23:11     77s] After signature check and other controls, allow fast init is false, keep pre-filter is false.
+[11/23 04:23:11     77s] SiteArray: non-trimmed site array dimensions = 42 x 349
+[11/23 04:23:11     77s] SiteArray: use 110,592 bytes
+[11/23 04:23:11     77s] SiteArray: current memory after site array memory allocation 2600.8M
+[11/23 04:23:11     77s] SiteArray: FP blocked sites are writable
+[11/23 04:23:11     77s] Layer info - lib-1st H=2, V=3.  Cell-FPin=1. Top-pin=2
+[11/23 04:23:11     77s] OPERPROF:       Starting Routing-Blockage-From-Wire-Via-StBox at level 4, MEM:2600.8M, EPOCH TIME: 1795396991.285310
+[11/23 04:23:11     77s] Process 561 wires and vias for routing blockage analysis
+[11/23 04:23:11     77s] OPERPROF:       Finished Routing-Blockage-From-Wire-Via-StBox at level 4, CPU:0.000, REAL:0.000, MEM:2600.8M, EPOCH TIME: 1795396991.285546
+[11/23 04:23:11     77s] SiteArray: number of non floorplan blocked sites for llg default is 14055
+[11/23 04:23:11     77s] Atter site array init, number of instance map data is 0.
+[11/23 04:23:11     77s] OPERPROF:     Finished SiteArray-Init-FPlan at level 3, CPU:0.000, REAL:0.003, MEM:2600.8M, EPOCH TIME: 1795396991.285871
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:23:11     77s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:23:11     77s] OPERPROF:   Finished SiteArray-Init at level 2, CPU:0.000, REAL:0.004, MEM:2600.8M, EPOCH TIME: 1795396991.286283
+Begin checking placement ... (start mem=2600.7M, init mem=2600.8M)
+[11/23 04:23:11     77s] Begin checking exclusive groups violation ...
+[11/23 04:23:11     77s] There are 0 groups to check, max #box is 0, total #box is 0
+[11/23 04:23:11     77s] Finished checking exclusive groups violations. Found 0 Vio.
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] Running CheckPlace using 1 thread in normal mode...
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] ...checkPlace normal is done!
+[11/23 04:23:11     77s] OPERPROF:   Starting checkPlace/Vio-Check at level 2, MEM:2600.8M, EPOCH TIME: 1795396991.323978
+[11/23 04:23:11     77s] OPERPROF:   Finished checkPlace/Vio-Check at level 2, CPU:0.000, REAL:0.002, MEM:2600.8M, EPOCH TIME: 1795396991.326326
+[11/23 04:23:11     77s] *info: Placed = 3649           (Fixed = 4)
+[11/23 04:23:11     77s] *info: Unplaced = 0           
+[11/23 04:23:11     77s] Placement Density:100.00%(25501/25501)
+[11/23 04:23:11     77s] Placement Density (including fixed std cells):100.00%(25501/25501)
+[11/23 04:23:11     77s] Cell statistics_unit LLGs are deleted
+[11/23 04:23:11     77s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:3658).
+[11/23 04:23:11     77s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] # Resetting pin-track-align track data.
+[11/23 04:23:11     77s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:23:11     77s] Finished check_place (total: cpu=0:00:00.0, real=0:00:00.0; vio checks: cpu=0:00:00.0, real=0:00:00.0; mem=2600.8M)
+[11/23 04:23:11     77s] OPERPROF: Finished checkPlace at level 1, CPU:0.050, REAL:0.050, MEM:2600.8M, EPOCH TIME: 1795396991.328143
+[11/23 04:23:11     77s] 0
+[11/23 04:23:11     77s] @innovus 31> 
+
+[11/23 04:23:11     77s] @innovus 31> check_connectivity -type all \
+[11/23 04:23:11     77s] +     -out_file ${eco_report_dir}/connectivity.rpt
+check_connectivity -type all \
+    -out_file ${eco_report_dir}/connectivity.rpt
+[11/23 04:23:11     77s] VERIFY_CONNECTIVITY use new engine.
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] ******** Start: VERIFY CONNECTIVITY ********
+[11/23 04:23:11     77s] Start Time: Mon Nov 23 04:23:11 2026
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] Design Name: statistics_unit
+[11/23 04:23:11     77s] Database Units: 1000
+[11/23 04:23:11     77s] Design Boundary: (0.0000, 0.0000) (200.1600, 201.1800)
+[11/23 04:23:11     77s] Error Limit = 1000; Warning Limit = 50
+[11/23 04:23:11     77s] Check all nets
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] Begin Summary 
+[11/23 04:23:11     77s]   Found no problems or warnings.
+[11/23 04:23:11     77s] End Summary
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] End Time: Mon Nov 23 04:23:11 2026
+[11/23 04:23:11     77s] Time Elapsed: 0:00:00.0
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] ******** End: VERIFY CONNECTIVITY ********
+[11/23 04:23:11     77s]   Verification Complete : 0 Viols.  0 Wrngs.
+[11/23 04:23:11     77s]   (CPU Time: 0:00:00.1  MEM: 0.000M)
+[11/23 04:23:11     77s] 
+[11/23 04:23:11     77s] 1
+[11/23 04:23:11     77s] @innovus 32> 
+
+[11/23 04:23:11     77s] @innovus 32> check_drc -check_only all \
+[11/23 04:23:11     77s] +     -out_file ${eco_report_dir}/drc.rptcheck_drc -check_only all \
+    -out_file ${eco_report_dir}/drc.rpt
+#-check_only all                         # enums={all regular special selected_net selected cell default}, default=regular+special, user setting
+[11/23 04:23:13     77s] #-check_same_via_cell true               # bool, default=false, user setting
+[11/23 04:23:13     77s] #-report ./reports/ECO.resize_buf2_01/drc.rpt # string, default="", user setting
+[11/23 04:23:13     77s]  *** Starting Verify DRC (MEM: 2600.8) ***
+[11/23 04:23:13     77s] 
+[11/23 04:23:13     77s] ### import design signature (19): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1656040860 inst_pattern=1 inst_orient=1 via=2143274293 routing_via=1794334330 timing=1 sns=1
+[11/23 04:23:13     77s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:23:13     77s] #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "7".
+[11/23 04:23:13     77s]   VERIFY DRC ...... Starting Verification
+[11/23 04:23:13     77s]   VERIFY DRC ...... Initializing
+[11/23 04:23:13     77s]   VERIFY DRC ...... Deleting Existing Violations
+[11/23 04:23:13     77s]   VERIFY DRC ...... Creating Sub-Areas
+[11/23 04:23:13     77s]   VERIFY DRC ...... Using new threading
+[11/23 04:23:13     77s]   VERIFY DRC ...... Sub-Area: {0.000 0.000 100.640 100.640} 1 of 4
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area : 1 complete 0 Viols.
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area: {100.640 0.000 200.160 100.640} 2 of 4
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area : 2 complete 0 Viols.
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area: {0.000 100.640 100.640 201.180} 3 of 4
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area : 3 complete 0 Viols.
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area: {100.640 100.640 200.160 201.180} 4 of 4
+[11/23 04:23:14     77s]   VERIFY DRC ...... Sub-Area : 4 complete 0 Viols.
+[11/23 04:23:14     77s] 
+[11/23 04:23:14     77s]   Verification Complete : 0 Viols.
+[11/23 04:23:14     77s] 
+[11/23 04:23:14     77s]  *** End Verify DRC (CPU TIME: 0:00:00.3  ELAPSED TIME: 0:00:01.0  MEM: 260.1M) ***
+[11/23 04:23:14     77s] 
+[11/23 04:23:14     77s] 1
+[11/23 04:23:14     77s] @innovus 33> reset_parasitics
+[11/23 04:24:23     81s] Reset Parastics called with the command reset_parasitics0
+[11/23 04:24:23     81s] @innovus 34> extract_rc
+extract_rc
+[11/23 04:24:23     81s] Extraction called for design 'statistics_unit' of instances=3649 and nets=910 using extraction engine 'post_route' at effort level 'low' .
+[11/23 04:24:23     81s] post_route (extract_rc_effort_level low) RC Extraction called for design statistics_unit.
+[11/23 04:24:23     81s] RC Extraction called in multi-corner(1) mode.
+[11/23 04:24:23     81s] **WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using pre_route extraction or post_route extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'write_cap_table' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+[11/23 04:24:23     81s] Type 'man IMPEXT-6197' for more detail.
+[11/23 04:24:23     81s] **WARN: (IMPEXT-3032):	Because the cap table file was not provided, it will be created internally with the following process info:
+[11/23 04:24:23     81s] * Layer Id             : 1 - M1
+[11/23 04:24:23     81s]       Thickness        : 0.4
+[11/23 04:24:23     81s]       Min Width        : 0.16
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] * Layer Id             : 2 - M2
+[11/23 04:24:23     81s]       Thickness        : 0.45
+[11/23 04:24:23     81s]       Min Width        : 0.2
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] * Layer Id             : 3 - M3
+[11/23 04:24:23     81s]       Thickness        : 0.45
+[11/23 04:24:23     81s]       Min Width        : 0.2
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] * Layer Id             : 4 - M4
+[11/23 04:24:23     81s]       Thickness        : 0.45
+[11/23 04:24:23     81s]       Min Width        : 0.2
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] * Layer Id             : 5 - M5
+[11/23 04:24:23     81s]       Thickness        : 0.45
+[11/23 04:24:23     81s]       Min Width        : 0.2
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] * Layer Id             : 6 - M6
+[11/23 04:24:23     81s]       Thickness        : 2
+[11/23 04:24:23     81s]       Min Width        : 1.64
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] * Layer Id             : 7 - M7
+[11/23 04:24:23     81s]       Thickness        : 3
+[11/23 04:24:23     81s]       Min Width        : 2
+[11/23 04:24:23     81s]       Layer Dielectric : 4.1
+[11/23 04:24:23     81s] extractDetailRC Option : -outfile /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d -maxResLength 200  -basic
+[11/23 04:24:23     81s] RC Mode: PostRoute extract_rc_effort_level low [Basic CapTable, LEF Resistances]
+[11/23 04:24:23     81s]       RC Corner Indexes            0   
+[11/23 04:24:23     81s] Capacitance Scaling Factor   : 1.00000 
+[11/23 04:24:23     81s] Coupling Cap. Scaling Factor : 1.00000 
+[11/23 04:24:23     81s] Resistance Scaling Factor    : 1.00000 
+[11/23 04:24:23     81s] Clock Cap. Scaling Factor    : 1.00000 
+[11/23 04:24:23     81s] Clock Res. Scaling Factor    : 1.00000 
+[11/23 04:24:23     81s] Shrink Factor                : 1.00000
+eee: RC Grid memory allocated = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:24:23     81s] eee: pegSigSF=1.070000
+[11/23 04:24:23     81s] Initializing multi-corner resistance tables ...
+[11/23 04:24:23     81s] eee: Grid unit RC data computation started
+[11/23 04:24:23     81s] eee: Grid unit RC data computation completed
+[11/23 04:24:23     81s] eee: l=1 avDens=0.013885 usedTrk=30.617064 availTrk=2205.000000 sigTrk=30.617064
+[11/23 04:24:23     81s] eee: l=2 avDens=0.118643 usedTrk=309.657039 availTrk=2610.000000 sigTrk=309.657039
+[11/23 04:24:23     81s] eee: l=3 avDens=0.106963 usedTrk=220.973279 availTrk=2065.885398 sigTrk=220.973279
+[11/23 04:24:23     81s] eee: l=4 avDens=0.132497 usedTrk=298.117406 availTrk=2250.000000 sigTrk=298.117406
+[11/23 04:24:23     81s] eee: l=5 avDens=0.033147 usedTrk=44.376137 availTrk=1338.750000 sigTrk=44.376137
+[11/23 04:24:23     81s] eee: l=6 avDens=0.104232 usedTrk=28.142513 availTrk=270.000000 sigTrk=28.142513
+[11/23 04:24:23     81s] eee: l=7 avDens=0.157191 usedTrk=53.476482 availTrk=340.200000 sigTrk=53.476482
+[11/23 04:24:23     81s] eee: LAM-FP: thresh=1 ; dimX=476.571429 ; dimY=479.000000 ; multX=1.000000 ; multY=1.000000 ; minP=420 ; fpMult=1.000000 ;
+[11/23 04:24:23     81s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.267251 uaWl=1.000000 uaWlH=0.384900 aWlH=0.000000 lMod=0 pMax=0.874900 pMod=80 pModAss=50 wcR=0.533800 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.334500 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/23 04:24:23     81s] eee: NetCapCache creation started. (Current Mem: 2873.883M) 
+[11/23 04:24:23     81s] eee: NetCapCache completed. (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  Curr Mem: 2873.883M) 
+[11/23 04:24:23     81s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(200.160000, 201.180000)], Layers = [f(7) b(0)], Grid size = 37.800000 um, Grid Dim = (6 X 6)
+[11/23 04:24:23     81s] eee: Metal Layers Info:
+[11/23 04:24:23     81s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:24:23     81s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/23 04:24:23     81s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:24:23     81s] eee: |   Metal1 |   1 |   0.160 |   0.180 |   0.480 |  0.000 |   0.84 | V | 0 |  1 |
+[11/23 04:24:23     81s] eee: |   Metal2 |   2 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:24:23     81s] eee: |   Metal3 |   3 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:24:23     81s] eee: |   Metal4 |   4 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:24:23     81s] eee: |   Metal5 |   5 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:24:23     81s] eee: | TopMetal1 |   6 |   1.640 |   1.640 |   2.520 |  0.000 |   0.01 | H | 0 |  1 |
+[11/23 04:24:23     81s] eee: | TopMetal2 |   7 |   2.000 |   2.000 |   4.000 |  0.000 |   0.01 | V | 0 |  1 |
+[11/23 04:24:23     81s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:24:23     81s] eee: uC/uR for corner typ, min-width/min-spacing, 30 perc over/under densities.
+[11/23 04:24:23     81s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 2873.9M)
+[11/23 04:24:23     81s] Creating parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d' for storing RC.
+[11/23 04:24:23     81s] Extracted 10.0168% (CPU Time= 0:00:00.0  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 20.0224% (CPU Time= 0:00:00.0  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 30.0168% (CPU Time= 0:00:00.0  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 40.0224% (CPU Time= 0:00:00.0  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 50.0168% (CPU Time= 0:00:00.0  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 60.0224% (CPU Time= 0:00:00.1  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 70.0168% (CPU Time= 0:00:00.1  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 80.0224% (CPU Time= 0:00:00.1  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 90.0168% (CPU Time= 0:00:00.1  MEM= 2885.9M)
+[11/23 04:24:23     81s] Extracted 100% (CPU Time= 0:00:00.1  MEM= 2885.9M)
+[11/23 04:24:23     81s] eee: RC Grid memory freed = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:24:23     81s] Number of Extracted Resistors     : 14628
+[11/23 04:24:23     81s] Number of Extracted Ground Cap.   : 14744
+[11/23 04:24:23     81s] Number of Extracted Coupling Cap. : 28320
+[11/23 04:24:23     81s] Opening parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d' for reading (mem: 2889.914M)
+[11/23 04:24:23     81s] Filtering XCap in 'relativeAndCoupling' mode using values coupling_c_threshold=3fF, relative_c_threshold=0.03, and total_c_threshold=5fF.
+[11/23 04:24:23     81s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 2889.9M)
+[11/23 04:24:23     81s] Creating parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb_Filter.rcdb.d' for storing RC.
+[11/23 04:24:23     81s] Closing parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d': 788 access done (mem: 2889.914M)
+[11/23 04:24:23     81s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=2889.914M)
+[11/23 04:24:23     81s] Opening parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d' for reading (mem: 2889.914M)
+[11/23 04:24:23     81s] processing rcdb (/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d) for hinst (top) of cell (statistics_unit);
+[11/23 04:24:24     81s] Closing parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d': 0 access done (mem: 2909.953M)
+[11/23 04:24:24     81s] Lumped Parasitic Loading Completed (total cpu=0:00:00.2, real=0:00:01.0, current mem=2909.953M)
+[11/23 04:24:24     81s] PostRoute (extract_rc_effort_level low) RC Extraction DONE (CPU Time: 0:00:00.4  Real Time: 0:00:01.0  MEM: 2909.953M)
+[11/23 04:24:24     81s] false
+[11/23 04:24:24     81s] @innovus 35> 
+
+[11/23 04:24:24     81s] @innovus 35> time_design -post_route -report_only -expanded_views \
+[11/23 04:24:24     81s] +     -report_dir $eco_report_dir \
+[11/23 04:24:24     81s] +     -report_prefix setup
+time_design -post_route -report_only -expanded_views \
+    -report_dir $eco_report_dir \
+    -report_prefix setup
+[11/23 04:24:24     81s] **WARN: (IMPOPT-3542):	Option '-post_route' is ignored when used with '-report_only'. The two options used are not compatible. To avoid this message just use the '-report_only' option alone.
+[11/23 04:24:24     81s] *** time_design #1 [begin] () : totSession cpu/real = 0:01:21.9/0:06:16.4 (0.2), mem = 2910.0M
+[11/23 04:24:24     81s] Effort level <high> specified for reg2reg path_group
+[11/23 04:24:24     81s] Cell statistics_unit LLGs are deleted
+[11/23 04:24:24     81s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:24     81s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:24     81s] OPERPROF: Starting SiteArray-Init at level 1, MEM:2677.3M, EPOCH TIME: 1795397064.266305
+[11/23 04:24:24     81s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:24     81s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:24     81s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:2677.3M, EPOCH TIME: 1795397064.266499
+[11/23 04:24:24     81s] Max number of tech site patterns supported in site array is 256.
+[11/23 04:24:24     81s] Core basic site is CoreSite
+[11/23 04:24:24     81s] After signature check, allow fast init is false, keep pre-filter is true.
+[11/23 04:24:24     81s] After signature check and other controls, allow fast init is false, keep pre-filter is true.
+[11/23 04:24:24     81s] SiteArray: non-trimmed site array dimensions = 42 x 349
+[11/23 04:24:24     81s] SiteArray: use 110,592 bytes
+[11/23 04:24:24     81s] SiteArray: current memory after site array memory allocation 2677.3M
+[11/23 04:24:24     81s] SiteArray: FP blocked sites are writable
+[11/23 04:24:24     81s] OPERPROF:     Starting Routing-Blockage-From-Wire-Via-StBox at level 3, MEM:2677.3M, EPOCH TIME: 1795397064.269294
+[11/23 04:24:24     81s] Process 561 wires and vias for routing blockage analysis
+[11/23 04:24:24     81s] OPERPROF:     Finished Routing-Blockage-From-Wire-Via-StBox at level 3, CPU:0.000, REAL:0.000, MEM:2677.3M, EPOCH TIME: 1795397064.269578
+[11/23 04:24:24     81s] SiteArray: number of non floorplan blocked sites for llg default is 14055
+[11/23 04:24:24     81s] Atter site array init, number of instance map data is 0.
+[11/23 04:24:24     81s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.000, REAL:0.003, MEM:2677.3M, EPOCH TIME: 1795397064.269978
+[11/23 04:24:24     81s] 
+[11/23 04:24:24     81s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:24:24     81s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:24:24     81s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.010, REAL:0.005, MEM:2677.3M, EPOCH TIME: 1795397064.271161
+[11/23 04:24:24     81s] Cell statistics_unit LLGs are deleted
+[11/23 04:24:24     81s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:13).
+[11/23 04:24:24     81s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:24     81s] Starting delay calculation for Setup views
+[11/23 04:24:24     82s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/23 04:24:24     82s] #################################################################################
+[11/23 04:24:24     82s] # Design Stage: PostRoute
+[11/23 04:24:24     82s] # Design Name: statistics_unit
+[11/23 04:24:24     82s] # Design Mode: 130nm
+[11/23 04:24:24     82s] # Analysis Mode: MMMC Non-OCV 
+[11/23 04:24:24     82s] # Parasitics Mode: SPEF/RCDB 
+[11/23 04:24:24     82s] # Signoff Settings: SI Off 
+[11/23 04:24:24     82s] #################################################################################
+[11/23 04:24:24     82s] Calculate delays in Single mode...
+[11/23 04:24:24     82s] Topological Sorting (REAL = 0:00:00.0, MEM = 2680.3M, InitMEM = 2680.3M)
+[11/23 04:24:24     82s] Start delay calculation (fullDC) (1 T). (MEM=2306.54)
+[11/23 04:24:24     82s] eee: RC Grid memory allocated = 4116 (7 X 7 X 7 X 12b)
+[11/23 04:24:24     82s] eee: pegSigSF=1.070000
+[11/23 04:24:24     82s] Initializing multi-corner resistance tables ...
+[11/23 04:24:24     82s] eee: Grid unit RC data computation started
+[11/23 04:24:24     82s] eee: Grid unit RC data computation completed
+[11/23 04:24:24     82s] eee: l=1 avDens=0.013885 usedTrk=30.617064 availTrk=2205.000000 sigTrk=30.617064
+[11/23 04:24:24     82s] eee: l=2 avDens=0.118643 usedTrk=309.657039 availTrk=2610.000000 sigTrk=309.657039
+[11/23 04:24:24     82s] eee: l=3 avDens=0.106963 usedTrk=220.973279 availTrk=2065.885398 sigTrk=220.973279
+[11/23 04:24:24     82s] eee: l=4 avDens=0.132497 usedTrk=298.117406 availTrk=2250.000000 sigTrk=298.117406
+[11/23 04:24:24     82s] eee: l=5 avDens=0.033147 usedTrk=44.376137 availTrk=1338.750000 sigTrk=44.376137
+[11/23 04:24:24     82s] eee: l=6 avDens=0.104232 usedTrk=28.142513 availTrk=270.000000 sigTrk=28.142513
+[11/23 04:24:24     82s] eee: l=7 avDens=0.157191 usedTrk=53.476482 availTrk=340.200000 sigTrk=53.476482
+[11/23 04:24:24     82s] eee: LAM-FP: thresh=1 ; dimX=476.571429 ; dimY=479.000000 ; multX=1.000000 ; multY=1.000000 ; minP=420 ; fpMult=1.000000 ;
+[11/23 04:24:24     82s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.267251 uaWl=1.000000 uaWlH=0.384900 aWlH=0.000000 lMod=0 pMax=0.874900 pMod=80 pModAss=50 wcR=0.533800 crit=0.000000 siPrev=0 newSi=0.001600 wHLS=1.334500 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[11/23 04:24:24     82s] eee: NetCapCache creation started. (Current Mem: 2680.293M) 
+[11/23 04:24:24     82s] eee: NetCapCache completed. (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  Curr Mem: 2680.293M) 
+[11/23 04:24:24     82s] eee: dbu = 1000, Design = [ll(0.000000, 0.000000) ur(200.160000, 201.180000)], Layers = [f(7) b(0)], Grid size = 37.800000 um, Grid Dim = (6 X 6)
+[11/23 04:24:24     82s] eee: Metal Layers Info:
+[11/23 04:24:24     82s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:24:24     82s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[11/23 04:24:24     82s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:24:24     82s] eee: |   Metal1 |   1 |   0.160 |   0.180 |   0.480 |  0.000 |   0.84 | V | 0 |  1 |
+[11/23 04:24:24     82s] eee: |   Metal2 |   2 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:24:24     82s] eee: |   Metal3 |   3 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:24:24     82s] eee: |   Metal4 |   4 |   0.200 |   0.210 |   0.420 |  0.000 |   0.52 | H | 0 |  2 |
+[11/23 04:24:24     82s] eee: |   Metal5 |   5 |   0.200 |   0.210 |   0.480 |  0.000 |   0.52 | V | 0 |  2 |
+[11/23 04:24:24     82s] eee: | TopMetal1 |   6 |   1.640 |   1.640 |   2.520 |  0.000 |   0.01 | H | 0 |  1 |
+[11/23 04:24:24     82s] eee: | TopMetal2 |   7 |   2.000 |   2.000 |   4.000 |  0.000 |   0.01 | V | 0 |  1 |
+[11/23 04:24:24     82s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[11/23 04:24:24     82s] eee: uC/uR for corner typ, min-width/min-spacing, 30 perc over/under densities.
+[11/23 04:24:24     82s] End AAE Lib Interpolated Model. (MEM=2691.81 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/23 04:24:24     82s] Opening parasitic data file '/home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/statistics_unit_1959_wcOBZf.rcdb.d' for reading (mem: 2691.809M)
+[11/23 04:24:24     82s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 2691.8M)
+[11/23 04:24:24     82s] Total number of fetched objects 908
+[11/23 04:24:24     82s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[11/23 04:24:24     82s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/23 04:24:24     82s] End delay calculation. (MEM=2315.53 CPU=0:00:00.2 REAL=0:00:00.0)
+[11/23 04:24:24     82s] End delay calculation (fullDC). (MEM=2315.53 CPU=0:00:00.3 REAL=0:00:00.0)
+[11/23 04:24:24     82s] *** CDM Built up (cpu=0:00:00.3  real=0:00:00.0  mem= 2757.5M) ***
+[11/23 04:24:24     82s] *** Done Building Timing Graph (cpu=0:00:00.4 real=0:00:00.0 totSessionCpu=0:01:22 mem=2749.5M)
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] ------------------------------------------------------------------
+[11/23 04:24:25     82s]          time_design Summary
+[11/23 04:24:25     82s] ------------------------------------------------------------------
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] Setup views included:
+[11/23 04:24:25     82s]  typ 
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] +--------------------+---------+---------+---------+
+[11/23 04:24:25     82s] |     Setup mode     |   all   | reg2reg | default |
+[11/23 04:24:25     82s] +--------------------+---------+---------+---------+
+[11/23 04:24:25     82s] |           WNS (ns):|  4.161  |  4.161  |  5.329  |
+[11/23 04:24:25     82s] |           TNS (ns):|  0.000  |  0.000  |  0.000  |
+[11/23 04:24:25     82s] |    Violating Paths:|    0    |    0    |    0    |
+[11/23 04:24:25     82s] |          All Paths:|   310   |   138   |   278   |
+[11/23 04:24:25     82s] +--------------------+---------+---------+---------+
+[11/23 04:24:25     82s] |typ                 |  4.161  |  4.161  |  5.329  |
+[11/23 04:24:25     82s] |                    |  0.000  |  0.000  |  0.000  |
+[11/23 04:24:25     82s] |                    |    0    |    0    |    0    |
+[11/23 04:24:25     82s] |                    |   310   |   138   |   278   |
+[11/23 04:24:25     82s] +--------------------+---------+---------+---------+
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] +----------------+-------------------------------+------------------+
+[11/23 04:24:25     82s] |                |              Real             |       Total      |
+[11/23 04:24:25     82s] |    DRVs        +------------------+------------+------------------|
+[11/23 04:24:25     82s] |                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
+[11/23 04:24:25     82s] +----------------+------------------+------------+------------------+
+[11/23 04:24:25     82s] |   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+[11/23 04:24:25     82s] |   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+[11/23 04:24:25     82s] |   max_fanout   |     25 (25)      |    -29     |     29 (29)      |
+[11/23 04:24:25     82s] |   max_length   |      0 (0)       |     0      |      0 (0)       |
+[11/23 04:24:25     82s] +----------------+------------------+------------+------------------+
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] Density: 49.982%
+[11/23 04:24:25     82s]        (100.000%[11/23 04:24:25     82s] 
+ with Fillers)
+[11/23 04:24:25     82s] ------------------------------------------------------------------
+[11/23 04:24:25     82s] Reported timing to dir ./reports/ECO.resize_buf2_01
+[11/23 04:24:25     82s] Total CPU time: 0.9 sec
+[11/23 04:24:25     82s] Total Real time: 1.0 sec
+[11/23 04:24:25     82s] Total Memory Usage: 2690.675781 Mbytes
+[11/23 04:24:25     82s] Info: pop threads available for lower-level modules during optimization.
+[11/23 04:24:25     82s] *** time_design #1 [finish] () : cpu/real = 0:00:00.9/0:00:01.7 (0.5), totSession cpu/real = 0:01:22.8/0:06:18.0 (0.2), mem = 2690.7M
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] =============================================================================================
+[11/23 04:24:25     82s]  Final TAT Report : time_design #1                                              23.10-p003_1
+[11/23 04:24:25     82s] =============================================================================================
+[11/23 04:24:25     82s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[11/23 04:24:25     82s] ---------------------------------------------------------------------------------------------
+[11/23 04:24:25     82s] [ OptSummaryReport       ]      1   0:00:00.0  (   0.7 % )     0:00:01.5 /  0:00:00.8    0.5
+[11/23 04:24:25     82s] [ DrvReport              ]      1   0:00:00.8  (  46.1 % )     0:00:00.8 /  0:00:00.0    0.1
+[11/23 04:24:25     82s] [ UpdateTimingGraph      ]      1   0:00:00.2  (  10.2 % )     0:00:00.4 /  0:00:00.4    1.0
+[11/23 04:24:25     82s] [ FullDelayCalc          ]      1   0:00:00.2  (  14.7 % )     0:00:00.2 /  0:00:00.3    1.1
+[11/23 04:24:25     82s] [ TimingUpdate           ]      1   0:00:00.0  (   1.1 % )     0:00:00.0 /  0:00:00.0    1.1
+[11/23 04:24:25     82s] [ TimingReport           ]      1   0:00:00.0  (   1.9 % )     0:00:00.0 /  0:00:00.0    1.0
+[11/23 04:24:25     82s] [ GenerateReports        ]      1   0:00:00.2  (  14.4 % )     0:00:00.2 /  0:00:00.2    1.0
+[11/23 04:24:25     82s] [ MISC                   ]          0:00:00.2  (  10.9 % )     0:00:00.2 /  0:00:00.1    0.8
+[11/23 04:24:25     82s] ---------------------------------------------------------------------------------------------
+[11/23 04:24:25     82s]  time_design #1 TOTAL               0:00:01.7  ( 100.0 % )     0:00:01.7 /  0:00:00.9    0.5
+[11/23 04:24:25     82s] ---------------------------------------------------------------------------------------------
+[11/23 04:24:25     82s] 
+[11/23 04:24:25     82s] 0
+[11/23 04:24:25     82s] @innovus 36> 
+
+[11/23 04:24:25     82s] @innovus 36> time_design -post_route -report_only -expanded_views -hold \
+[11/23 04:24:25     82s] +     -report_dir $eco_report_dir \
+[11/23 04:24:25     82s] +     -report_prefix holdtime_design -post_route -report_only -expanded_views -hold \
+    -report_dir $eco_report_dir \
+    -report_prefix hold
+**WARN: (IMPOPT-3542):	Option '-post_route' is ignored when used with '-report_only'. The two options used are not compatible. To avoid this message just use the '-report_only' option alone.
+[11/23 04:24:27     82s] *** time_design #2 [begin] () : totSession cpu/real = 0:01:22.9/0:06:19.8 (0.2), mem = 2690.7M
+[11/23 04:24:27     82s] Effort level <high> specified for reg2reg path_group
+[11/23 04:24:27     82s] Cell statistics_unit LLGs are deleted
+[11/23 04:24:27     82s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:27     82s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:27     82s] OPERPROF: Starting SiteArray-Init at level 1, MEM:2694.7M, EPOCH TIME: 1795397067.652837
+[11/23 04:24:27     82s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:27     82s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:27     82s] OPERPROF:   Starting SiteArray-Init-FPlan at level 2, MEM:2694.7M, EPOCH TIME: 1795397067.653013
+[11/23 04:24:27     82s] Max number of tech site patterns supported in site array is 256.
+[11/23 04:24:27     82s] Core basic site is CoreSite
+[11/23 04:24:27     82s] After signature check, allow fast init is true, keep pre-filter is true.
+[11/23 04:24:27     82s] After signature check and other controls, allow fast init is true, keep pre-filter is true.
+[11/23 04:24:27     82s] Fast DP-INIT is on for default
+[11/23 04:24:27     82s] Atter site array init, number of instance map data is 0.
+[11/23 04:24:27     82s] OPERPROF:   Finished SiteArray-Init-FPlan at level 2, CPU:0.000, REAL:0.003, MEM:2694.7M, EPOCH TIME: 1795397067.655734
+[11/23 04:24:27     82s] 
+[11/23 04:24:27     82s] Verbose-2062: PG Shapes are colorized in Pre_CCE_Colorize flow.
+[11/23 04:24:27     82s]  Pre_CCE_Colorizing is not ON! (0:0:78:0)
+[11/23 04:24:27     82s] OPERPROF: Finished SiteArray-Init at level 1, CPU:0.000, REAL:0.004, MEM:2694.7M, EPOCH TIME: 1795397067.656863
+[11/23 04:24:27     82s] Cell statistics_unit LLGs are deleted
+[11/23 04:24:27     82s] Before cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:13).
+[11/23 04:24:27     82s] After cleanup instance map, number of data still kept is (map:0, fakeMap:0, inst:0).
+[11/23 04:24:27     82s] Saving timing graph ...
+[11/23 04:24:27     82s] TG backup dir: /home/e.radionova/Desktop/digital_flow_2026/lab4/run/innovus_debug/innovus_temp_1959_miet-cad-edu_e.radionova_RQ06MX/opt_timing_graph_g47bJg
+[11/23 04:24:27     82s] Disk Usage:
+[11/23 04:24:27     82s] Filesystem      1K-blocks      Used Available Use% Mounted on
+[11/23 04:24:27     82s] /dev/sdb1      1073216496 771392060 301824436  72% /home
+[11/23 04:24:27     83s] Done save timing graph
+[11/23 04:24:27     83s] Disk Usage:
+[11/23 04:24:27     83s] Filesystem      1K-blocks      Used Available Use% Mounted on
+[11/23 04:24:27     83s] /dev/sdb1      1073216496 771394492 301822004  72% /home
+[11/23 04:24:27     83s] OPTC: user 20.0
+[11/23 04:24:28     83s] Starting delay calculation for Hold views
+[11/23 04:24:28     83s] AAE_INFO: opIsDesignInPostRouteState() is 1
+[11/23 04:24:28     83s] #################################################################################
+[11/23 04:24:28     83s] # Design Stage: PostRoute
+[11/23 04:24:28     83s] # Design Name: statistics_unit
+[11/23 04:24:28     83s] # Design Mode: 130nm
+[11/23 04:24:28     83s] # Analysis Mode: MMMC Non-OCV 
+[11/23 04:24:28     83s] # Parasitics Mode: SPEF/RCDB 
+[11/23 04:24:28     83s] # Signoff Settings: SI Off 
+[11/23 04:24:28     83s] #################################################################################
+[11/23 04:24:28     83s] Calculate delays in Single mode...
+[11/23 04:24:28     83s] Topological Sorting (REAL = 0:00:00.0, MEM = 2713.7M, InitMEM = 2713.7M)
+[11/23 04:24:28     83s] Start delay calculation (fullDC) (1 T). (MEM=2342.99)
+[11/23 04:24:28     83s] End AAE Lib Interpolated Model. (MEM=2725.22 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/23 04:24:28     83s] Total number of fetched objects 908
+[11/23 04:24:28     83s] AAE_INFO: Total number of nets for which stage creation was skipped for all views 0
+[11/23 04:24:28     83s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[11/23 04:24:28     83s] End delay calculation. (MEM=2352.74 CPU=0:00:00.2 REAL=0:00:00.0)
+[11/23 04:24:28     83s] End delay calculation (fullDC). (MEM=2352.74 CPU=0:00:00.2 REAL=0:00:00.0)
+[11/23 04:24:28     83s] *** CDM Built up (cpu=0:00:00.3  real=0:00:00.0  mem= 2763.4M) ***
+[11/23 04:24:28     83s] *** Done Building Timing Graph (cpu=0:00:00.5 real=0:00:00.0 totSessionCpu=0:01:24 mem=2763.4M)
+[11/23 04:24:28     84s] Restoring timing graph ...
+[11/23 04:24:29     84s] AAE_INFO: Resetting and re-constructing cache for AAE clocks ...
+[11/23 04:24:29     84s] Done restore timing graph
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] ------------------------------------------------------------------
+[11/23 04:24:29     84s]          time_design Summary
+[11/23 04:24:29     84s] ------------------------------------------------------------------
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] Hold views included:
+[11/23 04:24:29     84s]  typ 
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] +--------------------+---------+---------+---------+
+[11/23 04:24:29     84s] |     Hold mode      |   all   | reg2reg | default |
+[11/23 04:24:29     84s] +--------------------+---------+---------+---------+
+[11/23 04:24:29     84s] |           WNS (ns):|  0.089  |  0.291  |  0.089  |
+[11/23 04:24:29     84s] |           TNS (ns):|  0.000  |  0.000  |  0.000  |
+[11/23 04:24:29     84s] |    Violating Paths:|    0    |    0    |    0    |
+[11/23 04:24:29     84s] |          All Paths:|   310   |   138   |   278   |
+[11/23 04:24:29     84s] +--------------------+---------+---------+---------+
+[11/23 04:24:29     84s] |typ                 |  0.089  |  0.291  |  0.089  |
+[11/23 04:24:29     84s] |                    |  0.000  |  0.000  |  0.000  |
+[11/23 04:24:29     84s] |                    |    0    |    0    |    0    |
+[11/23 04:24:29     84s] |                    |   310   |   138   |   278   |
+[11/23 04:24:29     84s] +--------------------+---------+---------+---------+
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] Density: 49.982%
+[11/23 04:24:29     84s]        (100.000% with Fillers)
+[11/23 04:24:29     84s] ------------------------------------------------------------------
+[11/23 04:24:29     84s] Reported timing to dir ./reports/ECO.resize_buf2_01
+[11/23 04:24:29     84s] Total CPU time: 1.77 sec
+[11/23 04:24:29     84s] Total Real time: 2.0 sec
+[11/23 04:24:29     84s] Total Memory Usage: 2666.449219 Mbytes
+[11/23 04:24:29     84s] *** time_design #2 [finish] () : cpu/real = 0:00:01.8/0:00:01.9 (0.9), totSession cpu/real = 0:01:24.6/0:06:21.7 (0.2), mem = 2666.4M
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] =============================================================================================
+[11/23 04:24:29     84s]  Final TAT Report : time_design #2                                              23.10-p003_1
+[11/23 04:24:29     84s] =============================================================================================
+[11/23 04:24:29     84s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[11/23 04:24:29     84s] ---------------------------------------------------------------------------------------------
+[11/23 04:24:29     84s] [ OptSummaryReport       ]      1   0:00:01.0  (  53.3 % )     0:00:01.8 /  0:00:01.7    0.9
+[11/23 04:24:29     84s] [ UpdateTimingGraph      ]      2   0:00:00.2  (  12.2 % )     0:00:00.6 /  0:00:00.5    0.9
+[11/23 04:24:29     84s] [ FullDelayCalc          ]      1   0:00:00.3  (  16.5 % )     0:00:00.3 /  0:00:00.3    0.9
+[11/23 04:24:29     84s] [ TimingUpdate           ]      2   0:00:00.0  (   2.1 % )     0:00:00.0 /  0:00:00.0    1.0
+[11/23 04:24:29     84s] [ TimingReport           ]      1   0:00:00.0  (   1.4 % )     0:00:00.0 /  0:00:00.0    0.8
+[11/23 04:24:29     84s] [ GenerateReports        ]      1   0:00:00.2  (   8.1 % )     0:00:00.2 /  0:00:00.2    1.0
+[11/23 04:24:29     84s] [ MISC                   ]          0:00:00.1  (   6.4 % )     0:00:00.1 /  0:00:00.1    0.6
+[11/23 04:24:29     84s] ---------------------------------------------------------------------------------------------
+[11/23 04:24:29     84s]  time_design #2 TOTAL               0:00:01.9  ( 100.0 % )     0:00:01.9 /  0:00:01.8    0.9
+[11/23 04:24:29     84s] ---------------------------------------------------------------------------------------------
+[11/23 04:24:29     84s] 
+[11/23 04:24:29     84s] 0
+[11/23 04:24:29     84s] @innovus 37> report_timing \
+    -from $eco_start -to $eco_end \
+    -view typ -late -path_type full_clock \
+    > ${eco_report_dir}/after_resize.rpt
+@innovus 38> set_db eco_refine_place true
+1 true
+[11/23 04:24:42     85s] @innovus 39> set_db eco_update_timing true
+set_db eco_update_timing true
+[11/23 04:24:42     85s] 1 true
+[11/23 04:24:42     85s] @innovus 40> 
+
+[11/23 04:24:42     85s] @innovus 40> write_db ./db/DB.statistics_unit.ECO.resize_buf2_01.encwrite_db ./db/DB.statistics_unit.ECO.resize_buf2_01.enc
+[11/23 04:24:43     85s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+The in-memory database contained RC information but was not saved. To save 
+[11/23 04:24:43     85s] the RC information, use write_db's -rc_extract option. Note: Saving RC information can be quite large, 
+[11/23 04:24:43     85s] so it should only be saved when it is really desired.
+[11/23 04:24:43     85s] #% Begin save design ... (date=11/23 04:24:43, mem=2295.2M)
+[11/23 04:24:43     85s] % Begin Save ccopt configuration ... (date=11/23 04:24:43, mem=2295.2M)
+[11/23 04:24:43     85s] % End Save ccopt configuration ... (date=11/23 04:24:43, total cpu=0:00:00.0, real=0:00:00.0, peak res=2296.9M, current mem=2296.9M)
+[11/23 04:24:43     85s] % Begin Save netlist data ... (date=11/23 04:24:43, mem=2296.9M)
+[11/23 04:24:43     85s] Writing Binary DB to ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/statistics_unit.v.bin in single-threaded mode...
+[11/23 04:24:43     85s] % End Save netlist data ... (date=11/23 04:24:43, total cpu=0:00:00.0, real=0:00:00.0, peak res=2296.9M, current mem=2296.9M)
+[11/23 04:24:43     85s] Saving symbol-table file ...
+[11/23 04:24:43     85s] Saving congestion map file ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/statistics_unit.route.congmap.gz ...
+[11/23 04:24:43     85s] % Begin Save AAE data ... (date=11/23 04:24:43, mem=2297.5M)
+[11/23 04:24:43     85s] Saving AAE Data ...
+[11/23 04:24:43     85s] % End Save AAE data ... (date=11/23 04:24:43, total cpu=0:00:00.1, real=0:00:00.0, peak res=2297.5M, current mem=2291.8M)
+[11/23 04:24:44     85s] Saving preference file ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/gui.pref.tcl ...
+[11/23 04:24:44     86s] Saving mode setting ...
+[11/23 04:24:44     86s] Saving root attributes to be loaded post write_db ...
+[11/23 04:24:44     86s] Saving global file ...
+[11/23 04:24:44     86s] Saving root attributes to be loaded previous write_db ...
+[11/23 04:24:45     87s] % Begin Save floorplan data ... (date=11/23 04:24:45, mem=2299.3M)
+[11/23 04:24:45     87s] Saving floorplan file ...
+[11/23 04:24:45     87s] Convert 0 swires and 0 svias from compressed groups
+[11/23 04:24:45     87s] % End Save floorplan data ... (date=11/23 04:24:45, total cpu=0:00:00.0, real=0:00:00.0, peak res=2299.7M, current mem=2299.7M)
+[11/23 04:24:45     87s] Saving PG file ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/statistics_unit.pg.gz, version#2, (Created by Innovus v23.10-p003_1 on Mon Nov 23 04:24:45 2026)
+[11/23 04:24:45     87s] *** Completed savePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2668.0M) ***
+[11/23 04:24:45     87s] *info - save blackBox cells to lef file ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/statistics_unit.bbox.lef
+[11/23 04:24:45     87s] Saving Drc markers ...
+[11/23 04:24:45     87s] ... No Drc file written since there is no markers found.
+[11/23 04:24:45     87s] % Begin Save placement data ... (date=11/23 04:24:45, mem=2299.7M)
+[11/23 04:24:45     87s] ** Saving stdCellPlacement_binary (version# 2) ...
+[11/23 04:24:45     87s] Save Adaptive View Pruning View Names to Binary file
+[11/23 04:24:45     87s] *** Completed savePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2671.0M) ***
+[11/23 04:24:45     87s] % End Save placement data ... (date=11/23 04:24:45, total cpu=0:00:00.0, real=0:00:00.0, peak res=2299.8M, current mem=2299.8M)
+[11/23 04:24:45     87s] % Begin Save routing data ... (date=11/23 04:24:45, mem=2299.8M)
+[11/23 04:24:45     87s] Saving route file ...
+[11/23 04:24:45     87s] *** Completed saveRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2668.0M) ***
+[11/23 04:24:45     87s] % End Save routing data ... (date=11/23 04:24:45, total cpu=0:00:00.0, real=0:00:00.0, peak res=2300.0M, current mem=2300.0M)
+[11/23 04:24:45     87s] Saving property file ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/statistics_unit.prop
+[11/23 04:24:45     87s] *** Completed saveProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2671.0M) ***
+[11/23 04:24:45     87s] #Saving pin access data to file ./db/DB.statistics_unit.ECO.resize_buf2_01.enc/statistics_unit.apa ...
+[11/23 04:24:45     87s] #
+[11/23 04:24:46     87s] % Begin Save power constraints data ... (date=11/23 04:24:46, mem=2300.6M)
+[11/23 04:24:46     87s] % End Save power constraints data ... (date=11/23 04:24:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=2300.7M, current mem=2300.7M)
+[11/23 04:24:46     87s] **WARN: (GLOBAL-100):	Global 'timing_enable_backward_compatible_mmmc_mode' has become obsolete. It will be removed in the next release.
+[11/23 04:24:46     87s] **WARN: (GLOBAL-100):	Global 'timing_enable_backward_compatible_mmmc_mode' has become obsolete. It will be removed in the next release.
+[11/23 04:24:46     87s] Generated self-contained design DB.statistics_unit.ECO.resize_buf2_01.enc
+[11/23 04:24:46     87s] #% End save design ... (date=11/23 04:24:46, total cpu=0:00:02.2, real=0:00:03.0, peak res=2303.6M, current mem=2303.6M)
+[11/23 04:24:46     87s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[11/23 04:24:46     87s] 
+[11/23 04:24:46     87s] *** Summary of all messages that are not suppressed in this session:
+[11/23 04:24:46     87s] Severity  ID               Count  Summary                                  
+[11/23 04:24:46     87s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[11/23 04:24:46     87s] *** Message Summary: 2 warning(s), 0 error(s)
+[11/23 04:24:46     87s] 
+[11/23 04:24:46     87s] 0
+[11/23 04:24:46     87s] @innovus 41> Innovus terminated by external (TERM) signal.
+[11/23 13:18:55   1741s] 
+[11/23 13:18:55   1741s] *** Memory Usage v#2 (Current mem = 2698.324M, initial mem = 799.633M) ***
+[11/23 13:18:55   1741s] 
+[11/23 13:18:55   1741s] *** Summary of all messages that are not suppressed in this session:
+[11/23 13:18:55   1741s] Severity  ID               Count  Summary                                  
+[11/23 13:18:55   1741s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[11/23 13:18:55   1741s] WARNING   IMPDBTCL-321        15  The attribute '%s' still works but will ...
+[11/23 13:18:55   1741s] WARNING   IMPEXT-6197          2  The Cap table file is not specified. Thi...
+[11/23 13:18:55   1741s] WARNING   IMPEXT-2766          7  The sheet resistance for layer %s is not...
+[11/23 13:18:55   1741s] WARNING   IMPEXT-2773          1  The via resistance between layers %s and...
+[11/23 13:18:55   1741s] WARNING   IMPEXT-2776          6  The via resistance between layers %s and...
+[11/23 13:18:55   1741s] WARNING   IMPEXT-2523          1  Option 'extract_rc_cap_table_basic' shou...
+[11/23 13:18:55   1741s] WARNING   IMPEXT-3032          2  Because the cap table file was not provi...
+[11/23 13:18:55   1741s] WARNING   IMPVL-159          156  Pin '%s' of cell '%s' is defined in LEF ...
+[11/23 13:18:55   1741s] WARNING   IMPESI-3505          2  set_db delaycal_eng_%s (default=%s) will...
+[11/23 13:18:55   1741s] WARNING   IMPSP-5217           1  add_fillers command is running on a post...
+[11/23 13:18:55   1741s] WARNING   IMPOPT-3542          2  Option '%s' is ignored when used with '%...
+[11/23 13:18:55   1741s] WARNING   IMPTR-2104           2  Layer %s: Pitch=%d is less than min widt...
+[11/23 13:18:55   1741s] WARNING   IMPTR-2108           2  For layer M%d, the gaps of %d out of %d ...
+[11/23 13:18:55   1741s] WARNING   NRAG-44              1  Track pitch is too small compared with l...
+[11/23 13:18:55   1741s] WARNING   NRDB-407             2  pitch for %s %s is defined too small, re...
+[11/23 13:18:55   1741s] WARNING   NRIF-95             23  Option set_db route_top_routing_layer ha...
+[11/23 13:18:55   1741s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[11/23 13:18:55   1741s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[11/23 13:18:55   1741s] WARNING   GLOBAL-100           2  Global '%s' has become obsolete. It will...
+[11/23 13:18:55   1741s] *** Message Summary: 230 warning(s), 0 error(s)
+[11/23 13:18:55   1741s] 
+[11/23 13:18:55   1741s] --- Ending "Innovus" (totcpu=0:29:01, real=9:00:49, mem=2698.3M) ---
