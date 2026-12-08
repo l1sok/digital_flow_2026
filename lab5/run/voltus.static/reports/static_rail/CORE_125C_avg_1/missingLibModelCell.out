@@ -1,0 +1,8 @@
+Number of missing models: 5
+The following cell models have no definition from library model files:
+FILLCELL_X1
+FILLCELL_X16
+FILLCELL_X32
+FILLCELL_X4
+FILLCELL_X8
+Number of cell instances that miss model definition from library (.cl): 5

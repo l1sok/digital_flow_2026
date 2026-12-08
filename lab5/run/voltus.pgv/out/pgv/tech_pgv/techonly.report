@@ -1,0 +1,818 @@
+
+==============================================================================
+Library path name:		/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.pgv/out/pgv/tech_pgv
+Library name:			techonly
+Hierarchical library:		NO
+User login:			e.radionova
+Date:				2026-Dec-08 18:45:46 (2026-Dec-08 15:45:46 GMT)
+ToolIdentifier: 		VOLTUS
+Application version: 		Voltus Version: 23.10-p001_1 voltus_libGen Version 23.10-XP-2023-11-09.gilberth (11/09/2023 01:33:33)
+Number of cells in library:	135
+==============================================================================
+Cell                PowerNets       Capacitance     PowerGrid Views
+--------------------------------------------------------------------------------------------------------------------------------------------|
+
+AND2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND2_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND3_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND3_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND3_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND4_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND4_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AND4_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+ANTENNA_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI211_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI21_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI221_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI222_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+AOI22_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+BUF_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+BUF_X16 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+BUF_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+BUF_X32 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+BUF_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+BUF_X8 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUF_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUF_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKBUF_X3 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATETST_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATETST_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATETST_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATETST_X8 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATE_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATE_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATE_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+CLKGATE_X8 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRS_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFFRS_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFFR_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFFR_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFFS_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFFS_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFF_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DFF_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DLH_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DLH_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DLL_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+DLL_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+FA_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+HA_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+INV_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+INV_X16 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+INV_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+INV_X32 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+INV_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+INV_X8 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+LOGIC0_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+LOGIC1_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+MUX2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+MUX2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND2_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND3_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NAND4_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR2_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR3_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+NOR4_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI211_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI21_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI221_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI222_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI22_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OAI33_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR2_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR3_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR3_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR3_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR4_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR4_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+OR4_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRS_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFRS_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFR_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFR_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFS_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFFS_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFF_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+SDFF_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TAPCELL_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TBUF_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TBUF_X16 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TBUF_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TBUF_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TBUF_X8 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TINV_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+TLAT_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+XNOR2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+XOR2_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+XOR2_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = STDCELL                                     Cell_Status: FAILED
+INFO: Capacitance is zero for one or more nets.
+---------------------------------------------------------------------------------------------------------------------| 
+FILLCELL_X1 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILLCELL_X16 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILLCELL_X2 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILLCELL_X32 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILLCELL_X4 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 
+FILLCELL_X8 
+                    VDD(1.1000)     0.00000e+00          TECH(1 taps)
+                    VSS(0.0000)     0.00000e+00          TECH(1 taps)
+ Cell Type = FILLER CELL(NOLOGIC)                                     Cell_Status: PASS
+---------------------------------------------------------------------------------------------------------------------| 

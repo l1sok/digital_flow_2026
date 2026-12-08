@@ -1,0 +1,78 @@
+{
+    "total_nonSwitchCap": "1.7268839829738194e-12",
+    "orig": {
+        "status": "1",
+        "total_added_cap": "0",
+        "totalConnected_added_cap": "0",
+        "total_c1": "0",
+        "totalConnected_c1": "0",
+        "total_c2": "1.7268839829738194e-12",
+        "totalConnected_c2": "1.7268839829738194e-12",
+        "total_grid_cap": "1.3240683124654061e-12",
+        "totalConnected_grid_cap": "1.3240683124654061e-12",
+        "total_decap": "0",
+        "totalConnected_decap": "0",
+        "total_stdcell_c1": "0",
+        "totalConnected_stdcell_c1": "0",
+        "total_macro_c1": "0",
+        "totalConnected_macro_c1": "0",
+        "std": {
+            "totalConnected_c1": "0",
+            "total_c1": "0"
+        },
+        "min_grid_cap": "0",
+        "max_grid_cap": "2.2250738585072014e-308",
+        "min_load_cap": "4.6908975786518771e-16",
+        "max_load_cap": "4.4751782981395857e-14"
+    },
+    "scaled": {
+        "status": "1",
+        "total_added_cap": "0",
+        "totalConnected_added_cap": "0",
+        "total_c1": "0",
+        "totalConnected_c1": "0",
+        "total_c2": "1.7268839829738194e-12",
+        "totalConnected_c2": "1.7268839829738194e-12",
+        "total_grid_cap": "1.3240683124654061e-12",
+        "totalConnected_grid_cap": "1.3240683124654061e-12",
+        "total_decap": "0",
+        "totalConnected_decap": "0",
+        "total_stdcell_c1": "0",
+        "totalConnected_stdcell_c1": "0",
+        "total_macro_c1": "0",
+        "totalConnected_macro_c1": "0",
+        "std": {
+            "totalConnected_c1": "0",
+            "total_c1": "0"
+        },
+        "min_grid_cap": "0",
+        "max_grid_cap": "2.2250738585072014e-308",
+        "min_load_cap": "4.6908975786518771e-16",
+        "max_load_cap": "4.4751782981395857e-14"
+    },
+    "distri": {
+        "status": "1",
+        "total_added_cap": "0",
+        "totalConnected_added_cap": "0",
+        "total_c1": "0",
+        "totalConnected_c1": "0",
+        "total_c2": "1.7268839829738194e-12",
+        "totalConnected_c2": "1.7268839829738194e-12",
+        "total_grid_cap": "1.3240683124654061e-12",
+        "totalConnected_grid_cap": "1.3240683124654061e-12",
+        "total_decap": "0",
+        "totalConnected_decap": "0",
+        "total_stdcell_c1": "0",
+        "totalConnected_stdcell_c1": "0",
+        "total_macro_c1": "0",
+        "totalConnected_macro_c1": "0",
+        "std": {
+            "totalConnected_c1": "0",
+            "total_c1": "0"
+        },
+        "min_grid_cap": "0",
+        "max_grid_cap": "2.2250738585072014e-308",
+        "min_load_cap": "4.6908975786518771e-16",
+        "max_load_cap": "4.4751782981395857e-14"
+    }
+}

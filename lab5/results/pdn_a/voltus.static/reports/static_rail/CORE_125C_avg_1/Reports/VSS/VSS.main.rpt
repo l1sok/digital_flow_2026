@@ -1,0 +1,101 @@
+POWER NET REPORT 
+Generated Date: Tue Dec  8 19:13:50 2026
+Host Name: miet-cad-edu
+
+
+==============================
+POWER NET 
+==============================
+Power Net: VSS
+Voltage: 0.000
+Threshold: 0.011
+
+
+==============================
+POWER-GRID VIEW
+==============================
+Power-Grid Views Used: 24
+
+
+==============================
+POWER-GRID ATTRIBUTES
+==============================
+Total Resistor Elements: 7315
+    Please refer to ../VSS/grid.gif for more details
+Top-level Resistor Elements:7315
+Cell Library Resistor Elements: 0
+Total Number of Current Taps: 565
+    Please refer to ../VSS/tc.gif for more details
+
+
+==============================
+IR DROP ANALYSIS
+==============================
+Layer based IR Drop Report: See Report
+Minimum, Average, Maximum IR drop: 0.000V 73.065uV 0.842mV
+    Please refer to ../VSS/ir_linear.gif for more details
+Total Static Current Loaded: 0.00025493740395177156A
+Number of Violations: 0
+    Please refer to ../VSS/ir_limit.gif for more details
+Minimum, Average, Maximum Vsrc Current: 8.1850361311808228e-05A, 0.00012746870197588578A, 0.00017308704263996333A
+
+
+==============================
+EFFECTIVE RESISTANCE ANALYSIS
+==============================
+Minimum, Average, Maximum Reff: 9.91414928, 24.325458129950331, 90.8928452
+
+
+==============================
+CURRENT DENSITY ANALYSIS
+==============================
+Minimum, Average, Maximum J/Jmax:
+Number of Violations: 0
+    Please refer to /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rj.gif for more details
+
+
+==============================
+POWER SWITCH ANALYSIS
+==============================
+PowerGate Current I/Idsat violations: 
+    Please refer to /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/pi.gif for more details
+Minimum, Average, Maximum I/Idsat (pi): NA, NA, NA
+Minimum, Average, Maximum IRdrop Across PowerGate (pv): 0, 0, 0
+Power Switch ECO file for Soc Encounter: 
+
+
+==============================
+PACKAGE ANALYSIS
+==============================
+Voltage Drop Across Package (vu): NA, NA, NA
+
+
+==============================
+CAPACITANCE ANALYSIS
+==============================
+Decap Optimization method: area  
+Total Coupling Capacitance: NA
+    Please refer to ../VSS/dd.gif for more details
+Grid Coupling Capacitance: NA
+Gate Coupling Capacitance (internal): NA
+Loading Coupling Capacitance: NA
+Capacitance Offered by Placed Decaps: NA
+Additional Capacitance Required: 0.000F
+    Please refer to ../VSS/dr.gif for more details
+Total Feasible Capacitance: 0.000F
+Total Leakage Current of Placed Decaps: 0.000A
+Total Leakage Current of ECO Decaps: 0.000A
+What-if ECO File:   
+SoC Encounter ECO File: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1//VSS/vs2fe_eco.tcl 
+
+
+==============================
+ADDITIONAL FILES
+==============================
+Instance Voltage File: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.iv
+Dynamic IR drop Waveform File (dynamic): 
+Effective Instance Voltage File (dynamic): 
+
+Summary: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1//VSS/results 
+
+

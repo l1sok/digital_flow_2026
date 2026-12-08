@@ -76,6 +76,7 @@ set_default_switching_activity \
 # If the design has a reset input, set it to its inactive state.
 # The example below applies to an active-high rst input.
 # set_switching_activity -input_port rst -activity 0.0 -duty 0.0
+set_switching_activity -input_port rst_n -activity 0.0 -duty 1.0
 
 propagate_activity
 

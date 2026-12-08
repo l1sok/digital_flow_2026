@@ -1,0 +1,43 @@
+{
+    "net_name": "VDD",
+    "smg": {
+        "config": {
+            "name": "VDD",
+            "output_path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD",
+            "nominal_voltage": "1.10000002"
+        },
+        "result": {
+            "DefInstData": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/VDD.defInstData",
+                "type": "proto::voltus.def_instdata_mgr.proto.DefInstDataManager"
+            },
+            "layerInfo": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/layerInfo",
+                "type": "proto.voltus.layer_manager.LayerManager"
+            },
+            "pgdb": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD"
+            },
+            "cellview": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/VDD.cellviews",
+                "type": "txt"
+            },
+            "pgv_table": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/VDD.pgv_table.rpt",
+                "type": "txt"
+            },
+            "pg_candidate": {
+                "dir": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/pg_candidate",
+                "net": "VDD"
+            },
+            "grid_report": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/VDD.grid.report",
+                "type": "txt"
+            },
+            "missing_pgv": {
+                "path": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5\/run\/voltus.dynamic\/reports\/dynamic_rail\/CORE_125C_dynamic_2\/\/VDD\/VDD.missingPGVData.protobuf",
+                "type": "protobuf.VOLTUS.SMGDATA.MissingPGV"
+            }
+        }
+    }
+}

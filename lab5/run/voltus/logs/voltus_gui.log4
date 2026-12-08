@@ -1,0 +1,272 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.10-p001_1, built Wed Nov 29 19:09:55 PST 2023
+Options:	-stylus -log /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus/logs/voltus_gui.log -init /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl 
+Date:		Wed Dec  9 00:55:24 2026
+Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[00:55:24.357251] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+
+		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_23739_JJvIbe'.
+#@ Processing -execute option
+@voltus 1> 
+#@ Processing -files option
+Sourcing tcl/tk file '/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl' ...
+@voltus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl (pre)
+@file 1: # ============================================================
+@file 2: # Voltus 20.10 Common UI viewer for saved results
+@file 3: # ============================================================
+@file 4: # Run make voltus.gui from the project root.
+@file 5: # Set the design database and the matching results in the Makefile.
+@file 6:
+@file 7: set DESIGN_DB $::env(VOLTUS_DESIGN_DB)
+@file 8: set POWER_DB $::env(VOLTUS_GUI_POWER_DB)
+@file 9: set RAIL_STATE $::env(VOLTUS_GUI_RAIL_STATE)
+@file 10: set PLOT $::env(VOLTUS_GUI_PLOT)
+@file 11:
+@file 12: # report_rail creates the state directory under the results directory.
+@file 13: if {$RAIL_STATE eq ""} {...}
+@file 18:
+@file 19: # Load the design to display the physical layout.
+@@file 20: read_db -physical_data $DESIGN_DB
+**WARN: (IMPIMEX-4008):	Variable '::dft::debug_attribute' is no longer supported in user data manager and will be ignored.
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Set Default Input Pin Transition as 0.1 ps.
+Set Using Default Delay Limit as 1000.
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**ERROR: (IMPSYT-6790):	Failed to load file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/root.init
+Loading design 'statistics_unit' saved by 'Innovus' '23.10-p003_1' on 'Wed Dec 9 00:29:38 2026'.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+Reading typ timing library '/home/e.radionova/Desktop/digital_flow_2026/PDK/NanGate45/lib/NangateOpenCellLibrary_typical.lib' ...
+Read 135 cells in library 'NangateOpenCellLibrary' 
+typ
+typ
+
+Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/libs/lef/NangateOpenCellLibrary.tech.lef ...
+
+Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/libs/lef/NangateOpenCellLibrary.macro.mod.lef ...
+Set DBUPerIGU to M2 pitch 380.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/viewDefinition.tcl
+#% Begin Load netlist data ... (date=12/09 00:55:50, mem=1470.1M)
+*** Begin netlist parsing (mem=1576.7M) ***
+**WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC1_X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC0_X1' is defined in LEF but not in the timing library.
+Reading verilogBinary netlist '/home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1740.727M, initial mem = 795.562M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:00.0, mem=1740.7M) ***
+#% End Load netlist data ... (date=12/09 00:55:50, total cpu=0:00:00.6, real=0:00:00.0, peak res=1572.2M, current mem=1564.1M)
+Set top cell to statistics_unit.
+**WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC1_X1' in timing library 'NangateOpenCellLibrary'.
+**WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC0_X1' in timing library 'NangateOpenCellLibrary'.
+Building hierarchical netlist for Cell statistics_unit ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 136 modules.
+** info: there are 568 stdCell insts.
+** info: there are 0 insts with no signal pins.
+
+*** Memory Usage v#1 (Current mem = 2106.730M, initial mem = 795.562M) ***
+*info: set bottom ioPad orient R0
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Loading preference file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayBusGuideAsLine' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for set_db is ignored because only Quantus QRC extraction mode, that is, 'extract_rc_engine post_route extract_rc_effort_level signoff' is supported in Voltus IC Power Integrity Solution. To avoid this message, remove this option from your scripts.
+Change floorplan default-technical-site to 'FreePDK45_38x28_10R_NP_162NW_34O'.
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of combinational cells: 93
+Total number of sequential cells: 29
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 7
+List of usable buffers: BUF_X1/home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/mmmc/modes/func/func.sdc
+ BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1 CLKBUF_X2 CLKBUF_X3
+Total number of usable buffers: 9
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+Total number of usable inverters: 6
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+Reading floorplan file - /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.fp.gz (mem = 2327.9M).
+#% Begin Load floorplan data ... (date=12/09 00:55:52, mem=2115.9M)
+*info: reset 778 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 400140 402360)
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.fp.spr.gz (Created by Innovus v23.10-p003_1 on Wed Dec  9 00:29:36 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2116.7M, current mem=2116.7M)
+There are 10 nets with weight being set
+There are 10 nets with bottomPreferredRoutingLayer being set
+There are 10 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+#% End Load floorplan data ... (date=12/09 00:55:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=2129.0M, current mem=2129.0M)
+#% Begin Load SymbolTable ... (date=12/09 00:55:52, mem=2129.0M)
+#% End Load SymbolTable ... (date=12/09 00:55:52, total cpu=0:00:00.0, real=0:00:00.0, peak res=2129.4M, current mem=2129.4M)
+Loading place ...
+#% Begin Load placement data ... (date=12/09 00:55:52, mem=2129.4M)
+Reading placement file - /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v23.10-p003_1 on Wed Dec  9 00:29:37 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2343.9M) ***
+Total net length = 1.429e+04 (1.017e+04 4.121e+03) (ext = 1.019e+04)
+#% End Load placement data ... (date=12/09 00:55:52, total cpu=0:00:00.0, real=0:00:00.0, peak res=2130.0M, current mem=2130.0M)
+Reading PG file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.pg.gz, version#2, (Created by Innovus v23.10-p003_1 on       Wed Dec  9 00:29:37 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2339.9M) ***
+#% Begin Load routing data ... (date=12/09 00:55:52, mem=2130.1M)
+Reading routing file - /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.route.gz.
+Reading Innovus routing data (Created by Innovus v23.10-p003_1 on Wed Dec  9 00:29:37 2026 Format: 23.1) ...
+*** Total 778 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2339.9M) ***
+#% End Load routing data ... (date=12/09 00:55:52, total cpu=0:00:00.1, real=0:00:00.0, peak res=2130.5M, current mem=2130.5M)
+Reading property file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2342.9M) ***
+typ
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Extraction setup Started for TopCell statistics_unit 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: typ
+    RC-Corner Name        : typ
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+#% Begin Load power constraints ... (date=12/09 00:55:52, mem=2131.7M)
+source /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=12/09 00:55:52, total cpu=0:00:00.0, real=0:00:01.0, peak res=2138.6M, current mem=2138.6M)
+typ
+#% Begin load AAE data ... (date=12/09 00:55:53, mem=2153.2M)
+AAE DB initialization (MEM=2389.36 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=12/09 00:55:53, total cpu=0:00:00.6, real=0:00:00.0, peak res=2158.6M, current mem=2158.6M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 140 sinks and 0 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/func was created. It contains 140 sinks and 1 sources.
+  The skew group clk/func was created. It contains 140 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_aocv_enable_gba_combine_launch_capture
+timing_enable_backward_compatible_latch_thru_mt_mode
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:05.9, real=0:00:06.0, peak res=2183.7M, current mem=2163.1M)
+@file 21:
+@@file 22: gui_show
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Turn off visibility of signal net in Voltus by default.
+@file 23:
+@file 24: # Load the saved power and rail results.
+@@file 25: read_power_rail_results \
+    -power_db $POWER_DB \
+    -rail_directory $RAIL_STATE
+**ERROR: (IMPSE-110):	File '/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl' line 25: Non-existent directory /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_static_1 passed as -rail_directory to read_power_rail_results .
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl
+**ERROR: (UI-93):	Non-existent directory /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_static_1 passed as -rail_directory to read_power_rail_results 
+@voltus 2> 
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Dec  9 00:57:41 2026
+  Total CPU time:     0:01:04
+  Total real time:    0:02:18
+  Peak memory (main): 2278.76MB
+

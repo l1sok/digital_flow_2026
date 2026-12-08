@@ -1,0 +1,422 @@
+Begin Preparing Database for Report Generation
+    Net VSS:
+        
+        Circuit profile:
+                                                              Current    Voltage
+        Layer Name                       Nodes   Resistors    Sources    Sources
+        ----- --------------------  ----------  ----------  ---------  ---------
+        0     metal10                      118         116          0          2
+        1     via9                           0         116          0          0
+        2     metal9                       136          22          0          0
+        3     via8                           0         132          0          0
+        4     metal8                       716         594          0          0
+        5     via7                           0         684          0          0
+        6     metal7                       768         194          0          0
+        7     via6                           0         624          0          0
+        8     metal6                       624           0          0          0
+        9     via5                           0         624          0          0
+        10    metal5                       624           0          0          0
+        11    via4                           0         624          0          0
+        12    metal4                       624           0          0          0
+        13    via3                           0         624          0          0
+        14    metal3                       624           0          0          0
+        15    via2                           0         624          0          0
+        16    metal2                       852         228          0          0
+        17    via1                           0         738          0          0
+        18    metal1                      1428        1371        539          0
+                                    ----------  ----------  ---------  ---------
+        19    Circuit total               6515        7315        539          2
+
+    Net VDD:
+        
+        Circuit profile:
+                                                              Current    Voltage
+        Layer Name                       Nodes   Resistors    Sources    Sources
+        ----- --------------------  ----------  ----------  ---------  ---------
+        0     metal10                      118         116          0          2
+        1     via9                           0         116          0          0
+        2     metal9                       144          30          0          0
+        3     via8                           0         136          0          0
+        4     metal8                       698         572          0          0
+        5     via7                           0         662          0          0
+        6     metal7                       722         170          0          0
+        7     via6                           0         596          0          0
+        8     metal6                       596           0          0          0
+        9     via5                           0         596          0          0
+        10    metal5                       596           0          0          0
+        11    via4                           0         596          0          0
+        12    metal4                       596           0          0          0
+        13    via3                           0         596          0          0
+        14    metal3                       596           0          0          0
+        15    via2                           0         596          0          0
+        16    metal2                       828         232          0          0
+        17    via1                           0         712          0          0
+        18    metal1                      1519        1461        542          0
+                                    ----------  ----------  ---------  ---------
+        19    Circuit total               6414        7187        542          2
+Ended Preparing Database for Report Generation
+
+************************************************************************************
+
+Begin IR Drop (Linear) Report Generation
+    Net VSS:
+          Voltage: 0
+          Threshold: 0.011
+          Minimum, Average, Maximum IR Drop: 0.000V, 73.065uV, 0.842mV
+            Range 1(   0.736mV  -     0.842mV ):        16 (  0.25%)
+            Range 2(   0.631mV  -     0.736mV ):         8 (  0.12%)
+            Range 3(   0.526mV  -     0.631mV ):         6 (  0.09%)
+            Range 4(   0.421mV  -     0.526mV ):        13 (  0.20%)
+            Range 5(   0.316mV  -     0.421mV ):         7 (  0.11%)
+            Range 6(   0.210mV  -     0.316mV ):         2 (  0.03%)
+            Range 7(   0.105mV  -     0.210mV ):       972 ( 14.92%)
+            Range 8(    0.000V  -     0.105mV ):      5490 ( 84.28%)
+            Layer with maximum IR Drop:  metal1
+              metal10: 8.0393e-05 [0 - 8.0393e-05]
+              metal9: 7.7777e-05 [3.9245e-06 - 8.1701e-05]
+              metal8: 0.00012378 [5.263e-06 - 0.00012904]
+              metal7: 0.00013131 [5.2949e-06 - 0.0001366]
+              metal6: 0.00014261 [5.3317e-06 - 0.00014794]
+              metal5: 0.00015013 [5.3685e-06 - 0.0001555]
+              metal4: 0.00015765 [5.4052e-06 - 0.00016306]
+              metal3: 0.00016518 [5.4371e-06 - 0.00017062]
+              metal2: 0.00017271 [5.469e-06 - 0.00017818]
+              metal1: 0.00083609 [5.5035e-06 - 0.00084159]
+          IR Report: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.main.rpt
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/ir_linear.gif
+
+    Net VDD:
+          Voltage: 1.1
+          Threshold: 1.089
+          Minimum, Average, Maximum IR Drop: 1.099V, 1.100V, 1.100V
+            Range 1(    1.099V  -      1.099V ):        14 (  0.22%)
+            Range 2(    1.099V  -      1.100V ):         9 (  0.14%)
+            Range 3(    1.100V  -      1.100V ):        30 (  0.47%)
+            Range 4(    1.100V  -      1.100V ):        36 (  0.56%)
+            Range 5(    1.100V  -      1.100V ):        26 (  0.41%)
+            Range 6(    1.100V  -      1.100V ):       270 (  4.21%)
+            Range 7(    1.100V  -      1.100V ):      1614 ( 25.17%)
+            Range 8(    1.100V  -      1.100V ):      4414 ( 68.83%)
+            Layer with maximum IR Drop:  metal1
+              metal10: 7.7605e-05 [1.0999 - 1.1]
+              metal9: 7.7605e-05 [1.0999 - 1.1]
+              metal8: 0.00011492 [1.0999 - 1.1]
+              metal7: 0.00012112 [1.0999 - 1.1]
+              metal6: 0.00013065 [1.0999 - 1.1]
+              metal5: 0.00013685 [1.0999 - 1.1]
+              metal4: 0.00014317 [1.0999 - 1.1]
+              metal3: 0.00014937 [1.0998 - 1.1]
+              metal2: 0.00015569 [1.0998 - 1.1]
+              metal1: 0.00058699 [1.0994 - 1.1]
+          IR Report: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/VDD.main.rpt
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/ir_linear.gif
+Ended IR Drop (Linear) Report Generation
+
+************************************************************************************
+
+Begin IR Drop (Limit) Report Generation
+    Net VSS:
+          Voltage: 0
+          Threshold: 0.011
+          Minimum, Average, Maximum IR Drop: 0.000V, 73.065uV, 0.842mV
+            Range 1(  11.000mV  -    11.001mV ):         0 (  0.00%)
+            Range 2(  10.083mV  -    11.000mV ):         0 (  0.00%)
+            Range 3(   9.167mV  -    10.083mV ):         0 (  0.00%)
+            Range 4(   8.250mV  -     9.167mV ):         0 (  0.00%)
+            Range 5(   7.333mV  -     8.250mV ):         0 (  0.00%)
+            Range 6(   6.417mV  -     7.333mV ):         0 (  0.00%)
+            Range 7(   5.500mV  -     6.417mV ):         0 (  0.00%)
+            Range 8(  -1.000uV  -     5.500mV ):      6514 (100.00%)
+            Layer with maximum IR Drop:  metal1
+              metal10: 8.0393e-05 [0 - 8.0393e-05]
+              metal9: 7.7777e-05 [3.9245e-06 - 8.1701e-05]
+              metal8: 0.00012378 [5.263e-06 - 0.00012904]
+              metal7: 0.00013131 [5.2949e-06 - 0.0001366]
+              metal6: 0.00014261 [5.3317e-06 - 0.00014794]
+              metal5: 0.00015013 [5.3685e-06 - 0.0001555]
+              metal4: 0.00015765 [5.4052e-06 - 0.00016306]
+              metal3: 0.00016518 [5.4371e-06 - 0.00017062]
+              metal2: 0.00017271 [5.469e-06 - 0.00017818]
+              metal1: 0.00083609 [5.5035e-06 - 0.00084159]
+          IR Report: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/VSS.main.rpt
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/ir_limit.gif
+
+    Net VDD:
+          Voltage: 1.1
+          Threshold: 1.089
+          Minimum, Average, Maximum IR Drop: 1.099V, 1.100V, 1.100V
+            Range 1(    1.089V  -      1.089V ):         0 (  0.00%)
+            Range 2(    1.089V  -      1.090V ):         0 (  0.00%)
+            Range 3(    1.090V  -      1.091V ):         0 (  0.00%)
+            Range 4(    1.091V  -      1.092V ):         0 (  0.00%)
+            Range 5(    1.092V  -      1.093V ):         0 (  0.00%)
+            Range 6(    1.093V  -      1.094V ):         0 (  0.00%)
+            Range 7(    1.094V  -      1.095V ):         0 (  0.00%)
+            Range 8(    1.095V  -      1.100V ):      6413 (100.00%)
+            Layer with maximum IR Drop:  metal1
+              metal10: 7.7605e-05 [1.0999 - 1.1]
+              metal9: 7.7605e-05 [1.0999 - 1.1]
+              metal8: 0.00011492 [1.0999 - 1.1]
+              metal7: 0.00012112 [1.0999 - 1.1]
+              metal6: 0.00013065 [1.0999 - 1.1]
+              metal5: 0.00013685 [1.0999 - 1.1]
+              metal4: 0.00014317 [1.0999 - 1.1]
+              metal3: 0.00014937 [1.0998 - 1.1]
+              metal2: 0.00015569 [1.0998 - 1.1]
+              metal1: 0.00058699 [1.0994 - 1.1]
+          IR Report: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/VDD.main.rpt
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/ir_limit.gif
+Ended IR Drop (Limit) Report Generation
+
+************************************************************************************
+
+Begin Tap Current Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Tap Current: -5.402uA, -0.473uA, -6.931nA
+          Total Current: -0.255mA
+            Range 1(  -1.000GA  -    -1.000mA ):         0 (  0.00%)
+            Range 2(  -1.000mA  -  -100.000uA ):         0 (  0.00%)
+            Range 3(-100.000uA  -   -10.000uA ):         0 (  0.00%)
+            Range 4( -10.000uA  -    -1.000uA ):        96 ( 17.81%)
+            Range 5(  -1.000uA  -  -100.000nA ):       276 ( 51.21%)
+            Range 6(-100.000nA  -   -10.000nA ):       165 ( 30.61%)
+            Range 7( -10.000nA  -    -1.000nA ):         2 (  0.37%)
+            Range 8(  -1.000nA  -      0.000A ):         0 (  0.00%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/tc.gif
+
+    Net VDD:
+          Minimum, Average, Maximum Tap Current: 6.931nA, 0.470uA, 5.402uA
+          Total Current: 0.255mA
+            Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+            Range 2( 100.000uA  -     1.000mA ):         0 (  0.00%)
+            Range 3(  10.000uA  -   100.000uA ):         0 (  0.00%)
+            Range 4(   1.000uA  -    10.000uA ):        92 ( 16.97%)
+            Range 5( 100.000nA  -     1.000uA ):       291 ( 53.69%)
+            Range 6(  10.000nA  -   100.000nA ):       157 ( 28.97%)
+            Range 7(   1.000nA  -    10.000nA ):         2 (  0.37%)
+            Range 8(    0.000A  -     1.000nA ):         0 (  0.00%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/tc.gif
+Ended Tap Current Report Generation
+
+************************************************************************************
+
+Begin Instance Based IR Drop Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Instance Based IR Drop: 42.982uV, 0.190mV, 0.842mV
+            Range 1(  11.000mV  -    11.001mV ):         0 (  0.00%)
+            Range 2(  10.083mV  -    11.000mV ):         0 (  0.00%)
+            Range 3(   9.167mV  -    10.083mV ):         0 (  0.00%)
+            Range 4(   8.250mV  -     9.167mV ):         0 (  0.00%)
+            Range 5(   7.333mV  -     8.250mV ):         0 (  0.00%)
+            Range 6(   6.417mV  -     7.333mV ):         0 (  0.00%)
+            Range 7(   5.500mV  -     6.417mV ):         0 (  0.00%)
+            Range 8(  -1.000uV  -     5.500mV ):       539 (100.00%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/iv.gif
+
+    Net VDD:
+          Minimum, Average, Maximum Instance Based IR Drop: 1.099V, 1.100V, 1.100V
+            Range 1(    1.089V  -      1.089V ):         0 (  0.00%)
+            Range 2(    1.089V  -      1.090V ):         0 (  0.00%)
+            Range 3(    1.090V  -      1.091V ):         0 (  0.00%)
+            Range 4(    1.091V  -      1.092V ):         0 (  0.00%)
+            Range 5(    1.092V  -      1.093V ):         0 (  0.00%)
+            Range 6(    1.093V  -      1.094V ):         0 (  0.00%)
+            Range 7(    1.094V  -      1.094V ):         0 (  0.00%)
+            Range 8(    1.094V  -      1.100V ):       542 (100.00%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/iv.gif
+Ended Instance Based IR Drop Report Generation
+
+************************************************************************************
+
+Begin Effective Instance Voltage Report Generation
+    Net VSS:
+
+    Net VDD:
+        
+         Avg EIV:
+          Minimum, Average, Maximum Effective Instance Voltage: 1.099V, 1.100V, 1.100V
+            Range 1(    1.099V  -      1.099V ):        16 (  2.83%)
+            Range 2(    1.099V  -      1.099V ):        11 (  1.95%)
+            Range 3(    1.099V  -      1.099V ):        14 (  2.48%)
+            Range 4(    1.099V  -      1.099V ):        17 (  3.01%)
+            Range 5(    1.099V  -      1.100V ):        53 (  9.38%)
+            Range 6(    1.100V  -      1.100V ):        80 ( 14.16%)
+            Range 7(    1.100V  -      1.100V ):       352 ( 62.30%)
+            Range 8(    1.100V  -      1.100V ):        22 (  3.89%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD_VSS.avg_div.gif
+          GIF Limit plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD_VSS.avg_limit_div.gif
+          **** Note: Histogram and gif file are generated based on elapsed EIV results.
+Ended Effective Instance Voltage Report Generation
+
+************************************************************************************
+
+Begin Voltage Source Current Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Voltage Source Current: 81.850uA, 0.127mA, 0.173mA
+          Total Current: 0.255mA
+            Range 1(   0.162mA  -     0.173mA ):         1 ( 50.00%)
+            Range 2(   0.150mA  -     0.162mA ):         0 (  0.00%)
+            Range 3(   0.139mA  -     0.150mA ):         0 (  0.00%)
+            Range 4(   0.127mA  -     0.139mA ):         0 (  0.00%)
+            Range 5(   0.116mA  -     0.127mA ):         0 (  0.00%)
+            Range 6(   0.105mA  -     0.116mA ):         0 (  0.00%)
+            Range 7(  93.255uA  -     0.105mA ):         0 (  0.00%)
+            Range 8(  81.842uA  -    93.255uA ):         1 ( 50.00%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/vc.gif
+
+    Net VDD:
+          Minimum, Average, Maximum Voltage Source Current: -0.176mA, -0.127mA, -78.937uA
+          Total Current: -0.255mA
+            Range 1(  -0.176mA  -    -0.164mA ):         1 ( 50.00%)
+            Range 2(  -0.164mA  -    -0.152mA ):         0 (  0.00%)
+            Range 3(  -0.152mA  -    -0.140mA ):         0 (  0.00%)
+            Range 4(  -0.140mA  -    -0.127mA ):         0 (  0.00%)
+            Range 5(  -0.127mA  -    -0.115mA ):         0 (  0.00%)
+            Range 6(  -0.115mA  -    -0.103mA ):         0 (  0.00%)
+            Range 7(  -0.103mA  -   -91.074uA ):         0 (  0.00%)
+            Range 8( -91.074uA  -   -78.929uA ):         1 ( 50.00%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/vc.gif
+Ended Voltage Source Current Report Generation
+
+************************************************************************************
+
+Begin Resistor Current Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Resistor Current: 0.000A, 1.801uA, 0.134mA
+            Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+            Range 2( 100.000uA  -     1.000mA ):        19 (  0.26%)
+            Range 3(  10.000uA  -   100.000uA ):       203 (  2.78%)
+            Range 4(   1.000uA  -    10.000uA ):      1654 ( 22.61%)
+            Range 5(   0.100uA  -     1.000uA ):      2058 ( 28.13%)
+            Range 6(  10.000nA  -     0.100uA ):      2332 ( 31.88%)
+            Range 7(   1.000nA  -    10.000nA ):       924 ( 12.63%)
+            Range 8(    0.000A  -     1.000nA ):       125 (  1.71%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rc.gif
+
+    Net VDD:
+          Minimum, Average, Maximum Resistor Current: 0.000A, 1.828uA, 0.145mA
+            Range 1(   1.000mA  -     1.000GA ):         0 (  0.00%)
+            Range 2( 100.000uA  -     1.000mA ):        20 (  0.28%)
+            Range 3(  10.000uA  -   100.000uA ):       187 (  2.60%)
+            Range 4(   1.000uA  -    10.000uA ):      1569 ( 21.83%)
+            Range 5(   0.100uA  -     1.000uA ):      1996 ( 27.77%)
+            Range 6(  10.000nA  -     0.100uA ):       461 (  6.41%)
+            Range 7(   1.000nA  -    10.000nA ):         6 (  0.08%)
+            Range 8(    0.000A  -     1.000nA ):      2948 ( 41.02%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rc.gif
+Ended Resistor Current Report Generation
+
+************************************************************************************
+
+Begin Resistor Voltage Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Resistor Voltage: 0.000V, 1.837uV, 0.797mV
+            Range 1(   0.697mV  -     0.797mV ):         1 (  0.01%)
+            Range 2(   0.598mV  -     0.697mV ):         0 (  0.00%)
+            Range 3(   0.498mV  -     0.598mV ):         0 (  0.00%)
+            Range 4(   0.398mV  -     0.498mV ):         2 (  0.03%)
+            Range 5(   0.299mV  -     0.398mV ):         0 (  0.00%)
+            Range 6(   0.199mV  -     0.299mV ):         1 (  0.01%)
+            Range 7(  99.584uV  -     0.199mV ):         1 (  0.01%)
+            Range 8(    0.000V  -    99.584uV ):      7310 ( 99.93%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rv.gif
+
+    Net VDD:
+          Minimum, Average, Maximum Resistor Voltage: 0.000V, 1.787uV, 0.553mV
+            Range 1(   0.484mV  -     0.553mV ):         1 (  0.01%)
+            Range 2(   0.415mV  -     0.484mV ):         1 (  0.01%)
+            Range 3(   0.346mV  -     0.415mV ):         1 (  0.01%)
+            Range 4(   0.276mV  -     0.346mV ):         1 (  0.01%)
+            Range 5(   0.207mV  -     0.276mV ):         0 (  0.00%)
+            Range 6(   0.138mV  -     0.207mV ):         2 (  0.03%)
+            Range 7(  69.112uV  -     0.138mV ):         4 (  0.06%)
+            Range 8(    0.000V  -    69.112uV ):      7177 ( 99.86%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rv.gif
+Ended Resistor Voltage Report Generation
+
+************************************************************************************
+
+Begin Power Gate I/Idsat Report Generation
+    Net VSS:
+          No data found
+
+    Net VDD:
+          No data found
+Ended Power Gate I/Idsat Report Generation
+
+************************************************************************************
+
+Begin Power Gate Voltage Report Generation
+    Net VSS:
+          No data found.
+
+    Net VDD:
+          No data found.
+Ended Power Gate Voltage Report Generation
+
+************************************************************************************
+
+Begin Resistance of the Least Resistive Path Report Generation
+    Net VSS:
+          Minimum, Average, Maximum Resistance of the Least Resistive Path: 9.914Ohm, 24.325Ohm, 90.893Ohm
+            Range 1(   80.771Ohm  -     90.902Ohm ):         9 (  1.59%)
+            Range 2(   70.648Ohm  -     80.771Ohm ):         8 (  1.42%)
+            Range 3(   60.526Ohm  -     70.648Ohm ):         9 (  1.59%)
+            Range 4(   50.403Ohm  -     60.526Ohm ):        12 (  2.12%)
+            Range 5(   40.281Ohm  -     50.403Ohm ):        17 (  3.01%)
+            Range 6(   30.159Ohm  -     40.281Ohm ):        14 (  2.48%)
+            Range 7(   20.036Ohm  -     30.159Ohm ):       214 ( 37.88%)
+            Range 8(    9.913Ohm  -     20.036Ohm ):       282 ( 49.91%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VSS/rlrp.gif
+
+    Net VDD:
+          Minimum, Average, Maximum Resistance of the Least Resistive Path: 9.841Ohm, 27.579Ohm, 82.256Ohm
+            Range 1(   73.204Ohm  -     82.264Ohm ):        11 (  1.95%)
+            Range 2(   64.152Ohm  -     73.204Ohm ):        15 (  2.65%)
+            Range 3(   55.100Ohm  -     64.152Ohm ):        13 (  2.30%)
+            Range 4(   46.048Ohm  -     55.100Ohm ):        15 (  2.65%)
+            Range 5(   36.996Ohm  -     46.048Ohm ):        21 (  3.72%)
+            Range 6(   27.944Ohm  -     36.996Ohm ):        91 ( 16.11%)
+            Range 7(   18.892Ohm  -     27.944Ohm ):       285 ( 50.44%)
+            Range 8(    9.840Ohm  -     18.892Ohm ):       114 ( 20.18%)
+          GIF plot: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_1/Reports/VDD/rlrp.gif
+Ended Resistance of the Least Resistive Path Report Generation
+
+************************************************************************************
+
+Begin Voltage Across Vias and Contacts Report Generation
+    Net VSS:
+
+    Net VDD:
+Ended Voltage Across Vias and Contacts Report Generation
+
+************************************************************************************
+
+Begin Weak Grid Connectivity Report
+    Net VSS:
+
+    Net VDD:
+Ended Weak Grid Connectivity Report
+
+************************************************************************************
+
+Begin Grid Integrity Report Generation
+    Net VSS:
+          # Missing Cell Power-Grid Views: 0
+          # Physically Disconnected Instances: 0
+          # Instances with Floating Power Pins: 0
+          # Disconnected Wire Segments: 0
+          # Weakly Connected Metal Segments: 0
+          # Dropped Voltage Sources: 0
+
+    Net VDD:
+          # Missing Cell Power-Grid Views: 0
+          # Physically Disconnected Instances: 0
+          # Instances with Floating Power Pins: 0
+          # Disconnected Wire Segments: 0
+          # Weakly Connected Metal Segments: 0
+          # Dropped Voltage Sources: 0
+Ended Grid Integrity Report Generation
+
+************************************************************************************
+

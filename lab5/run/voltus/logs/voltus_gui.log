@@ -1,0 +1,17 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.10-p001_1, built Wed Nov 29 19:09:55 PST 2023
+Options:	-stylus -log /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus/logs/voltus_gui.log -init /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl 
+Date:		Tue Dec  8 19:17:28 2026
+Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[19:17:28.357347] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+
+		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+

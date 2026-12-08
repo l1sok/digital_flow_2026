@@ -6,7 +6,7 @@ export PDK_DIR                  = $(PWD)/../PDK/
 # ============================================================
 # Design settings
 # ============================================================
-export ENV_DESIGN               = s13207
+export ENV_DESIGN               = statistics_unit
 export ENV_DESIGN_DIR           = $(PWD)/data/$(ENV_DESIGN)
 export ENV_MMMC                 = $(ENV_DESIGN_DIR)/mmmc_45Gate.view
 export ENV_DEFINE               =
@@ -52,7 +52,7 @@ export LEC_FILE                 = $(GENUS_OUTPUT_DIR)/rtl2final.lec.do
 # ============================================================
 export TECH_SIZE                = 45
 export ENV_NETLIST              = $(GENUS_OUTPUT_DIR)/syn_opt/$(ENV_DESIGN).v
-export ENV_FLOORPLAN_FILE       = $(ENV_DESIGN_DIR)/floorplan/s13207_45Gate.fp
+export ENV_FLOORPLAN_FILE       = $(ENV_DESIGN_DIR)/floorplan/statistics_unit_B.fp
 export ENV_LEF_FILES            = $(PDK_DIR)/NanGate45/lef/NangateOpenCellLibrary.tech.lef $(PDK_DIR)/NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef
 export ENV_POWER_NETS           = VDD
 export ENV_GROUND_NETS          = VSS

@@ -1,0 +1,16 @@
+designName: statistics_unit 
+numXParts: 1 
+numYParts: 1 
+minX: 0 
+minY: 0 
+maxX: 2000700 
+maxY: 2011800 
+dbUnit: 10000 
+maxDEFUnit: 2000 
+HALO: 12 
+totalNumCells: 565 
+totalNumIgnoredCells: 4033 
+hasCellInstNameIDMap: 1 
+globalDelimiter: / 
+defInstDataFile: defInstData 
+version: 1.1

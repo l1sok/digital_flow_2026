@@ -1,0 +1,26 @@
+                     Cell Name |     Power-Grid View |      Number of Instances
+-------------------------------------------------------------------------------
+                       AND2_X1 |                Tech |                       13
+                       AND2_X2 |                Tech |                        6
+                       AND4_X1 |                Tech |                       10
+                      AOI21_X1 |                Tech |                        5
+                     AOI221_X1 |                Tech |                       34
+                      AOI22_X1 |                Tech |                       99
+                     CLKBUF_X2 |                Tech |                        7
+                     CLKBUF_X3 |                Tech |                        2
+                        DFF_X1 |                Tech |                      108
+                         FA_X1 |                Tech |                       31
+                         HA_X1 |                Tech |                        1
+                        INV_X1 |                Tech |                       75
+                        INV_X2 |                Tech |                        1
+                      NAND2_X1 |                Tech |                       67
+                      NAND2_X2 |                Tech |                        1
+                       NOR2_X1 |                Tech |                       31
+                     OAI211_X1 |                Tech |                        3
+                      OAI21_X1 |                Tech |                        4
+                     OAI221_X1 |                Tech |                        3
+                     OAI222_X1 |                Tech |                        1
+                      OAI22_X1 |                Tech |                       30
+                        OR2_X1 |                Tech |                        3
+                        OR3_X1 |                Tech |                        1
+                       SDFF_X1 |                Tech |                       32

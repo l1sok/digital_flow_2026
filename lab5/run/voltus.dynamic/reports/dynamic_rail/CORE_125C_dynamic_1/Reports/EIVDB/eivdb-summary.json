@@ -1,0 +1,238 @@
+{
+    "num_nets": "2",
+    "net_info": [
+        {
+            "die": "",
+            "net": "VSS",
+            "nominal_voltage": "0",
+            "power_or_ground": "ground"
+        },
+        {
+            "die": "",
+            "net": "VDD",
+            "nominal_voltage": "1.10000002",
+            "power_or_ground": "power"
+        }
+    ],
+    "instance_voltage": [
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "1.0993409156799316",
+            "max": "1.0999646186828613",
+            "average": "1.0997998452819555",
+            "size": "565",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "window",
+            "min": "1.0924005508422852",
+            "max": "1.0999282598495483",
+            "average": "1.0991989699857576",
+            "size": "560",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Best",
+            "measurement_mode": "elapsed",
+            "min": "1.0999492406845093",
+            "max": "1.0999970436096191",
+            "average": "1.0999829883069063",
+            "size": "565",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Best",
+            "measurement_mode": "window",
+            "min": "1.0952563285827637",
+            "max": "1.0999950170516968",
+            "average": "1.0997803123933929",
+            "size": "560",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "1.0712224245071411",
+            "max": "1.0988246202468872",
+            "average": "1.0932210991867877",
+            "size": "565",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "window",
+            "min": "1.0712224245071411",
+            "max": "1.0996874570846558",
+            "average": "1.0964016314063754",
+            "size": "560",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "WorstAvg",
+            "measurement_mode": "window",
+            "min": "1.0804654359817505",
+            "max": "1.09992516040802",
+            "average": "1.0980614494000163",
+            "size": "560",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "4.7204437578329816e-05",
+            "max": "0.00087330403039231896",
+            "average": "0.00020499227429298164",
+            "size": "565",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "window",
+            "min": "7.5961695984005928e-05",
+            "max": "0.016004933044314384",
+            "average": "0.00063985406538579674",
+            "size": "560",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Best",
+            "measurement_mode": "elapsed",
+            "min": "3.6828446354775224e-06",
+            "max": "6.4611063862685114e-05",
+            "average": "1.638868127650642e-05",
+            "size": "565",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Best",
+            "measurement_mode": "window",
+            "min": "6.7722676249104552e-06",
+            "max": "0.0017704227939248085",
+            "average": "0.00016033419473485212",
+            "size": "560",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "0.0014973162906244397",
+            "max": "0.032099217176437378",
+            "average": "0.0065518963012630039",
+            "size": "565",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "window",
+            "min": "0.00033993148826994002",
+            "max": "0.032099217176437378",
+            "average": "0.0029475518845824161",
+            "size": "560",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "WorstAvg",
+            "measurement_mode": "window",
+            "min": "7.8572025813627988e-05",
+            "max": "0.020765578374266624",
+            "average": "0.0017581773741247681",
+            "size": "560",
+            "die": "",
+            "net": "VSS"
+        }
+    ],
+    "effective_instance_voltage": [
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "1.0987741266726516",
+            "max": "1.099917414245283",
+            "average": "1.0995948530076625",
+            "size": "565",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "window",
+            "min": "1.0809175837785006",
+            "max": "1.0998521789661027",
+            "average": "1.0985519657181482",
+            "size": "560",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "Best",
+            "measurement_mode": "elapsed",
+            "min": "1.0999162989464821",
+            "max": "1.0999933211733151",
+            "average": "1.0999665683972206",
+            "size": "565",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "Best",
+            "measurement_mode": "window",
+            "min": "1.0939150580670685",
+            "max": "1.0999880063654928",
+            "average": "1.0996084993901507",
+            "size": "560",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "1.0648241341114044",
+            "max": "1.0973273039562628",
+            "average": "1.0870874074959418",
+            "size": "565",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "window",
+            "min": "1.0648241341114044",
+            "max": "1.099321545130806",
+            "average": "1.0935738090889313",
+            "size": "560",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "WorstAvg",
+            "measurement_mode": "window",
+            "min": "1.0734953265637159",
+            "max": "1.0998465883822064",
+            "average": "1.0964570225866868",
+            "size": "560",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        }
+    ]
+}

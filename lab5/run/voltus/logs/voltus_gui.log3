@@ -1,0 +1,702 @@
+
+Cadence Voltus(TM) IC Power Integrity Solution.
+Copyright 2023 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v23.10-p001_1, built Wed Nov 29 19:09:55 PST 2023
+Options:	-stylus -log /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus/logs/voltus_gui.log -init /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl 
+Date:		Wed Dec  9 00:51:29 2026
+Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+OS:		CentOS Linux 7 (Core)
+
+License:
+		[00:51:29.357259] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+
+		vtsxl	Voltus Power Integrity Solution XL	23.1	checkout succeeded
+		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+
+
+The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_17164_X8zWOx'.
+#@ Processing -execute option
+@voltus 1> 
+#@ Processing -files option
+Sourcing tcl/tk file '/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl' ...
+@voltus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl (pre)
+@file 1: # ============================================================
+@file 2: # Voltus 20.10 Common UI viewer for saved results
+@file 3: # ============================================================
+@file 4: # Run make voltus.gui from the project root.
+@file 5: # Set the design database and the matching results in the Makefile.
+@file 6:
+@file 7: set DESIGN_DB $::env(VOLTUS_DESIGN_DB)
+@file 8: set POWER_DB $::env(VOLTUS_GUI_POWER_DB)
+@file 9: set RAIL_STATE $::env(VOLTUS_GUI_RAIL_STATE)
+@file 10: set PLOT $::env(VOLTUS_GUI_PLOT)
+@file 11:
+@file 12: # report_rail creates the state directory under the results directory.
+@file 13: if {$RAIL_STATE eq ""} {...}
+@file 18:
+@file 19: # Load the design to display the physical layout.
+@@file 20: read_db -physical_data $DESIGN_DB
+**WARN: (IMPIMEX-4008):	Variable '::dft::debug_attribute' is no longer supported in user data manager and will be ignored.
+Set Default Input Pin Transition as 0.1 ps.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_aocv_enable_gba_combine_launch_capture' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_backward_compatible_latch_thru_mt_mode' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+Set Default Net Delay as 1000 ps.
+Set Default Net Load as 0.5 pF. 
+Set Default Input Pin Transition as 0.1 ps.
+Set Using Default Delay Limit as 1000.
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+**WARN: (IMPDBTCL-321):	The attribute 'timing_enable_separate_device_slew_effect_sensitivities' still works but will be obsolete in a future major release. You should remove it from your script before the next major release to avoid errors.
+**ERROR: (IMPSYT-6790):	Failed to load file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/root.init
+Loading design 'statistics_unit' saved by 'Innovus' '23.10-p003_1' on 'Wed Dec 9 00:29:38 2026'.
+Number of views requested 1 are allowed with the current licenses... continuing with set_analysis_view.
+Reading typ timing library '/home/e.radionova/Desktop/digital_flow_2026/PDK/NanGate45/lib/NangateOpenCellLibrary_typical.lib' ...
+Read 135 cells in library 'NangateOpenCellLibrary' 
+typ
+typ
+
+Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/libs/lef/NangateOpenCellLibrary.tech.lef ...
+
+Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/libs/lef/NangateOpenCellLibrary.macro.mod.lef ...
+Set DBUPerIGU to M2 pitch 380.
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+Loading view definition file from /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/viewDefinition.tcl
+#% Begin Load netlist data ... (date=12/09 00:51:54, mem=1468.1M)
+*** Begin netlist parsing (mem=1576.8M) ***
+**WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC1_X1' is defined in LEF but not in the timing library.
+**WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC0_X1' is defined in LEF but not in the timing library.
+Reading verilogBinary netlist '/home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.v.bin'
+
+*** Memory Usage v#1 (Current mem = 1740.844M, initial mem = 795.562M) ***
+*** End netlist parsing (cpu=0:00:00.1, real=0:00:01.0, mem=1740.8M) ***
+#% End Load netlist data ... (date=12/09 00:51:55, total cpu=0:00:00.7, real=0:00:01.0, peak res=1570.5M, current mem=1562.4M)
+Set top cell to statistics_unit.
+**WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC1_X1' in timing library 'NangateOpenCellLibrary'.
+**WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC0_X1' in timing library 'NangateOpenCellLibrary'.
+Building hierarchical netlist for Cell statistics_unit ...
+***** UseNewTieNetMode *****.
+*** Netlist is unique.
+** info: there are 136 modules.
+** info: there are 568 stdCell insts.
+** info: there are 0 insts with no signal pins.
+
+*** Memory Usage v#1 (Current mem = 2105.848M, initial mem = 795.562M) ***
+*info: set bottom ioPad orient R0
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+Set Default Input Pin Transition as 0.1 ps.
+Loading preference file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/gui.pref.tcl ...
+**WARN: (UI-156):	preference name 'MinFPModuleSize' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MinFlightLineWidth' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MaxFlightLineNetTerms' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'LevelFlight' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DirectionSink' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DirectionSource' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowNumberBlockConnection' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'StrecthRestriction' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'StretchRectilinear' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'MoveRestriction' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayRelFPlan' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'LegalizeMacro' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayFPlanFlightLine' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayPinName' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'DisplayBusGuideAsLine' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ExclusiveFlight' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowToUnplace' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'FlightLineInMove' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ShowConnectionInOutNumber' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (UI-156):	preference name 'ConnectionColorType' is not supported in Voltus IC Power Integrity Solution.
+**WARN: (EMS-27):	Message (UI-156) has exceeded the current message display limit of 20.
+To increase the message display limit, refer to the product command reference manual.
+##  Process: 45            (User Set)               
+##     Node: (not set)                           
+
+##  Check design process and node:  
+##  Design tech node is not set.
+
+**WARN: (IMPSYC-6134):	Setting analysis mode to setup does not have any impact on timing analysis as simultaneous setup/hold mode analysis is on. Use '-late' option to report setup timing reports.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+**WARN: (IMPEXT-7000):	The option '-engine preRoute' for set_db is ignored because only Quantus QRC extraction mode, that is, 'extract_rc_engine post_route extract_rc_effort_level signoff' is supported in Voltus IC Power Integrity Solution. To avoid this message, remove this option from your scripts.
+Change floorplan default-technical-site to 'FreePDK45_38x28_10R_NP_162NW_34O'.
+siFlow : Timing analysis mode is single, using late cdB files
+Total number of combinational cells: 93
+Total number of sequential cells: 29
+Total number of tristate cells: 6
+Total number of level shifter cells: 0
+Total number of power gating cells: 0
+Total number of isolation cells: 0
+Total number of power switch cells: 0
+Total number of pulse generator cells: 0
+Total number of always on buffers: 0
+Total number of retention cells: 0
+Total number of physical cells: 7
+List of usable buffers: BUF_X1 BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1/home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/mmmc/modes/func/func.sdc
+ CLKBUF_X2 CLKBUF_X3
+Total number of usable buffers: 9
+List of unusable buffers:
+Total number of unusable buffers: 0
+List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+Total number of usable inverters: 6
+List of unusable inverters:
+Total number of unusable inverters: 0
+List of identified usable delay cells:
+Total number of identified usable delay cells: 0
+List of identified unusable delay cells:
+Total number of identified unusable delay cells: 0
+No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+Reading floorplan file - /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.fp.gz (mem = 2328.0M).
+#% Begin Load floorplan data ... (date=12/09 00:51:56, mem=2113.7M)
+*info: reset 778 existing net BottomPreferredLayer and AvoidDetour
+Deleting old partition specification.
+Set FPlanBox to (0 0 400140 402360)
+Start create_tracks
+Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+ ... processed partition successfully.
+Reading binary special route file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.fp.spr.gz (Created by Innovus v23.10-p003_1 on Wed Dec  9 00:29:36 2026, version: 1)
+Ending "Read special route file" (total cpu=0:00:00.1, real=0:00:00.0, peak res=2114.6M, current mem=2114.6M)
+There are 10 nets with weight being set
+There are 10 nets with bottomPreferredRoutingLayer being set
+There are 10 nets with avoidDetour being set
+Extracting standard cell pins and blockage ...... 
+Pin and blockage extraction finished
+Delete all existing relative floorplan constraints.
+#% End Load floorplan data ... (date=12/09 00:51:57, total cpu=0:00:00.1, real=0:00:01.0, peak res=2126.9M, current mem=2126.9M)
+#% Begin Load SymbolTable ... (date=12/09 00:51:57, mem=2126.9M)
+#% End Load SymbolTable ... (date=12/09 00:51:57, total cpu=0:00:00.1, real=0:00:00.0, peak res=2127.2M, current mem=2127.2M)
+Loading place ...
+#% Begin Load placement data ... (date=12/09 00:51:57, mem=2127.2M)
+Reading placement file - /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.place.gz.
+** Reading stdCellPlacement_binary (Created by Innovus v23.10-p003_1 on Wed Dec  9 00:29:37 2026, version# 2) ...
+Read Views for adaptive view pruning ...
+Read 0 views from Binary DB for adaptive view pruning
+*** applyConnectGlobalNets disabled.
+*** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=2344.0M) ***
+Total net length = 1.429e+04 (1.017e+04 4.121e+03) (ext = 1.019e+04)
+#% End Load placement data ... (date=12/09 00:51:57, total cpu=0:00:00.1, real=0:00:00.0, peak res=2127.9M, current mem=2127.9M)
+Reading PG file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.pg.gz, version#2, (Created by Innovus v23.10-p003_1 on       Wed Dec  9 00:29:37 2026)
+*** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=2340.0M) ***
+#% Begin Load routing data ... (date=12/09 00:51:57, mem=2128.0M)
+Reading routing file - /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.route.gz.
+Reading Innovus routing data (Created by Innovus v23.10-p003_1 on Wed Dec  9 00:29:37 2026 Format: 23.1) ...
+*** Total 778 nets are successfully restored.
+*** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=2340.0M) ***
+#% End Load routing data ... (date=12/09 00:51:57, total cpu=0:00:00.1, real=0:00:00.0, peak res=2128.4M, current mem=2128.4M)
+Reading property file /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit.prop
+*** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=2343.0M) ***
+typ
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Warning: setOptMode is ignored by Voltus IC Power Integrity Solution.
+Extraction setup Started for TopCell statistics_unit 
+Summary of Active RC-Corners : 
+ 
+ Analysis View: typ
+    RC-Corner Name        : typ
+    RC-Corner Index       : 0
+    RC-Corner Temperature : 25 Celsius
+    RC-Corner Cap Table   : ''
+    RC-Corner PostRoute Res Factor        : 1
+    RC-Corner PostRoute Cap Factor        : 1
+    RC-Corner PostRoute XCap Factor       : 1
+Initializing multi-corner resistance tables ...
+#% Begin Load power constraints ... (date=12/09 00:51:57, mem=2129.6M)
+source /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_impl/db/DB.statistics_unit.Route.enc/statistics_unit_power_constraints.tcl
+'set_default_switching_activity' finished successfully.
+#% End Load power constraints ... (date=12/09 00:51:57, total cpu=0:00:00.1, real=0:00:00.0, peak res=2136.2M, current mem=2136.2M)
+typ
+#% Begin load AAE data ... (date=12/09 00:51:57, mem=2150.8M)
+AAE DB initialization (MEM=2389.47 CPU=0:00:00.0 REAL=0:00:00.0) 
+#% End load AAE data ... (date=12/09 00:51:58, total cpu=0:00:00.6, real=0:00:01.0, peak res=2156.2M, current mem=2156.2M)
+Restoring CCOpt config...
+  Extracting original clock gating for clk...
+    clock_tree clk contains 140 sinks and 0 clock gates.
+  Extracting original clock gating for clk done.
+  The skew group clk/func was created. It contains 140 sinks and 1 sources.
+  The skew group clk/func was created. It contains 140 sinks and 1 sources.
+Restoring CCOpt config done.
+**WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+timing_aocv_enable_gba_combine_launch_capture
+timing_enable_backward_compatible_latch_thru_mt_mode
+timing_enable_separate_device_slew_effect_sensitivities
+Ending "read_design" (total cpu=0:00:06.5, real=0:00:07.0, peak res=2181.4M, current mem=2160.7M)
+@file 21:
+@@file 22: gui_show
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Turn off visibility of signal net in Voltus by default.
+@file 23:
+@file 24: # Load the saved power and rail results.
+@@file 25: read_power_rail_results \
+    -power_db $POWER_DB \
+    -rail_directory $RAIL_STATE
+Will reset data base
+stateDir is: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/reports/dynamic_rail/CORE_125C_dynamic_1
+Lappend cmd, the cmd is: ::ps::read_power_rail_results -power_db /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_power.db
+Lappend cmd, the cmd is: ::ps::read_power_rail_results -power_db /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_power.db -rail_directory /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/reports/dynamic_rail/CORE_125C_dynamic_1
+At last, cmd is: ::ps::read_power_rail_results -power_db /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_power.db -rail_directory /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/reports/dynamic_rail/CORE_125C_dynamic_1
+
+Begin Loading State Directory in Local GUI mode
+
+
+Begin Initializing Design.
+
+No Nets are Specified, will Load All the Nets Automatically.
+Nets Number: 2.
+Icf Flow Enabled   :  0
+Loading CellIdMap Sucessfully.
+is multi-die design:  0
+start creating net:VDD  die: 
+start creating net:VSS  die: 
+
+Ended Initializing Design.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2690.74MB/5650.78MB/2690.75MB)
+
+
+Begin Building Rail DB.
+
+Load instances in Voltus::Netlist::Net for Net: VDD
+Load instances in Voltus::Netlist::Net for Net: VSS
+load parasitics in mThreadPool for net: VDD
+
+6573 Nodes Loaded for VDD.
+7346 Elements Loaded for VDD.
+
+load parasitics in mThreadPool for net: VSS
+
+6632 Nodes Loaded for VSS.
+7432 Elements Loaded for VSS.
+
+
+Total Nodes Number: 13204.
+Total Elements Number: 14778.
+
+
+Ended Building Rail DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2691.91MB/5650.78MB/2691.91MB)
+
+
+Begin Building Instance DB
+
+Loading Instances from PGDB.
+
+565 Instances Loaded for VDD.
+
+
+565 Instances Loaded for VSS.
+
+
+Total Instances Number: 565.
+
+Begin Building Pin Map.
+
+Pin Name List: 2 Pins Loaded.
+
+
+End Building Pin Map.
+
+Ended Building Instance DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2691.95MB/5650.78MB/2691.95MB)
+
+
+Begin Loading Plots in Multi-Thread Mode
+
+isDynamic: true
+Begin Initializing ir Plot
+Ended Initializing ir Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.02MB/5650.78MB/2692.04MB)
+Ended Initializing ir Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing tc Plot
+Ended Initializing tc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.04MB/5650.78MB/2692.04MB)
+Ended Initializing tc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing dd Plot
+Ended Initializing dd Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.04MB/5650.78MB/2692.05MB)
+Ended Initializing dd Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing cap Plot
+Ended Initializing cap Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.05MB/5650.78MB/2692.05MB)
+Ended Initializing cap Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing Voltage Source Vu and Vc Plots
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.05MB/5650.78MB/2692.05MB)
+Ended Initializing Voltage Source Vu and Vc Plots: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing unc Plot
+Ended Initializing unc Plot: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.05MB/5650.78MB/2692.05MB)
+Ended Initializing unc Plot: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing ivdn Plot.
+
+Begin Initializing ivdd Plot.
+
+Begin Initializing ipc Plot.
+
+Begin Initializing ipceiv Plot.
+
+Begin Initializing thermal Plot.
+
+Begin Loading ir Plot for VDD.
+13204 Nodes of ir Loaded for VDD
+Ended Loading ir Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.11MB/5650.78MB/2692.12MB)Ended Loading ir Plot for VDD.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Begin Loading ir Plot for VSS.
+13204 Nodes of ir Loaded for VSS
+Ended Loading ir Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.12MB/5650.78MB/2692.12MB)Ended Loading ir Plot for VSS.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Begin Loading tc Plot for VDD.
+543 Nodes of tc Loaded for VDD
+Ended Loading tc Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.12MB/5650.78MB/2692.12MB)Ended Loading tc Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Loading tc Plot for VSS.
+540 Nodes of tc Loaded for VSS
+Ended Loading tc Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.12MB/5650.78MB/2692.12MB)Ended Loading tc Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Loading dd Plot for VDD.
+6572 Nodes of dd Loaded for VDD
+Ended Loading dd Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.12MB/5650.78MB/2692.12MB)Ended Loading dd Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:001, pid=17164, tid=17906)
+
+Begin Loading dd Plot for VSS.
+6631 Nodes of dd Loaded for VSS
+Ended Loading dd Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.12MB/5650.78MB/2692.12MB)Ended Loading dd Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:001, pid=17164, tid=17906)
+
+Begin Loading cap Plot for VDD.
+6573 Nodes of cap Loaded for VDD
+Ended Loading cap Plot for VDD.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.12MB/5650.78MB/2692.14MB)Ended Loading cap Plot for VDD.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Loading cap Plot for VSS.
+6632 Nodes of cap Loaded for VSS
+Ended Loading cap Plot for VSS.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.14MB/5650.78MB/2692.14MB)Ended Loading cap Plot for VSS.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Loading Voltage Source, Vu and Vc for All Nets.
+2 Nodes of vsrcs Loaded for VDD
+2 Nodes of vc Loaded for VDD
+2 Nodes of vsrcs Loaded for VSS
+2 Nodes of vc Loaded for VSS
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.15MB/5650.78MB/2692.15MB)
+Ended Loading Voltage Source, Vu and Vc for All Nets.: (cpu=00:00:00:000, real=00:00:00:001, pid=17164, tid=17906)
+
+Begin Loading unc for All Nets.
+0 Nodes of unc Loaded for VDD
+0 Nodes of unc Loaded for VSS
+Ended Loading unc for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.15MB/5650.78MB/2692.15MB)
+
+Ended Loading unc for All Nets.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+
+Begin Initializing InstPeak DB.
+
+0 Instances Loaded by Names without CellIDMap for Instance Peak Current.
+
+Ended Initializing InstPeak DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.49MB/5650.78MB/2692.49MB)
+
+Ended Initializing InstPeak DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Begin Initializing IVDN DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDN.
+
+Ended Initializing IVDN DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.17MB/5650.78MB/2692.33MB)
+
+Ended Initializing IVDN DB.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+565 Pin Based Instances Voltage Net Loaded for VSS (Worst, timing)
+565 Pin Based Instances Voltage Net Loaded for VSS (Best, timing)
+565 Pin Based Instances Voltage Net Loaded for VSS (Avg, timing)
+565 Pin Based Instances Voltage Net Loaded for VSS (WorstAvg, timing)
+565 Pin Based Instances Voltage Net Loaded for VSS (Worst, whole)
+565 Pin Based Instances Voltage Net Loaded for VSS (Best, whole)
+565 Pin Based Instances Voltage Net Loaded for VSS (Avg, whole)
+565 Pin Based Instances Voltage Net Loaded for VDD (Worst, timing)
+565 Pin Based Instances Voltage Net Loaded for VDD (Best, timing)
+565 Pin Based Instances Voltage Net Loaded for VDD (Avg, timing)
+565 Pin Based Instances Voltage Net Loaded for VDD (WorstAvg, timing)
+565 Pin Based Instances Voltage Net Loaded for VDD (Worst, whole)
+565 Pin Based Instances Voltage Net Loaded for VDD (Best, whole)
+565 Pin Based Instances Voltage Net Loaded for VDD (Avg, whole)
+
+
+
+
+Begin Initializing IVDD DB.
+
+0 Instances Loaded by Names without CellIDMap for IVDD.
+
+Ended Initializing IVDD DB.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.41MB/5650.78MB/2692.41MB)
+
+Ended Initializing IVDD DB.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (Worst, timing)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (Best, timing)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (Avg, timing)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (WorstAvg, timing)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (Worst, whole)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (Best, whole)
+565 Pin Based Instances Voltage Domain Loaded for VDD and VSS (Avg, whole)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.49MB/5650.78MB/2692.50MB)
+Ended Loading ivdd and ivdn for All Nets.: (cpu=00:00:00:006, real=00:00:00:010, pid=17164, tid=17906)
+
+[Warning] Can not get instance peak current and instance switch data under path: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/reports/dynamic_rail/CORE_125C_dynamic_1/Reports/ResultDB/info.json
+[Error] No IVDD Nets Pairs for creating Mcyc.
+Begin Loading EIV Window instance switch and peak current for All Nets.
+Begin Initializing McycDB.
+
+
+
+
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.52MB/5650.78MB/2692.53MB)
+Ended Loading EIV Window instance switch and peak current for All Nets.: (cpu=00:00:00:000, real=00:00:00:012, pid=17164, tid=17906)
+
+Thermal file not found, so no thermal data
+Ended Loading ir Plot percentage data.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+
+Ended Loading Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2692.53MB/5650.78MB/2692.64MB)
+
+
+Begin Loading power.db in main thread.
+
+#################################################################################
+# Design Name: statistics_unit
+# Design Mode: 45nm
+# Analysis Mode: MMMC Non-OCV 
+# Parasitics Mode: No SPEF/RCDB 
+# Signoff Settings: SI Off 
+#################################################################################
+Has not load the powerDB, will keep enalbed
+Has not load the powerDB, will keep enalbed
+Set Default Frequency 100MHz.
+
+Begin Power Analysis
+
+
+Power Net Detected:
+        Voltage	    Name
+             0V	    VSS
+           1.2V	    VDD
+
+Begin Restoring Power Databases
+Begin Restoring Binary Database :
+/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_power.db
+** INFO:  (VOLTUS_POWR-3042): Load clock data from database: total of '1' clocks
+
+clk(100MHz) ** INFO:  (VOLTUS_POWR-3043): Load rail data from database: total of '1' rails
+
+** INFO:  (VOLTUS_POWR-3044): Load net data from database: total of '778' nets
+
+** INFO:  (VOLTUS_POWR-3045): Load instance data from database: total of '568' instances
+
+Ended Restoring Binary Database :
+/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_power.db:
+(cpu=0:00:00, real=0:00:00,
+mem(process/total/peak)=2851.04MB/6964.21MB/2851.23MB)
+
+
+Ended Loading power.db in main thread.: (cpu=0:00:01, real=0:00:01, mem(process/total/peak)=2851.19MB/6947.99MB/2851.23MB)
+
+
+Begin Loading power plots in Multi-Thread mode.
+
+[Warning] Cannot get decap instances successfully.
+Ended Loading ip Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Ended Loading ip_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading ip_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading ip_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading ipd Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Ended Loading ipd_i Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading ipd_s Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading ipd_l Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading freq Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Ended Loading slack Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading td Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Ended Loading load Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Ended Loading ip_clk Plot.: (cpu=00:00:00:000, real=00:00:00:000, pid=17164, tid=17906)
+
+Ended Loading ip_tr Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17906)
+
+Ended Loading activity Plot.: (cpu=00:00:00:001, real=00:00:00:001, pid=17164, tid=17164)
+
+
+Ended Loading power plots in Multi-Thread mode.: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.25MB/6947.99MB/2851.27MB)
+
+
+Begin reading tpd data from DB
+
+
+Ended reading tpd data from DB: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.40MB/6947.99MB/2851.43MB)
+
+calculate sorted Tile based Power Density for reporting
+
+Begin Building query for Plots in Multi-Thread Mode
+
+
+Begin Initializing Node Based Data Query
+
+
+Ended Initializing Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.46MB/6947.99MB/2851.46MB)
+
+
+Begin Build Node Based Data Query
+
+
+Ended Build Node Based Data Query: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.46MB/6947.99MB/2851.48MB)
+
+
+Begin Set Query for ir
+
+
+Ended Set Query for ir: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.48MB/6947.99MB/2851.48MB)
+
+
+Begin Initializing Sparse Node Based Data Query
+
+
+Begin Set Query for vc
+
+
+Ended Set Query for vc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.49MB/6947.99MB/2851.49MB)
+
+
+Begin Set Query for tc
+
+
+Ended Set Query for tc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.49MB/6947.99MB/2851.49MB)
+
+
+Begin Set Query for unc
+
+
+Ended Set Query for unc: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.49MB/6947.99MB/2851.49MB)
+
+
+Begin Set Query for dd
+
+
+Ended Set Query for dd: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.49MB/6947.99MB/2851.49MB)
+
+
+Begin Set Query for cap
+
+
+Ended Set Query for cap: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.49MB/6947.99MB/2851.49MB)
+
+
+Ended Building query for Plots in Multi-Thread Mode: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2851.49MB/6947.99MB/2851.49MB)
+
+
+Begin Preparing Data for Renders
+
+Instances Number: 565.
+Instances Number: 565.
+Update data range
+min: 7.61997e-06max: 0.00505458
+Update data range
+min: 4.59548e-12max: 0.00106135
+Update data range
+min: 1.20743e-12max: 0.00396268
+Update data range
+min: 7.19163e-06max: 0.000100685
+Update data range
+min: 9.54884e-06max: 0.00380044
+Update data range
+min: 2.87938e-15max: 7.98006e-07
+Update data range
+min: 7.56538e-16max: 2.97946e-06
+Update data range
+min: 9.01207e-09max: 4.36954e-08
+Update data range
+min: 1e+08max: 1e+08
+Update data range
+min: 0max: 5
+Update data range
+min: 1.70247max: 2e+08
+Update data range
+min: 0.00272664max: 0.00505458
+Update data range
+min: 1.70247e-08max: 2
+Update data range
+min: 1.70247e-08max: 2
+Update data range
+min: 1.00087e-15max: 8.99328e-14
+
+Begin Generating Image cache for plots
+
+
+Ended Generating Image cache for plots: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2891.28MB/6947.99MB/2891.28MB)
+
+
+Ended Preparing Data for Renders: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=2891.28MB/6947.99MB/2891.28MB)
+
+
+Ended Loading State Directory in Local GUI mode: (cpu=0:00:01, real=0:00:02, mem(process/total/peak)=2891.28MB/6947.99MB/2891.28MB)
+
+@file 28:
+@@file 29: gui_set_power_rail_display -plot $PLOT
+gui_set_power_rail_display -plot none
+
+
+
+gui_set_power_rail_display -plot ir
+
+
+@file 30:
+@file 31:
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.voltus.gui.tcl
+@voltus 2> gui_set_power_rail_layers_nets -enable_visible_layers {metal10 via9 metal9 via8 metal8 via7 metal7 via6 metal6 via5 metal5 via4 metal4 via3 metal3 via2 metal2 via1 metal1} -enable_report_layers {metal10 via9 metal9 via8 metal8 via7 metal7 via6 metal6 via5 metal5 via4 metal4 via3 metal3 via2 metal2 via1 metal1} -enable_nets VDD -enable_visible_sem_layers {poly active metal1 via1 metal2 via2 metal3 via3 metal4 via4 metal5 via5 metal6 via6 metal7 via7 metal8 via8 metal9 via9 metal10 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+
+No need change results range!
+gui_set_power_rail_layers_nets -disable_visible_layers {contact poly active CSUBSTRATE REDUCED} -disable_report_layers {contact poly active CSUBSTRATE REDUCED} -disable_visible_sem_layers {} -disable_nets VSS
+
+No need change results range!
+gui_set_power_rail_layers_nets -enable_visible_layers {metal10 via9 metal9 via8 metal8 via7 metal7 via6 metal6 via5 metal5 via4 metal4 via3 metal3 via2 metal2 via1 metal1} -enable_report_layers {metal10 via9 metal9 via8 metal8 via7 metal7 via6 metal6 via5 metal5 via4 metal4 via3 metal3 via2 metal2 via1 metal1} -enable_nets VSS -enable_visible_sem_layers {poly active metal1 via1 metal2 via2 metal3 via3 metal4 via4 metal5 via5 metal6 via6 metal7 via7 metal8 via8 metal9 via9 metal10 OVERLAP} -instance_voltage_window 0 -instance_voltage_method worst
+
+No need change results range!
+gui_set_power_rail_layers_nets -disable_visible_layers {contact poly active CSUBSTRATE REDUCED} -disable_report_layers {contact poly active CSUBSTRATE REDUCED} -disable_visible_sem_layers {} -disable_nets VDD
+
+No need change results range!
+
+@voltus 2> exit
+
+--------------------------------------------------------------------------------
+Exiting Voltus IC Power Integrity Solution on Wed Dec  9 00:54:08 2026
+  Total CPU time:     0:00:59
+  Total real time:    0:02:41
+  Peak memory (main): 2901.19MB
+

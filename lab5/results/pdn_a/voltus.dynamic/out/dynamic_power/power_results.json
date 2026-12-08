@@ -1,0 +1,86 @@
+{
+  "file_type": "UTI",
+  "file_info": [
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_generalVDD.ptiavg"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_generalVSS.ptiavg"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_VDD.ptiavg"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_VSS.ptiavg"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/static_VDD.ptiavg"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/static_VSS.ptiavg"
+    }
+  ],
+  "current_files": [
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_generalVDD.ptiavg",
+      "file_type": "UTI",
+      "datatype": "average",
+      "sim_type": "dynamic",
+      "has_rail_connection": "false"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_generalVSS.ptiavg",
+      "file_type": "UTI",
+      "datatype": "average",
+      "sim_type": "dynamic",
+      "has_rail_connection": "false"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_VDD.ptiavg",
+      "file_type": "UTI",
+      "datatype": "average",
+      "sim_type": "dynamic",
+      "has_rail_connection": "true"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/dynamic_VSS.ptiavg",
+      "file_type": "UTI",
+      "datatype": "average",
+      "sim_type": "dynamic",
+      "has_rail_connection": "true"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/static_VDD.ptiavg",
+      "file_type": "UTI",
+      "datatype": "average",
+      "sim_type": "static",
+      "has_rail_connection": "true"
+    },
+    {
+      "block": "",
+      "path": "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/static_VSS.ptiavg",
+      "file_type": "UTI",
+      "datatype": "average",
+      "sim_type": "static",
+      "has_rail_connection": "true"
+    }
+  ],
+  "trigger_files": [],
+  "pgtrigger_files": [],
+  "driver_db": [],
+  "timing_db": [],
+  "is_pin_based_dynamic_current": false,
+  "is_enable_voltage_interpolation": false,
+  "cell_type": ""
+}

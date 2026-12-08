@@ -1,0 +1,1833 @@
+CELL: AND2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND2_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND3_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND3_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND3_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND4_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND4_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AND4_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: ANTENNA_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI211_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI211_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI211_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI21_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI21_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI21_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI221_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI221_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI221_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI222_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI222_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI222_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI22_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI22_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: AOI22_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: BUF_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: BUF_X16
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: BUF_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: BUF_X32
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: BUF_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: BUF_X8
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKBUF_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKBUF_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKBUF_X3
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATETST_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATETST_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATETST_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATETST_X8
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATE_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATE_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATE_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: CLKGATE_X8
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFFRS_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFFRS_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFFR_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFFR_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFFS_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFFS_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFF_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DFF_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DLH_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DLH_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DLL_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: DLL_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FA_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FILLCELL_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FILLCELL_X16
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FILLCELL_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FILLCELL_X32
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FILLCELL_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: FILLCELL_X8
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: HA_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: INV_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: INV_X16
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: INV_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: INV_X32
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: INV_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: INV_X8
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: LOGIC0_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: LOGIC1_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: MUX2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: MUX2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND2_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND3_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND3_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND3_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND4_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND4_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NAND4_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR2_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR3_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR3_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR3_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR4_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR4_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: NOR4_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI211_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI211_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI211_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI21_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI21_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI21_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI221_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI221_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI221_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI222_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI222_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI222_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI22_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI22_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI22_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OAI33_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR2_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR3_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR3_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR3_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR4_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR4_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: OR4_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFFRS_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFFRS_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFFR_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFFR_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFFS_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFFS_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFF_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: SDFF_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TAPCELL_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TBUF_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TBUF_X16
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TBUF_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TBUF_X4
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TBUF_X8
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TINV_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: TLAT_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: XNOR2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: XNOR2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: XOR2_X1
+VDD: TECH: metal1
+VSS: TECH: metal1
+CELL: XOR2_X2
+VDD: TECH: metal1
+VSS: TECH: metal1
+
+Taps information for each Net
+
+CELL : AND2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.450000             1.145000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : AND2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : AND2_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : AND3_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : AND3_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : AND3_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : AND4_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : AND4_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : AND4_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : ANTENNA_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.095000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.095000             0.000000            
+CELL : AOI211_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : AOI211_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : AOI211_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : AOI21_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.380000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : AOI21_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : AOI21_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : AOI221_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : AOI221_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : AOI221_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : AOI222_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.760000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.760000             0.000000            
+CELL : AOI222_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.330000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.330000             0.000000            
+CELL : AOI222_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.330000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.330000             0.000000            
+CELL : AOI22_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : AOI22_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : AOI22_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.615000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.615000             0.000000            
+CELL : BUF_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.260000             1.140000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.260000             0.205000            
+CELL : BUF_X16
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.375000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.375000             0.000000            
+CELL : BUF_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.380000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : BUF_X32
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            4.655000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            4.655000             0.000000            
+CELL : BUF_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : BUF_X8
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : CLKBUF_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.280000             1.140000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.285000             0.000000            
+CELL : CLKBUF_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.380000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : CLKBUF_X3
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.640000             1.107500            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : CLKGATETST_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.425000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.425000             0.000000            
+CELL : CLKGATETST_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.520000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.520000             0.000000            
+CELL : CLKGATETST_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.900000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.900000             0.000000            
+CELL : CLKGATETST_X8
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.755000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.755000             0.000000            
+CELL : CLKGATE_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : CLKGATE_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.330000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.330000             0.000000            
+CELL : CLKGATE_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.615000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.615000             0.000000            
+CELL : CLKGATE_X8
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.470000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.470000             0.000000            
+CELL : DFFRS_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.280000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.280000             0.000000            
+CELL : DFFRS_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.470000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.470000             0.000000            
+CELL : DFFR_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.900000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.900000             0.000000            
+CELL : DFFR_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.090000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.090000             0.000000            
+CELL : DFFS_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.900000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.900000             0.000000            
+CELL : DFFS_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.995000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.995000             0.000000            
+CELL : DFF_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.615000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.615000             0.000000            
+CELL : DFF_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.805000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.805000             0.000000            
+CELL : DLH_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.950000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.950000             0.000000            
+CELL : DLH_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : DLL_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.950000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.950000             0.000000            
+CELL : DLL_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : FA_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.520000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.520000             0.000000            
+CELL : FILLCELL_X1
+CELL : FILLCELL_X16
+CELL : FILLCELL_X2
+CELL : FILLCELL_X32
+CELL : FILLCELL_X4
+CELL : FILLCELL_X8
+CELL : HA_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.950000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.950000             0.000000            
+CELL : INV_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.075000             1.145000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.075000             0.255000            
+CELL : INV_X16
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.615000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.615000             0.000000            
+CELL : INV_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.285000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.285000             0.000000            
+CELL : INV_X32
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            3.135000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            3.135000             0.000000            
+CELL : INV_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : INV_X8
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : LOGIC0_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.190000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.190000             0.000000            
+CELL : LOGIC1_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.190000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.190000             0.000000            
+CELL : MUX2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : MUX2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : NAND2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.285000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.285000             0.000000            
+CELL : NAND2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : NAND2_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : NAND3_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.450000             1.145000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : NAND3_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : NAND3_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : NAND4_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : NAND4_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : NAND4_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.710000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.710000             0.000000            
+CELL : NOR2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.285000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.285000             0.000000            
+CELL : NOR2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : NOR2_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : NOR3_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.380000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : NOR3_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : NOR3_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.330000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.330000             0.000000            
+CELL : NOR4_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : NOR4_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : NOR4_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.710000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.710000             0.000000            
+CELL : OAI211_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : OAI211_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : OAI211_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.615000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.615000             0.000000            
+CELL : OAI21_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.380000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : OAI21_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : OAI21_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : OAI221_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : OAI221_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : OAI221_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : OAI222_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.760000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.760000             0.000000            
+CELL : OAI222_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.330000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.330000             0.000000            
+CELL : OAI222_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.330000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.330000             0.000000            
+CELL : OAI22_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : OAI22_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : OAI22_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.615000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.615000             0.000000            
+CELL : OAI33_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : OR2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.450000             1.140000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : OR2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : OR2_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : OR3_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.475000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.475000             0.000000            
+CELL : OR3_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : OR3_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : OR4_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : OR4_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.665000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.665000             0.000000            
+CELL : OR4_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : SDFFRS_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.755000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.755000             0.000000            
+CELL : SDFFRS_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.945000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.945000             0.000000            
+CELL : SDFFR_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.375000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.375000             0.000000            
+CELL : SDFFR_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.470000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.470000             0.000000            
+CELL : SDFFS_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.375000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.375000             0.000000            
+CELL : SDFFS_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.565000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.565000             0.000000            
+CELL : SDFF_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.185000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.185000             0.000000            
+CELL : SDFF_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.280000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.280000             0.000000            
+CELL : TAPCELL_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.095000             1.145000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.095000             0.255000            
+CELL : TBUF_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.760000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.760000             0.000000            
+CELL : TBUF_X16
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            2.470000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            2.470000             0.000000            
+CELL : TBUF_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            
+CELL : TBUF_X4
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.045000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.045000             0.000000            
+CELL : TBUF_X8
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.710000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.710000             0.000000            
+CELL : TINV_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.380000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.380000             0.000000            
+CELL : TLAT_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            1.235000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            1.235000             0.000000            
+CELL : XNOR2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : XNOR2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.950000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.950000             0.000000            
+CELL : XOR2_X1
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.570000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.570000             0.000000            
+CELL : XOR2_X2
+NET : VDD
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VDD_TAP_1            0.855000             1.400000            
+NET : VSS
+
+Tap Name             X_Coordiante (um)    Y_Coordinate (um)   
+
+VSS_TAP_1            0.855000             0.000000            

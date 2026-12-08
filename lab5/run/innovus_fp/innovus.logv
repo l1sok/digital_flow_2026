@@ -1,0 +1,752 @@
+[12/07 19:38:08      0s] 
+[12/07 19:38:08      0s] Cadence Innovus(TM) Implementation System.
+[12/07 19:38:08      0s] Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/07 19:38:08      0s] 
+[12/07 19:38:08      0s] Version:	v23.10-p003_1, built Thu Feb 1 13:54:57 PST 2024
+[12/07 19:38:08      0s] Options:	-stylus -files /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl 
+[12/07 19:38:08      0s] Date:		Mon Dec  7 19:38:08 2026
+[12/07 19:38:08      0s] Host:		miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*Common KVM processor 512KB)
+[12/07 19:38:08      0s] OS:		CentOS Linux 7 (Core)
+[12/07 19:38:08      0s] 
+[12/07 19:38:08      0s] License:
+[12/07 19:38:08      0s] 		[19:38:08.357355] Configured Lic search path (23.02-s003): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+[12/07 19:38:08      0s] 
+[12/07 19:38:08      0s] 		invs	Innovus Implementation System	23.1	checkout succeeded
+[12/07 19:38:08      0s] 		8 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[12/07 19:38:10      3s] {{{ isCertus 0,  isCertusOrDistOptClient = 0, isInnovusCertusClient = 0}}}
+[12/07 19:38:25     34s] 
+[12/07 19:38:25     34s] 
+[12/07 19:38:29     37s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
+[12/07 19:38:32     40s] @(#)CDS: NanoRoute 23.10-p003_1 NR240109-1512/23_10-UB (database version 18.20.618) {superthreading v2.20}
+[12/07 19:38:32     40s] @(#)CDS: AAE 23.10-p002 (64bit) 02/01/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/07 19:38:32     40s] @(#)CDS: CTE 23.10-p003_1 () Dec  5 2023 19:42:23 ( )
+[12/07 19:38:32     40s] @(#)CDS: SYNTECH 23.10-p002_1 () Nov 29 2023 02:17:21 ( )
+[12/07 19:38:32     40s] @(#)CDS: CPE v23.10-p004
+[12/07 19:38:32     40s] @(#)CDS: IQuantus/TQuantus 22.1.1-s215 (64bit) Mon Nov 20 10:05:08 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[12/07 19:38:32     40s] @(#)CDS: OA 22.61-p007 Wed Sep 27 19:40:10 2023
+[12/07 19:38:32     40s] @(#)CDS: SGN 23.10-d005 (03-Oct-2023) (64 bit executable, TkQt5.15.9)
+[12/07 19:38:32     40s] @(#)CDS: RCDB 11.15.0
+[12/07 19:38:32     40s] @(#)CDS: STYLUS 23.10-a001_1 (12/04/2023 04:39 PST)
+[12/07 19:38:32     40s] @(#)CDS: IntegrityPlanner-23.10-12651 (23.10) (2023-09-06 08:32:42+0800)
+[12/07 19:38:32     40s] @(#)CDS: SYNTHESIS_ENGINE 23.10-b027
+[12/07 19:38:32     40s] Create and set the environment variable TMPDIR to /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_fp/innovus_temp_13571_miet-cad-edu_e.radionova_kdlvGZ.
+
+[12/07 19:38:32     40s] Create and set the environment variable TMPDIR to /home/e.radionova/Desktop/digital_flow_2026/lab5/run/innovus_fp/innovus_temp_13571_miet-cad-edu_e.radionova_kdlvGZ.
+[12/07 19:38:32     40s] 
+[12/07 19:38:32     40s] The soft stacksize limit is either up to the hard limit or larger than 0.2% of RAM. No change is needed.
+[12/07 19:38:34     42s] 
+[12/07 19:38:34     42s] **INFO:  MMMC transition support version v31-84 
+[12/07 19:38:34     42s] 
+[12/07 19:38:38     46s] #@ Processing -files option
+[12/07 19:38:38     46s] @innovus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl
+[12/07 19:38:38     46s] #@ Begin verbose source (pre): source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl
+[12/07 19:38:38     46s] @file 1: #  ___       _ _   
+[12/07 19:38:38     46s] @file 2: # |_ _|_ __ (_) |_ 
+[12/07 19:38:38     46s] @file 3: #  | || '_ \| | __|
+[12/07 19:38:38     46s] @file 4: #  | || | | | | |_ 
+[12/07 19:38:38     46s] @file 5: # |___|_| |_|_|\__|
+[12/07 19:38:38     46s] @file 6:
+[12/07 19:38:38     46s] @file 7: source $::env(FLOW_DIR)/steps.innovus.tcl
+[12/07 19:38:38     46s] #@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/steps.innovus.tcl (pre)
+[12/07 19:38:38     46s] @file 1:
+[12/07 19:38:38     46s] @file 2: proc user_clock_tree_synthesis {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     
+[12/07 19:38:38     46s]     #   ____ _            _       _                                    _   _               _     
+[12/07 19:38:38     46s]     #  / ___| | ___   ___| | __  | |_ _ __ ___  ___    ___ _   _ _ __ | |_| |__   ___  ___(_)___ 
+[12/07 19:38:38     46s]     # | |   | |/ _ \ / __| |/ /  | __| '__/ _ \/ _ \  / __| | | | '_ \| __| '_ \ / _ \/ __| / __|
+[12/07 19:38:38     46s]     # | |___| | (_) | (__|   <   | |_| | |  __/  __/  \__ \ |_| | | | | |_| | | |  __/\__ \ \__ \
+[12/07 19:38:38     46s]     #  \____|_|\___/ \___|_|\_\   \__|_|  \___|\___|  |___/\__, |_| |_|\__|_| |_|\___||___/_|___/
+[12/07 19:38:38     46s]     #                                                      |___/     
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     puts "\033\]2;[file tail $::env(PWD)] - [get_db current_design .name] \
+[12/07 19:38:38     46s]         - [set STAGE "Clock_tree_synthesis"] [clock format [clock seconds] -format "%R     %d / %m / %C%y"]\a"
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     # CTS options
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # NDR for clock routing
+[12/07 19:38:38     46s]     create_route_rule -name CTS_2W2S -width_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"  -spacing_multiplier "$::env(TOP_CTS_LAYER_name):$::env(BOT_CTS_LAYER_name) 2"
+[12/07 19:38:38     46s]     create_route_type -name CTS_RULE   -bottom_preferred_layer $::env(BOT_CTS_LAYER_num) -top_preferred_layer $::env(TOP_CTS_LAYER_num) -route_rule CTS_2W2S
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # Use specified route rules for clock nets
+[12/07 19:38:38     46s]     set_db cts_route_type_leaf   CTS_RULE
+[12/07 19:38:38     46s]     set_db cts_route_type_trunk  CTS_RULE
+[12/07 19:38:38     46s]     set_db cts_route_type_top    CTS_RULE
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     create_clock_tree_spec -out_file ccopt_default.spec
+[12/07 19:38:38     46s]     source ccopt_default.spec  
+[12/07 19:38:38     46s]     # clock_opt_design 
+[12/07 19:38:38     46s]     ccopt_design
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     # reports
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     time_design -post_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} 
+[12/07 19:38:38     46s]     time_design -post_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} -hold
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     user_reports
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # write db 
+[12/07 19:38:38     46s]     write_db ./db/DB.$::env(ENV_DESIGN).${STAGE}.enc
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] }    
+[12/07 19:38:38     46s] @file 43:
+[12/07 19:38:38     46s] @file 44:
+[12/07 19:38:38     46s] @file 45:
+[12/07 19:38:38     46s] @file 46: proc user_write_lef {top_layer} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     write_lef_abstract -stripe_pins -top_layer $top_layer -no_cut_obs ./out/[get_db current_design .name].lef
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 50:
+[12/07 19:38:38     46s] @file 51:
+[12/07 19:38:38     46s] @file 52: proc user_route {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     #  ____             _       
+[12/07 19:38:38     46s]     # |  _ \ ___  _   _| |_ ___ 
+[12/07 19:38:38     46s]     # | |_) / _ \| | | | __/ _ \
+[12/07 19:38:38     46s]     # |  _ < (_) | |_| | ||  __/
+[12/07 19:38:38     46s]     # |_| \_\___/ \__,_|\__\___|
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     puts "\033\]2;[file tail $::env(PWD)] - [get_db current_design .name] \
+[12/07 19:38:38     46s]         - [set STAGE "Route"] [clock format [clock seconds] -format "%R     %d / %m / %C%y"]\a"
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     route_design -global_detail
+[12/07 19:38:38     46s]     add_fillers -base_cells $::env(ENV_FILLER_CELLS) -prefix FILLER 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     # reports
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     time_design -post_route -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} 
+[12/07 19:38:38     46s]     time_design -post_route -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} -hold
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     user_reports
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # write db 
+[12/07 19:38:38     46s]     write_db ./db/DB.$::env(ENV_DESIGN).${STAGE}.enc
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]         
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 81:
+[12/07 19:38:38     46s] @file 82:
+[12/07 19:38:38     46s] @file 83: proc user_write_spef {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     all_rc_corners -active
+[12/07 19:38:38     46s]     write_parasitics -spef_file ./out/[get_db current_design .name].typ.spef.gz -rc_corner typ
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 88:
+[12/07 19:38:38     46s] @file 89:
+[12/07 19:38:38     46s] @file 90: proc user_write_gds {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     write_stream ./out/[get_db current_design .name].gds -lib_name DesignLib -unit 1000 -mode ALL
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 94:
+[12/07 19:38:38     46s] @file 95:
+[12/07 19:38:38     46s] @file 96:
+[12/07 19:38:38     46s] @file 97: proc user_init_design {} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]  
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     # Init design
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     if {[info exists ::env(TECH_SIZE)] && $::env(TECH_SIZE) ne ""} {
+[12/07 19:38:38     46s]         set_db design_process_node $::env(TECH_SIZE)
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     set_db init_netlist_files  $::env(ENV_NETLIST)
+[12/07 19:38:38     46s]     set_db init_lef_files      $::env(ENV_LEF_FILES)
+[12/07 19:38:38     46s]     set_db init_power_nets     $::env(ENV_POWER_NETS)
+[12/07 19:38:38     46s]     set_db init_ground_nets    $::env(ENV_GROUND_NETS)
+[12/07 19:38:38     46s]     set_db init_mmmc_files     $::env(ENV_MMMC)
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     read_mmmc     $::env(ENV_MMMC)
+[12/07 19:38:38     46s]     read_physical -lef $::env(ENV_LEF_FILES)
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     read_netlist  $::env(ENV_NETLIST) -top $::env(ENV_DESIGN)
+[12/07 19:38:38     46s]     init_design
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 121:
+[12/07 19:38:38     46s] @file 122:
+[12/07 19:38:38     46s] @file 123: proc global_net {} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     connect_global_net VDD -type pg_pin -pin_base_name VDD -inst_base_name *
+[12/07 19:38:38     46s]     connect_global_net VSS -type pg_pin -pin_base_name VSS -inst_base_name *
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 128:
+[12/07 19:38:38     46s] @file 129:
+[12/07 19:38:38     46s] @file 130:
+[12/07 19:38:38     46s] @file 131: proc user_read_floorplan {} {
+[12/07 19:38:38     46s]     # ----------------------------------------------------------
+[12/07 19:38:38     46s]     # Floorplan file Ã¡Ã¥Ã°Â¸Ã¬ Ã¨Ã§ ENV_FLOORPLAN_FILE (Ã±Ã¬. Makefile)
+[12/07 19:38:38     46s]     # ENV_INNOVUS_FP Â Ã½Ã²Ã® Ã¨Ã¬Ã¿ Ã§Ã Ã¯Ã³Ã±ÃªÃ Ã¥Ã¬Ã®Ã© Ã³Ã²Ã¨Ã«Ã¨Ã²Ã», ÃÃ Ã´Ã Ã©Ã« floorplan
+[12/07 19:38:38     46s]     # ----------------------------------------------------------
+[12/07 19:38:38     46s]     set fp_file ""
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     if {[info exists ::env(ENV_FLOORPLAN_FILE)] && $::env(ENV_FLOORPLAN_FILE) ne ""} {
+[12/07 19:38:38     46s]         set fp_file $::env(ENV_FLOORPLAN_FILE)
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     if {$fp_file eq ""} {
+[12/07 19:38:38     46s]         puts "WARN: ENV_FLOORPLAN_FILE is not set, skip read_floorplan"
+[12/07 19:38:38     46s]         return
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     if {![file exists $fp_file]} {
+[12/07 19:38:38     46s]         puts "WARN: floorplan file not found: $fp_file"
+[12/07 19:38:38     46s]         return
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # ÃÃ¨Ã²Ã Ã¥Ã¬ floorplan
+[12/07 19:38:38     46s]     read_floorplan $fp_file
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # ÃÃ®Ã¯Ã¨Ã°Ã³Ã¥Ã¬ Ã¨Ã±ÃµÃ®Ã¤Ã­Ã»Ã© .fp Ã¨ Ã¥Ã£Ã® .spr (Ã¥Ã±Ã«Ã¨ Ã¥Ã±Ã²Ã¼) Ã¢ ./in
+[12/07 19:38:38     46s]     if {![file exists ./in]} {
+[12/07 19:38:38     46s]         file mkdir ./in
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     file copy -force $fp_file ./in
+[12/07 19:38:38     46s]     puts "INFO: copied floorplan  -> ./in/[file tail $fp_file]"
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     set spr_file "${fp_file}.spr"
+[12/07 19:38:38     46s]     if {[file exists $spr_file]} {
+[12/07 19:38:38     46s]         file copy -force $spr_file ./in
+[12/07 19:38:38     46s]         puts "INFO: copied floorplan  -> ./in/[file tail $spr_file]"
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 169:
+[12/07 19:38:38     46s] @file 170:
+[12/07 19:38:38     46s] @file 171:
+[12/07 19:38:38     46s] @file 172:
+[12/07 19:38:38     46s] @file 173: proc user_preplace {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     
+[12/07 19:38:38     46s]     #                       _                
+[12/07 19:38:38     46s]     #  _ __  _ __ ___ _ __ | | __ _  ___ ___ 
+[12/07 19:38:38     46s]     # | '_ \| '__/ _ \ '_ \| |/ _` |/ __/ _ \
+[12/07 19:38:38     46s]     # | |_) | | |  __/ |_) | | (_| | (_|  __/
+[12/07 19:38:38     46s]     # | .__/|_|  \___| .__/|_|\__,_|\___\___|
+[12/07 19:38:38     46s]     # |_|            |_|  
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     puts "\033\]2;[file tail $::env(PWD)] - [get_db current_design .name] \
+[12/07 19:38:38     46s]         - [set STAGE "prePlace"] [clock format [clock seconds] -format "%R     %d / %m / %C%y"]\a"
+[12/07 19:38:38     46s]         
+[12/07 19:38:38     46s]     delete_buffer_trees
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     # reports
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     time_design -pre_place -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} 
+[12/07 19:38:38     46s]     time_design -pre_place -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} -hold
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     user_reports
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # write db 
+[12/07 19:38:38     46s]     write_db ./db/DB.$::env(ENV_DESIGN).${STAGE}.enc
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 203:
+[12/07 19:38:38     46s] @file 204:
+[12/07 19:38:38     46s] @file 205:
+[12/07 19:38:38     46s] @file 206: proc user_extract_rc {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]    
+[12/07 19:38:38     46s]     #            _                  _   ____   ____ 
+[12/07 19:38:38     46s]     #   _____  _| |_ _ __ __ _  ___| |_|  _ \ / ___|
+[12/07 19:38:38     46s]     #  / _ \ \/ / __| '__/ _` |/ __| __| |_) | |    
+[12/07 19:38:38     46s]     # |  __/>  <| |_| | | (_| | (__| |_|  _ <| |___ 
+[12/07 19:38:38     46s]     #  \___/_/\_\\__|_|  \__,_|\___|\__|_| \_\\____|
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     puts "\033\]2;[file tail $::env(PWD)] - [get_db current_design .name] \
+[12/07 19:38:38     46s]         - [set STAGE "extract_rc"] [clock format [clock seconds] -format "%R     %d / %m / %C%y"]\a"
+[12/07 19:38:38     46s]                   
+[12/07 19:38:38     46s]     reset_parasitics
+[12/07 19:38:38     46s]     extract_rc
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 221:
+[12/07 19:38:38     46s] @file 222:
+[12/07 19:38:38     46s] @file 223: proc user_sta {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     time_design -post_route -report_only -expanded_views -report_dir ./reports/sta -report_prefix sta 
+[12/07 19:38:38     46s]     time_design -post_route -report_only -expanded_views -report_dir ./reports/sta -report_prefix sta -hold
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 228:
+[12/07 19:38:38     46s] @file 229: proc user_write_netlist {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     write_netlist ./out/[get_db current_design .name].v
+[12/07 19:38:38     46s]     # write_netlist ./out/[get_db current_design .name]_flat.v -flat -line_length 10000
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 235:
+[12/07 19:38:38     46s] @file 236: proc user_write_sdf {sdf_view} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     
+[12/07 19:38:38     46s]     write_sdf ./out/[get_db current_design .name].sdf -target_application verilog -precision 4 \
+[12/07 19:38:38     46s]         -view "${sdf_view}"
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 242:
+[12/07 19:38:38     46s] @file 243:
+[12/07 19:38:38     46s] @file 244:
+[12/07 19:38:38     46s] @file 245:
+[12/07 19:38:38     46s] @file 246: proc user_write_lib {setup_views hold_views } \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     set_analysis_view -setup $setup_views -hold $hold_views
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     set list [concat $setup_views $hold_views]
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     foreach view $list {
+[12/07 19:38:38     46s]     write_timing_model \
+[12/07 19:38:38     46s]         -view $view \
+[12/07 19:38:38     46s]         -blackbox_2d -force -include_power_ground \
+[12/07 19:38:38     46s]         -lib_name [get_db current_design .name]_${view} -cell_name [get_db current_design .name] \
+[12/07 19:38:38     46s]         ./out/[get_db current_design .name]_${view}.lib
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s]     
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 262:
+[12/07 19:38:38     46s] @file 263:
+[12/07 19:38:38     46s] @file 264: proc user_write_def {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s]     write_def ./out/[get_db current_design .name].def.gz -floorplan -netlist -routing -routing_to_specialnet -scan_chain 
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 268:
+[12/07 19:38:38     46s] @file 269:
+[12/07 19:38:38     46s] @file 270:
+[12/07 19:38:38     46s] @file 271:
+[12/07 19:38:38     46s] @file 272:
+[12/07 19:38:38     46s] @file 273: proc user_reports {} {
+[12/07 19:38:38     46s]     upvar 1 STAGE STAGE
+[12/07 19:38:38     46s]     mkdir -p ./reports/R.${STAGE}
+[12/07 19:38:38     46s]     check_timing -verbose > ./reports/R.${STAGE}/checkTiming.rpt
+[12/07 19:38:38     46s]     check_netlist -out_file ./reports/R.${STAGE}/checkNetlist.rpt
+[12/07 19:38:38     46s]     report_area > ./reports/R.${STAGE}/report_area.rpt
+[12/07 19:38:38     46s]     report_power -out_file ./reports/R.${STAGE}/report_power.rep
+[12/07 19:38:38     46s]     user_report_Screenshot      
+[12/07 19:38:38     46s]     puts "${STAGE} [clock format [clock seconds] -format "%R     %d / %m / %C%y"]" >> ./reports/time_log.rep
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 283:
+[12/07 19:38:38     46s] @file 284:
+[12/07 19:38:38     46s] @file 285: proc user_report_Screenshot {} {
+[12/07 19:38:38     46s]         upvar 1 STAGE STAGE
+[12/07 19:38:38     46s]         set_layer_preference node_layer -is_visible 1
+[12/07 19:38:38     46s]         set_layer_preference node_net -is_visible 1
+[12/07 19:38:38     46s]         set_layer_preference phyCell -is_visible 1
+[12/07 19:38:38     46s]         gui_set_draw_view place
+[12/07 19:38:38     46s]         gui_show
+[12/07 19:38:38     46s]         gui_fit
+[12/07 19:38:38     46s]         write_to_gif ./reports/R.${STAGE}/R.${STAGE}_Screenshot_place_mode.gif
+[12/07 19:38:38     46s]         delete_drc_markers
+[12/07 19:38:38     46s]         set_layer_preference node_net -is_visible 0
+[12/07 19:38:38     46s]         set_layer_preference clock -is_visible 1
+[12/07 19:38:38     46s]         write_to_gif ./reports/R.${STAGE}/R.${STAGE}_Screenshot_clock_mode.gif
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]         set_layer_preference node_layer -is_visible 0
+[12/07 19:38:38     46s]         write_to_gif ./reports/R.${STAGE}/R.${STAGE}_Screenshot_cells_mode.gif
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]         set_layer_preference node_layer -is_visible 1
+[12/07 19:38:38     46s]         set_layer_preference node_cell -is_visible 0
+[12/07 19:38:38     46s]         set_layer_preference node_net -is_visible 1
+[12/07 19:38:38     46s]         gui_hide
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     }
+[12/07 19:38:38     46s] @file 308:
+[12/07 19:38:38     46s] @file 309:
+[12/07 19:38:38     46s] @file 310: proc user_place {args} \
+[12/07 19:38:38     46s] {
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     #        _                
+[12/07 19:38:38     46s]     #  _ __ | | __ _  ___ ___ 
+[12/07 19:38:38     46s]     # | '_ \| |/ _` |/ __/ _ \
+[12/07 19:38:38     46s]     # | |_) | | (_| | (_|  __/
+[12/07 19:38:38     46s]     # | .__/|_|\__,_|\___\___|
+[12/07 19:38:38     46s]     # |_| 
+[12/07 19:38:38     46s]         
+[12/07 19:38:38     46s]     puts "\033\]2;[file tail $::env(PWD)] - [get_db current_design .name] \
+[12/07 19:38:38     46s]         - [set STAGE "place"] [clock format [clock seconds] -format "%R     %d / %m / %C%y"]\a"
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     place_opt_design
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     # reports
+[12/07 19:38:38     46s]     # ------------------
+[12/07 19:38:38     46s]     time_design -pre_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} 
+[12/07 19:38:38     46s]     time_design -pre_cts -report_only -expanded_views -report_dir ./reports/R.${STAGE} -report_prefix R.${STAGE} -hold
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     user_reports
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s]     # write db 
+[12/07 19:38:38     46s]     write_db ./db/DB.$::env(ENV_DESIGN).${STAGE}.enc
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] }
+[12/07 19:38:38     46s] @file 338:
+[12/07 19:38:38     46s] @file 339:
+[12/07 19:38:38     46s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/steps.innovus.tcl
+[12/07 19:38:38     46s] @file 8:
+[12/07 19:38:38     46s] @file 9: user_init_design
+[12/07 19:38:38     46s] ##  Process: 45            (User Set)               
+[12/07 19:38:38     46s] ##     Node: (not set)                           
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] ##  Check design process and node:  
+[12/07 19:38:38     46s] ##  Design tech node is not set.
+[12/07 19:38:38     46s] 
+[12/07 19:38:38     46s] Applying the recommended capacitance filtering threshold values for 45nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+[12/07 19:38:38     46s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/07 19:38:38     46s] 	Capacitance filtering mode(extract_rc_cap_filter_mode option of the set_db) is 'relative_and_coupling' for all engines.
+[12/07 19:38:38     46s] 	The accuracy mode for post_route extract_rc_effort_level low extraction will be set to 'high'.
+[12/07 19:38:38     46s] 	Default value for EffortLevel(extract_rc_effort_level option of the set_db) in post_route extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+[12/07 19:38:38     46s] #@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/mmmc_45Gate.view (pre)
+[12/07 19:38:38     46s] @file 1:
+[12/07 19:38:38     46s] @file 2: # ################
+[12/07 19:38:38     46s] @file 3: # TYP
+[12/07 19:38:38     46s] @file 4: # ################
+[12/07 19:38:38     46s] @file 5: set lib_list_typ {}
+[12/07 19:38:38     46s] @file 6:
+[12/07 19:38:38     46s] @file 7: lappend lib_list_typ  " $::env(PDK_DIR)/NanGate45/lib/NangateOpenCellLibrary_typical.lib"
+[12/07 19:38:38     46s] @file 8:
+[12/07 19:38:38     46s] @@file 9: create_rc_corner -name typ -temperature {25} -pre_route_res {1} -pre_route_cap {1} -pre_route_clock_res {0} -pre_route_clock_cap {0} -post_route_res {1} -post_route_cap {1} -post_route_cross_cap {1} -post_route_clock_res {0} -post_route_clock_cap {0}
+[12/07 19:38:38     46s] @@file 10: create_library_set -name typ -timing $lib_list_typ
+[12/07 19:38:38     46s] @@file 11: create_opcond -name typ -process {1} -voltage {1.20} -temperature {25}
+[12/07 19:38:38     46s] @@file 12: create_timing_condition -name typ -opcond {typ} -library_sets {typ}
+[12/07 19:38:38     46s] @@file 13: create_delay_corner -name typ -timing_condition {typ} -rc_corner {typ}
+[12/07 19:38:38     46s] @file 14:
+[12/07 19:38:38     46s] @file 15:
+[12/07 19:38:38     46s] @file 16: # ################
+[12/07 19:38:38     46s] @file 17: # MAX
+[12/07 19:38:38     46s] @file 18: # ################
+[12/07 19:38:38     46s] @file 19: # set lib_list_max {}
+[12/07 19:38:38     46s] @file 20:
+[12/07 19:38:38     46s] @file 21: # lappend lib_list_max  <PLACEHOLDER>
+[12/07 19:38:38     46s] @file 22:
+[12/07 19:38:38     46s] @file 23: # create_rc_corner <PLACEHOLDER>
+[12/07 19:38:38     46s] @file 24: # create_library_set <PLACEHOLDER>
+[12/07 19:38:38     46s] @file 25: # create_opcond <PLACEHOLDER>
+[12/07 19:38:38     46s] @file 26: # create_timing_condition <PLACEHOLDER>
+[12/07 19:38:38     46s] @file 27: # create_delay_corner <PLACEHOLDER>
+[12/07 19:38:38     46s] @file 28:
+[12/07 19:38:38     46s] @file 29: # ################
+[12/07 19:38:38     46s] @file 30: # FINAL 
+[12/07 19:38:38     46s] @file 31: # ################
+[12/07 19:38:38     46s] @file 32:
+[12/07 19:38:38     46s] @@file 33: create_constraint_mode -name func -sdc_files "$::env(ENV_DESIGN_DIR)/$::env(ENV_DESIGN).sdc"
+[12/07 19:38:38     46s] @@file 34: create_analysis_view -name typ -constraint_mode {func} -delay_corner {typ}
+[12/07 19:38:38     46s] @@file 35: set_analysis_view -setup {typ} -hold {typ}
+[12/07 19:38:38     46s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/mmmc_45Gate.view
+[12/07 19:38:38     46s] Reading typ timing library '/home/e.radionova/Desktop/digital_flow_2026/PDK/NanGate45/lib/NangateOpenCellLibrary_typical.lib' ...
+[12/07 19:38:39     47s] Read 135 cells in library 'NangateOpenCellLibrary' 
+[12/07 19:38:39     47s] Ending "PreSetAnalysisView" (total cpu=0:00:00.6, real=0:00:01.0, peak res=1560.0M, current mem=1511.1M)
+[12/07 19:38:39     47s] 
+[12/07 19:38:39     47s] Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.tech.lef ...
+[12/07 19:38:39     47s] 
+[12/07 19:38:39     47s] Loading LEF file /home/e.radionova/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef ...
+[12/07 19:38:39     47s] Set DBUPerIGU to M2 pitch 380.
+[12/07 19:38:39     47s] 
+[12/07 19:38:39     47s] ##  Check design process and node:  
+[12/07 19:38:39     47s] ##  Design tech node is not set.
+[12/07 19:38:39     47s] 
+[12/07 19:38:39     47s] #% Begin Load netlist data ... (date=12/07 19:38:39, mem=1517.9M)
+[12/07 19:38:39     47s] *** Begin netlist parsing (mem=1602.8M) ***
+[12/07 19:38:39     47s] **WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC1_X1' is defined in LEF but not in the timing library.
+[12/07 19:38:39     47s] Type 'man IMPVL-159' for more detail.
+[12/07 19:38:39     47s] **WARN: (IMPVL-159):	Pin 'Z' of cell 'LOGIC0_X1' is defined in LEF but not in the timing library.
+[12/07 19:38:39     47s] Type 'man IMPVL-159' for more detail.
+[12/07 19:38:39     47s] Created 135 new cells from 1 timing libraries.
+[12/07 19:38:39     47s] Reading netlist ...
+[12/07 19:38:39     47s] Backslashed names will retain backslash and a trailing blank character.
+[12/07 19:38:39     47s] Reading verilog netlist '/home/e.radionova/Desktop/digital_flow_2026/lab5/run/genus.syn/out/syn_opt/statistics_unit.v'
+[12/07 19:38:39     47s] 
+[12/07 19:38:39     47s] *** Memory Usage v#2 (Current mem = 1605.785M, initial mem = 807.633M) ***
+[12/07 19:38:39     47s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1605.8M) ***
+[12/07 19:38:39     47s] #% End Load netlist data ... (date=12/07 19:38:39, total cpu=0:00:00.0, real=0:00:00.0, peak res=1523.1M, current mem=1523.1M)
+[12/07 19:38:39     47s] Set top cell to statistics_unit.
+[12/07 19:38:39     47s] **WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC1_X1' in timing library 'NangateOpenCellLibrary'.
+[12/07 19:38:39     47s] Type 'man IMPTS-124' for more detail.
+[12/07 19:38:39     47s] **WARN: (IMPTS-124):	Timing library description of pin 'Z' is missing from cell 'LOGIC0_X1' in timing library 'NangateOpenCellLibrary'.
+[12/07 19:38:39     47s] Type 'man IMPTS-124' for more detail.
+[12/07 19:38:39     47s] Hooked 135 DB cells to tlib cells.
+[12/07 19:38:39     48s] Ending "BindLib:" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1535.3M, current mem=1535.3M)
+[12/07 19:38:39     48s] Starting recursive module instantiation check.
+[12/07 19:38:39     48s] No recursion found.
+[12/07 19:38:39     48s] Building hierarchical netlist for Cell statistics_unit ...
+[12/07 19:38:39     48s] ***** UseNewTieNetMode *****.
+[12/07 19:38:39     48s] *** Netlist is unique.
+[12/07 19:38:39     48s] Setting Std. cell height to 2800 DBU (smallest netlist inst).
+[12/07 19:38:39     48s] ** info: there are 136 modules.
+[12/07 19:38:39     48s] ** info: there are 559 stdCell insts.
+[12/07 19:38:39     48s] ** info: there are 0 insts with no signal pins.
+[12/07 19:38:40     48s] 
+[12/07 19:38:40     48s] *** Memory Usage v#2 (Current mem = 1672.258M, initial mem = 807.633M) ***
+[12/07 19:38:40     48s] Start create_tracks
+[12/07 19:38:40     48s] Generated pitch 1.68 in metal10 is different from 1.6 defined in technology file in preferred direction.
+[12/07 19:38:40     48s] Generated pitch 0.84 in metal8 is different from 0.8 defined in technology file in preferred direction.
+[12/07 19:38:40     48s] Generated pitch 0.84 in metal7 is different from 0.8 defined in technology file in preferred direction.
+[12/07 19:38:40     49s] Extraction setup Started for TopCell statistics_unit 
+[12/07 19:38:40     49s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M0 and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M1 and M2 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M2 and M3 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M3 and M4 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M4 and M5 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M5 and M6 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M6 and M7 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M7 and M8 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M8 and M9 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2773):	The via resistance between layers M9 and M10 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+[12/07 19:38:40     49s] Type 'man IMPEXT-2773' for more detail.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 0.38 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M2 is not defined in the cap table. Therefore, the LEF value 0.25 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M3 is not defined in the cap table. Therefore, the LEF value 0.25 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M4 is not defined in the cap table. Therefore, the LEF value 0.21 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M5 is not defined in the cap table. Therefore, the LEF value 0.21 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M6 is not defined in the cap table. Therefore, the LEF value 0.21 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M7 is not defined in the cap table. Therefore, the LEF value 0.075 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M8 is not defined in the cap table. Therefore, the LEF value 0.075 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M9 is not defined in the cap table. Therefore, the LEF value 0.03 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] **WARN: (IMPEXT-2766):	The sheet resistance for layer M10 is not defined in the cap table. Therefore, the LEF value 0.03 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+[12/07 19:38:40     49s] Summary of Active RC-Corners : 
+[12/07 19:38:40     49s]  
+[12/07 19:38:40     49s]  Analysis View: typ
+[12/07 19:38:40     49s]     RC-Corner Name        : typ
+[12/07 19:38:40     49s]     RC-Corner Index       : 0
+[12/07 19:38:40     49s]     RC-Corner Temperature : 25 Celsius
+[12/07 19:38:40     49s]     RC-Corner Cap Table   : ''
+[12/07 19:38:40     49s]     RC-Corner PreRoute Res Factor         : 1
+[12/07 19:38:40     49s]     RC-Corner PreRoute Cap Factor         : 1
+[12/07 19:38:40     49s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/07 19:38:40     49s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/07 19:38:40     49s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/07 19:38:40     49s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from Cap Table]
+[12/07 19:38:40     49s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from Cap Table]
+[12/07 19:38:40     49s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel low)]
+[12/07 19:38:40     49s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel low)]
+[12/07 19:38:40     49s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 
+[12/07 19:38:40     49s] eee: RC Grid memory allocated = 2400 (5 X 4 X 10 X 12b)
+[12/07 19:38:40     49s] eee: pegSigSF=1.070000
+[12/07 19:38:40     49s] Updating RC Grid density data for preRoute extraction ...
+[12/07 19:38:40     49s] Initializing multi-corner resistance tables ...
+[12/07 19:38:41     49s] eee: Grid unit RC data computation started
+[12/07 19:38:41     49s] eee: Grid unit RC data computation completed
+[12/07 19:38:41     49s] eee: l=1 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=2 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=3 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=4 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=5 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=6 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=7 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=8 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=9 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] eee: l=10 avDens=0.000000 usedTrk=0.000000 availTrk=0.000000 sigTrk=0.000000
+[12/07 19:38:41     49s] {RT typ 0 2 10  {4 1} {7 0} {9 0} 3}
+[12/07 19:38:41     49s] eee: LAM-FP: thresh=1 ; dimX=308.535714 ; dimY=290.000000 ; multX=1.000000 ; multY=1.000000 ; minP=280 ; fpMult=1.000000 ;
+[12/07 19:38:41     49s] eee: LAM: n=40 LLS=2-3 HLS=3-5 rDens=0.000000 uaWl=0.000000 uaWlH=0.000000 aWlH=0.000000 lMod=0 pMax=0.850000 pMod=82 pModAss=50 wcR=0.535700 crit=0.000000 siPrev=0 newSi=0.000000 wHLS=1.339300 viaL=0.000000 shortMod=0.000000 fModUnas=0.000000 fModAs=0.000000 pDens=0.500000 
+[12/07 19:38:41     49s] eee: NetCapCache creation started. (Current Mem: 1948.438M) 
+[12/07 19:38:41     49s] eee: NetCapCache completed. (CPU Time: 0:00:00.0  Real Time: 0:00:00.0  Curr Mem: 1948.438M) 
+[12/07 19:38:41     49s] eee: dbu = 2000, Design = [ll(0.000000, 0.000000) ur(43.195000, 40.600000)], Layers = [f(10) b(0)], Grid size = 14.000000 um, Grid Dim = (4 X 3)
+[12/07 19:38:41     49s] eee: Metal Layers Info:
+[12/07 19:38:41     49s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[12/07 19:38:41     49s] eee: |   Layer  |  Id |    W    |    S    |    P    |   uC   |   uR   | D | T | wS |
+[12/07 19:38:41     49s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[12/07 19:38:41     49s] eee: |   metal1 |   1 |   0.070 |   0.065 |   0.140 |  0.000 |   5.43 | H | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal2 |   2 |   0.070 |   0.070 |   0.190 |  0.000 |   3.57 | V | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal3 |   3 |   0.070 |   0.070 |   0.140 |  0.000 |   3.57 | H | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal4 |   4 |   0.140 |   0.140 |   0.280 |  0.000 |   1.50 | V | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal5 |   5 |   0.140 |   0.140 |   0.280 |  0.000 |   1.50 | H | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal6 |   6 |   0.140 |   0.140 |   0.280 |  0.000 |   1.50 | V | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal7 |   7 |   0.400 |   0.400 |   0.840 |  0.000 |   0.19 | H | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal8 |   8 |   0.400 |   0.400 |   0.840 |  0.000 |   0.19 | V | 0 |  1 |
+[12/07 19:38:41     49s] eee: |   metal9 |   9 |   0.800 |   0.800 |   1.600 |  0.000 |   0.04 | H | 0 |  1 |
+[12/07 19:38:41     49s] eee: |  metal10 |  10 |   0.800 |   0.800 |   1.680 |  0.000 |   0.04 | V | 0 |  1 |
+[12/07 19:38:41     49s] eee: +----------+-----+---------+---------+---------+--------+--------+---+---+----+
+[12/07 19:38:41     49s] eee: uC/uR for corner typ, min-width/min-spacing, 30 perc over/under densities.
+[12/07 19:38:41     49s] *Info: initialize multi-corner CTS.
+[12/07 19:38:41     49s] Ending "SetAnalysisView" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1846.6M, current mem=1573.8M)
+[12/07 19:38:41     49s] Reading timing constraints file '/home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/statistics_unit.sdc' ...
+[12/07 19:38:41     49s] Current (total cpu=0:00:49.6, real=0:00:33.0, peak res=1962.4M, current mem=1962.4M)
+[12/07 19:38:41     49s] INFO (CTE): Constraints read successfully.
+[12/07 19:38:41     49s] Ending "Constraint file reading stats" (total cpu=0:00:00.1, real=0:00:00.0, peak res=1974.6M, current mem=1974.6M)
+[12/07 19:38:41     49s] Current (total cpu=0:00:49.7, real=0:00:33.0, peak res=1974.6M, current mem=1974.6M)
+[12/07 19:38:41     49s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) Begin ...
+[12/07 19:38:41     49s] SB Latch Setting to complicate: TLAT_X1 complicate code: 9
+[12/07 19:38:41     49s] Summary for sequential cells identification: 
+[12/07 19:38:41     49s]   Identified SBFF number: 16
+[12/07 19:38:41     49s]   Identified MBFF number: 0
+[12/07 19:38:41     49s]   Identified SB Latch number: 4
+[12/07 19:38:41     49s]   Identified MB Latch number: 0
+[12/07 19:38:41     49s]   Not identified SBFF number: 0
+[12/07 19:38:41     49s]   Not identified MBFF number: 0
+[12/07 19:38:41     49s]   Not identified SB Latch number: 1
+[12/07 19:38:41     49s]   Not identified MB Latch number: 0
+[12/07 19:38:41     49s]   Number of sequential cells which are not FFs: 8
+[12/07 19:38:41     49s] Total number of combinational cells: 93
+[12/07 19:38:41     49s] Total number of sequential cells: 29
+[12/07 19:38:41     49s] Total number of tristate cells: 6
+[12/07 19:38:41     49s] Total number of level shifter cells: 0
+[12/07 19:38:41     49s] Total number of power gating cells: 0
+[12/07 19:38:41     49s] Total number of isolation cells: 0
+[12/07 19:38:41     49s] Total number of power switch cells: 0
+[12/07 19:38:41     49s] Total number of pulse generator cells: [12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) End ...
+0
+[12/07 19:38:41     49s] Total number of always on buffers: 0
+[12/07 19:38:41     49s] Total number of retention cells: 0
+[12/07 19:38:41     49s] Total number of physical cells: 7
+[12/07 19:38:41     49s] List of usable buffers: BUF_X1 BUF_X2 BUF_X4 BUF_X8 BUF_X16 BUF_X32 CLKBUF_X1 CLKBUF_X2 CLKBUF_X3
+[12/07 19:38:41     49s] Total number of usable buffers: 9
+[12/07 19:38:41     49s] List of unusable buffers:
+[12/07 19:38:41     49s] Total number of unusable buffers: 0
+[12/07 19:38:41     49s] List of usable inverters: INV_X1 INV_X2 INV_X4 INV_X8 INV_X16 INV_X32
+[12/07 19:38:41     49s] Total number of usable inverters: 6
+[12/07 19:38:41     49s] List of unusable inverters:
+[12/07 19:38:41     49s] Total number of unusable inverters: 0
+[12/07 19:38:41     49s] List of identified usable delay cells:
+[12/07 19:38:41     49s] Total number of identified usable delay cells: 0
+[12/07 19:38:41     49s] List of identified unusable delay cells:
+[12/07 19:38:41     49s] Total number of identified unusable delay cells: 0
+[12/07 19:38:41     49s] No delay cells were detected in the set of buffers. Buffers will be used to fix hold violations.
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Deleting Cell Server Begin ...
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Deleting Cell Server End ...
+[12/07 19:38:41     49s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1996.3M, current mem=1996.3M)
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) Begin ...
+[12/07 19:38:41     49s] SB Latch Setting to complicate: TLAT_X1 complicate code: 9
+[12/07 19:38:41     49s] Summary for sequential cells identification: 
+[12/07 19:38:41     49s]   Identified SBFF number: 16
+[12/07 19:38:41     49s]   Identified MBFF number: 0
+[12/07 19:38:41     49s]   Identified SB Latch number: 4
+[12/07 19:38:41     49s]   Identified MB Latch number: 0
+[12/07 19:38:41     49s]   Not identified SBFF number: 0
+[12/07 19:38:41     49s]   Not identified MBFF number: 0
+[12/07 19:38:41     49s]   Not identified SB Latch number: 1
+[12/07 19:38:41     49s]   Not identified MB Latch number: 0
+[12/07 19:38:41     49s]   Number of sequential cells which are not FFs: 8
+[12/07 19:38:41     49s]  Visiting view : typ
+[12/07 19:38:41     49s]    : PowerDomain = none : Weighted F : unweighted  = 10.20 (1.000) with rcCorner = 0
+[12/07 19:38:41     49s]    : PowerDomain = none : Weighted F : unweighted  = 9.50 (1.000) with rcCorner = -1
+[12/07 19:38:41     49s]  Visiting view : typ
+[12/07 19:38:41     49s]    : PowerDomain = none : Weighted F : unweighted  = 10.20 (1.000) with rcCorner = 0
+[12/07 19:38:41     49s]    : PowerDomain = none : Weighted F : unweighted  = 9.50 (1.000) with rcCorner = -1
+[12/07 19:38:41     49s] TLC MultiMap info (StdDelay):
+[12/07 19:38:41     49s]   : typ + typ + 1 + no RcCorner := 9.5ps
+[12/07 19:38:41     49s]   : typ + typ + 1 + typ := 10.2ps
+[12/07 19:38:41     49s]  Setting StdDelay to: 10.2ps
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) End ...
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Deleting Cell Server Begin ...
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] TimeStamp Deleting Cell Server End ...
+[12/07 19:38:41     49s] @file 10: # user_read_floorplan
+[12/07 19:38:41     49s] @file 11: global_net
+[12/07 19:38:41     49s] @file 12:
+[12/07 19:38:41     49s] @file 13: source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_4.tcl
+[12/07 19:38:41     49s] #@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl (pre)
+[12/07 19:38:41     49s] @file 1: #=============================================================
+[12/07 19:38:41     49s] @file 2: # Reproduce die/core geometry
+[12/07 19:38:41     49s] @file 3: #=============================================================
+[12/07 19:38:41     49s] @@file 4: create_floorplan -site CoreSite -die_size 200.16 201.18 20.16 20.16 20.16 20.16
+[12/07 19:38:41     49s] **ERROR: (IMPTCM-162):	"CoreSite" does not match any object in design for specified type "site " object in command "create_floorplan".
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] Usage: create_floorplan [-help] [-core_margins_by {io die}] [-die_size_by_io_height {min max}] [-flip {n s f}] [-floorplan_origin {center llcorner}] [-match_to_site] [-no_resize] [-no_snap_to_grid] [-overlap_same_site_row] {-box_size <die_box io_box core_box> | -core_size <w h left bottom right top> | -die_size <w h left bottom right top> | -core_density_size <aspectratio [rowdensity [left bottom right top]]> | -stdcell_density_size <aspectratio [stdcelldensity [left bottom bight bop]]> | -keep_shape_density <util>} [-site <site> | -site_only <site>]
+[12/07 19:38:41     49s] 
+[12/07 19:38:41     49s] **ERROR: (IMPTCM-4):	The value "CoreSite" specified for the object type of argument "-site" is not a valid object. Review the command specification and remove the argument or specify a legal value.
+[12/07 19:38:41     49s] **ERROR: (IMPSE-110):	File '/home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl' line 4: errors out.
+[12/07 19:38:41     49s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl
+[12/07 19:38:41     49s] **ERROR: (IMPSE-110):	File '/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl' line 13: errors out.
+[12/07 19:38:41     49s] #@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl
+[12/07 19:38:41     49s] **ERROR: (IMPSYT-6692):	Invalid return code while executing '/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl' was returned and script processing was stopped. Review the following error in '/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl' then restart.
+[12/07 19:38:41     49s] Error info: /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl: 
+[12/07 19:38:41     49s]     while executing
+[12/07 19:38:41     49s] "create_floorplan -site CoreSite -die_size 200.16 201.18 20.16 20.16 20.16 20.16"
+[12/07 19:38:41     49s]     (file "/home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl" line 4)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "::se_source_orig /home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/floorplan/statistic_unit_floorplan_4.tcl"
+[12/07 19:38:41     49s]     ("uplevel" body line 1)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "uplevel [concat ::se_source_orig $args]"
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "if {[::SE::source_verbose_file_state $file_name] == 1} {
+[12/07 19:38:41     49s]               ::SE::source_verbose_start $file_name
+[12/07 19:38:41     49s]               set st [uplevel [concat ::s..."
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "if {$useTclVerbose} {
+[12/07 19:38:41     49s]           # use tcl internal method
+[12/07 19:38:41     49s]           set st ""
+[12/07 19:38:41     49s]           if {[::SE::source_verbose_file_state $file_name] == 1} {
+[12/07 19:38:41     49s]      ..."
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "if {$largeFile == 1} {
+[12/07 19:38:41     49s]     if {$enableVerbose == 0 && [::SE::isEchoFile] == 1} {
+[12/07 19:38:41     49s]       $putCmd "Sourcing $file_name"
+[12/07 19:38:41     49s]     }
+[12/07 19:38:41     49s]     set st [uplevel [concat..."
+[12/07 19:38:41     49s]     (procedure "source" line 172)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "source $::env(ENV_DESIGN_DIR)/floorplan/statistic_unit_floorplan_4.tcl"
+[12/07 19:38:41     49s]     (file "/home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl" line 13)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "::se_source_orig /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl"
+[12/07 19:38:41     49s]     ("uplevel" body line 1)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "uplevel [concat ::se_source_orig $args]"
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "if {[::SE::source_verbose_file_state $file_name] == 1} {
+[12/07 19:38:41     49s]               ::SE::source_verbose_start $file_name
+[12/07 19:38:41     49s]               set st [uplevel [concat ::s..."
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "if {$useTclVerbose} {
+[12/07 19:38:41     49s]           # use tcl internal method
+[12/07 19:38:41     49s]           set st ""
+[12/07 19:38:41     49s]           if {[::SE::source_verbose_file_state $file_name] == 1} {
+[12/07 19:38:41     49s]      ..."
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "if {$largeFile == 1} {
+[12/07 19:38:41     49s]     if {$enableVerbose == 0 && [::SE::isEchoFile] == 1} {
+[12/07 19:38:41     49s]       $putCmd "Sourcing $file_name"
+[12/07 19:38:41     49s]     }
+[12/07 19:38:41     49s]     set st [uplevel [concat..."
+[12/07 19:38:41     49s]     (procedure "source" line 172)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl"
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "::se::run_command_from_console "source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl""
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "eval_novus {::se::run_command_from_console "source /home/e.radionova/Desktop/digital_flow_2026/lab5/flow_scripts/flow.innovus.fp.tcl"}"
+[12/07 19:38:41     49s]     (in namespace inscope "::" script line 1)
+[12/07 19:38:41     49s]     invoked from within
+[12/07 19:38:41     49s] "namespace inscope :: eval_novus "::se::run_command_from_console \"source $fileName\""".
+[12/07 19:38:41     49s] @innovus 2> exit
+
+[12/07 19:51:25     89s] *** Memory Usage v#2 (Current mem = 2115.141M, initial mem = 807.633M) ***
+[12/07 19:51:25     89s] 
+[12/07 19:51:25     89s] *** Summary of all messages that are not suppressed in this session:
+[12/07 19:51:25     89s] Severity  ID               Count  Summary                                  
+[12/07 19:51:25     89s] ERROR     IMPSE-110            2  File '%s' line %s: %s.                   
+[12/07 19:51:25     89s] WARNING   IMPTS-124            2  Timing library description of pin '%s' i...
+[12/07 19:51:25     89s] WARNING   IMPEXT-2766         10  The sheet resistance for layer %s is not...
+[12/07 19:51:25     89s] WARNING   IMPEXT-2773         10  The via resistance between layers %s and...
+[12/07 19:51:25     89s] ERROR     IMPSYT-6692          1  Invalid return code while executing '%s'...
+[12/07 19:51:25     89s] WARNING   IMPVL-159            2  Pin '%s' of cell '%s' is defined in LEF ...
+[12/07 19:51:25     89s] ERROR     IMPTCM-4             1  The value "%s" specified for the %s type...
+[12/07 19:51:25     89s] ERROR     IMPTCM-162           1  "%s" does not match any object in design...
+[12/07 19:51:25     89s] *** Message Summary: 24 warning(s), 5 error(s)
+[12/07 19:51:25     89s] 
+[12/07 19:51:25     89s] --- Ending "Innovus" (totcpu=0:01:29, real=0:13:17, mem=2115.1M) ---
