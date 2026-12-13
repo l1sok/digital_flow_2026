@@ -4,6 +4,9 @@ catch { setAnalysisMode -checkType setup }
 catch { setAnalysisMode -clkSrcPath false }
 catch { setAnalysisMode -clockPropagation forcedIdeal }
 catch { setExtractRCMode  -engine preRoute -total_c_th 5 -relative_c_th 0.03 -coupling_c_th 3 }
+catch {setNanoRouteMode -quiet -route_bottom_routing_layer 2}
+catch {setNanoRouteMode -quiet -route_top_routing_layer 6}
+
 catch { setIlmMode -keepHighFanoutPorts true -keepLoopBack false -keepInstInSdc false -keepFlatten true }
 catch { setDelayCalMode -enable_high_fanout true }
 catch { setDelayCalMode -engine aae }

@@ -2,14 +2,14 @@
 *	Innovus 23.10-p003_1 (64bit) 02/01/2024 13:54 (Linux 3.10.0-693.el7.x86_64)
 *	
 *
-* 	Date & Time:	2026-Dec-09 00:29:19 (2026-Dec-08 21:29:19 GMT)
+* 	Date & Time:	2026-Dec-13 15:53:27 (2026-Dec-13 12:53:27 GMT)
 *
 *----------------------------------------------------------------------------------------
 *
 *	Design: statistics_unit
 *
 *	Liberty Libraries used: 
-*	        typ: /home/e.radionova/Desktop/digital_flow_2026/lab5/../PDK//NanGate45/lib/NangateOpenCellLibrary_typical.lib
+*	        typ: /home/e.radionova/Desktop/digital_flow_2026/lab6/../PDK//NanGate45/lib/NangateOpenCellLibrary_typical.lib
 *
 *	Power Domain used: 
 *              Rail:        VDD      Voltage:        1.2 
@@ -43,39 +43,39 @@
 
 Total Power 
 -----------------------------------------------------------------------------------------
-Total Internal Power:        0.11714581 	   52.1416%
-Total Switching Power:       0.08298117 	   36.9349%
-Total Leakage Power:         0.02454183 	   10.9236%
-Total Power:                 0.22466881 
+Total Internal Power:        0.11529528 	   51.9846%
+Total Switching Power:       0.08201896 	   36.9809%
+Total Leakage Power:         0.02447308 	   11.0345%
+Total Power:                 0.22178733 
 -----------------------------------------------------------------------------------------
 
 
 Group                           Internal   Switching     Leakage       Total  Percentage 
                                 Power      Power         Power         Power  (%)        
 -----------------------------------------------------------------------------------------
-Sequential                       0.07893     0.02749      0.0117      0.1181       52.57 
+Sequential                       0.07942     0.02748      0.0117      0.1186       53.47 
 Macro                                  0           0           0           0           0 
 IO                                     0           0           0           0           0 
-Combinational                    0.03057     0.02816     0.01262     0.07136       31.76 
-Clock (Combinational)           0.007646     0.02733   0.0002215      0.0352       15.67 
+Combinational                    0.03054     0.02804     0.01262      0.0712        32.1 
+Clock (Combinational)           0.005333      0.0265   0.0001528     0.03199       14.42 
 Clock (Sequential)                     0           0           0           0           0 
 -----------------------------------------------------------------------------------------
-Total                             0.1171     0.08298     0.02454      0.2247         100 
+Total                             0.1153     0.08202     0.02447      0.2218         100 
 -----------------------------------------------------------------------------------------
 
 
 Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
                                 Power      Power         Power         Power  (%)        
 -----------------------------------------------------------------------------------------
-VDD                       1.2     0.1171     0.08298     0.02454      0.2247         100 
+VDD                       1.2     0.1153     0.08202     0.02447      0.2218         100 
 
 
 Clock                           Internal   Switching     Leakage       Total  Percentage 
                                 Power      Power         Power         Power  (%)        
 -----------------------------------------------------------------------------------------
-clk                             0.007646     0.02733   0.0002215      0.0352       15.67 
+clk                             0.005333      0.0265   0.0001528     0.03199       14.42 
 -----------------------------------------------------------------------------------------
-Total (excluding duplicates)    0.007646     0.02733   0.0002215      0.0352       15.67 
+Total (excluding duplicates)    0.005333      0.0265   0.0001528     0.03199       14.42 
 -----------------------------------------------------------------------------------------
 Clock: clk
 Clock Period: 0.010000 usec 
@@ -86,10 +86,10 @@ Clock Static Probability:  0.5000
 
 -----------------------------------------------------------------------------------------
 *	Power Distribution Summary: 
-*                Highest Average Power:       CTS_ccl_a_buf_00003 (CLKBUF_X3):         0.005977 
+*                Highest Average Power:       CTS_ccl_a_buf_00005 (CLKBUF_X3):         0.006607 
 *                Highest Leakage Power:         data_in_ff_reg[0] (SDFF_X1):        0.0001007 
-*          Total Cap:      3.59525e-12 F
-*          Total instances in design:   568
+*          Total Cap:      3.58418e-12 F
+*          Total instances in design:   564
 *          Total instances in design with no power:     0
 *          Total instances in design with no activity:     0
 *          Total Fillers and Decap:     0

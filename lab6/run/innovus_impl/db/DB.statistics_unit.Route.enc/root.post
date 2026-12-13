@@ -18,7 +18,9 @@
 ::db::check_and_set_root_attr opt_view_pruning_setup_views_active_list { typ }
 ::db::check_and_set_root_attr opt_view_pruning_setup_views_persistent_list { typ}
 ::db::check_and_set_root_attr opt_view_pruning_tdgr_setup_views_persistent_list { typ}
+::db::check_and_set_root_attr route_bottom_routing_layer 2
 ::db::check_and_set_root_attr route_early_global_secondary_pg false
 ::db::check_and_set_root_attr route_global_exp_timing_driven_std_delay 10.2
 ::db::check_and_set_root_attr route_global_exp_timing_driven_use_tif_timing_engine_for_import_design false
+::db::check_and_set_root_attr route_top_routing_layer 6
 ::db::check_and_set_root_attr write_def_stream_check_uncolored false

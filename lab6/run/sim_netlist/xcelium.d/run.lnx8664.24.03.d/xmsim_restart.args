@@ -1,0 +1,37 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++define+NTC
++define+SDF_FILE=\"/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/for_sim/normal/statistics_unit.sdf\"
++define+SDF_MTM=\"MAXIMUM\"
++define+SDF_SCOPE=\"statistics_unit_tb.dut\"
++define+GUI
+-NOWARN
+SVECSZ
+-NOWARN
+CUVWSI
+-gui
+-MESSAGES
+-svseed
+12345
+-sndynseed
+12345
++EMGRLOG
+xrun.log
+-XLSTIME
+1797169687
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.24.03.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.24.03.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.24.03.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	24.03-s001"
+-XLNAME
+./xcelium.d/run.lnx8664.24.03.d/miet-cad-edu_632d9836-6395-4a82-a232-a7e03ee6f2f5

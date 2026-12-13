@@ -1,0 +1,58 @@
+TOOL:	xrun	24.03-s001: Started on Dec 13, 2026 at 16:54:48 MSK
+TOOL:	xrun(64)	24.03-s001: Started on Dec 13, 2026 at 16:54:48 MSK
+xrun(64): 24.03-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: /home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit_tb.sv
+	interface worklib.statistics_if:sv
+		errors: 0, warnings: 0
+	package worklib.statistics_tb_pkg:sv
+		errors: 0, warnings: 0
+	module worklib.statistics_unit_tb:sv
+		errors: 0, warnings: 0
+file: /home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit.sv
+	module worklib.statistics_unit:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		statistics_tb_pkg
+		statistics_unit_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.statistics_unit:sv <0x40aed420>
+			streams:  26, words:  6966
+		worklib.statistics_unit_tb:sv <0x35d481ba>
+			streams:  18, words: 13376
+		worklib.statistics_tb_pkg:sv <0x3ba90ab5>
+			streams:  55, words: 47404
+		worklib.statistics_if:sv <0x52ea0fcf>
+			streams:   3, words:   710
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                     2       2
+		Interfaces:                  1       1
+		Verilog packages:            1       1
+		Registers:                  71      89
+		Scalar wires:                8       -
+		Vectored wires:             18       -
+		Always blocks:               8       8
+		Initial blocks:              8       8
+		Parallel blocks:             1       1
+		Cont. assignments:          13      13
+		Pseudo assignments:          9       -
+		SV Class declarations:       5       5
+		SV Class specializations:    5       5
+		Process Clocks:              5       1
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.statistics_unit_tb:sv
+Loading snapshot worklib.statistics_unit_tb:sv .................... Done
+SVSEED set from command line: 12345
+xcelium> source /local/tools/cadence/XCELIUM/24.03.001/tools/xcelium/files/xmsimrc
+xcelium> run
+PASS: checked=2098
+Simulation complete via $finish(1) at time 20980001 PS + 0
+/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit_tb.sv:306         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s001: Exiting on Dec 13, 2026 at 16:54:49 MSK  (total: 00:00:01)

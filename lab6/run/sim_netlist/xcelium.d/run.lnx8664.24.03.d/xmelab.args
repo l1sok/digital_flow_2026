@@ -1,0 +1,32 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++define+NTC
++define+SDF_FILE=\"/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/for_sim/normal/statistics_unit.sdf\"
++define+SDF_MTM=\"MAXIMUM\"
++define+SDF_SCOPE=\"statistics_unit_tb.dut\"
++define+GUI
+-ACCESS
++rw
+-timescale
+1ns/1ps
+-DISABLE_SEM2009
+-NOWARN
+SVECSZ
+-NOWARN
+CUVWSI
+-no_analogsolver
+-MESSAGES
+statistics_unit_tb
+-XLMODE
+./xcelium.d/run.lnx8664.24.03.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.24.03.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.24.03.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

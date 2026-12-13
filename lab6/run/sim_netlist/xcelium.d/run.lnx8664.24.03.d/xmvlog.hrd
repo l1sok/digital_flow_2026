@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-VFILE
+/home/e.radionova/Desktop/digital_flow_2026/lab6/../PDK//NanGate45/verilog/NangateOpenCellLibrary.v
+-DEFINE
+NTC
+-DEFINE
+SDF_FILE=\"/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/for_sim/normal/statistics_unit.sdf\"
+-DEFINE
+SDF_MTM=\"MAXIMUM\"
+-DEFINE
+SDF_SCOPE=\"statistics_unit_tb.dut\"
+-DEFINE
+GUI

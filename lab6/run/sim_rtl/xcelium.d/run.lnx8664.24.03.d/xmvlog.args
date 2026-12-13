@@ -1,0 +1,26 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx8664.24.03.d
+-RUNMODE
+-NOWARN
+SVECSZ
+-NOWARN
+CUVWSI
+-DEFINE
+GUI
+/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit_tb.sv
+/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit.sv
+-CDSLIB
+./xcelium.d/run.lnx8664.24.03.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.24.03.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx8664.24.03.d/xllibs
+-ALLOWUNBOUND
+-hastop

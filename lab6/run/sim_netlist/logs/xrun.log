@@ -1,0 +1,193 @@
+TOOL:	xrun	24.03-s001: Started on Dec 13, 2026 at 16:48:07 MSK
+TOOL:	xrun(64)	24.03-s001: Started on Dec 13, 2026 at 16:48:07 MSK
+xrun(64): 24.03-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: /home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit_tb.sv
+	interface worklib.statistics_if:sv
+		errors: 0, warnings: 0
+	package worklib.statistics_tb_pkg:sv
+		errors: 0, warnings: 0
+	module worklib.statistics_unit_tb:sv
+		errors: 0, warnings: 0
+file: /home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/for_sim/normal/statistics_unit.v
+	module worklib.statistics_unit:v
+		errors: 0, warnings: 0
+file: /home/e.radionova/Desktop/digital_flow_2026/lab6/../PDK//NanGate45/verilog/NangateOpenCellLibrary.v
+	module NangateOpenCellLibrary.AND2_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.AND2_X2:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.AND4_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.AOI21_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.AOI221_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.AOI22_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.CLKBUF_X3:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.DFF_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.FA_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.HA_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.INV_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.INV_X2:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.NAND2_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.NAND2_X2:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.NOR2_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OAI211_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OAI21_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OAI221_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OAI222_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OAI22_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OR2_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.OR3_X1:v
+		errors: 0, warnings: 0
+	module NangateOpenCellLibrary.SDFF_X1:v
+		errors: 0, warnings: 0
+	primitive NangateOpenCellLibrary.ng_xbuf:v
+		errors: 0, warnings: 0
+file: /home/e.radionova/Desktop/digital_flow_2026/lab6/../PDK//NanGate45/verilog/NangateOpenCellLibrary.v
+	primitive NangateOpenCellLibrary.seq_DFF_X1:v
+		errors: 0, warnings: 0
+	primitive NangateOpenCellLibrary.seq_SDFF_X1:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'NangateOpenCellLibrary' ....... Done
+	Top level design units:
+		statistics_tb_pkg
+		statistics_unit_tb
+	Reading SDF file from location "/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/for_sim/normal/statistics_unit.sdf"
+	Writing compiled SDF file to "statistics_unit.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     statistics_unit.sdf.X
+		Log file:              sdf.log
+		Backannotation scope:  statistics_unit_tb.dut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+	Annotation completed successfully...
+	SDF statistics: 
+		 No. of Pathdelays = 3658    	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (3658/3658) 
+		 No. of Tchecks    = 688     	 No. of Disabled Tchecks    = 0        Annotated = 100.00% (688/688) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	          3658	             0	              3658	                100.00
+		      $width	           280	             0	               280	                100.00
+		  $setuphold	           408	             0	               408	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.statistics_unit_tb:sv <0x175a8e99>
+			streams:  19, words: 14395
+		worklib.statistics_tb_pkg:sv <0x218e9ae6>
+			streams:  55, words: 47404
+		worklib.statistics_if:sv <0x095c0773>
+			streams:   3, words:   710
+		NangateOpenCellLibrary.OAI22_X1:v <0x6b3e2fff>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI21_X1:v <0x14d06ead>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI221_X1:v <0x13e46d5f>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI21_X1:v <0x1355578a>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI22_X1:v <0x77579eb0>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI22_X1:v <0x771883a4>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI221_X1:v <0x3b0aa434>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI21_X1:v <0x2a99f4c4>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI22_X1:v <0x524bebc3>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.HA_X1:v <0x18e99e18>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.FA_X1:v <0x26a5118e>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI21_X1:v <0x40c0a6b1>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI21_X1:v <0x470a8282>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI21_X1:v <0x408fbba5>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI22_X1:v <0x7b35b01a>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI21_X1:v <0x08f01d42>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI221_X1:v <0x7cf3d28b>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI222_X1:v <0x36361862>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI211_X1:v <0x6a388fe3>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI211_X1:v <0x541eda1c>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.OAI221_X1:v <0x2773922c>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI22_X1:v <0x4e6d4798>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI22_X1:v <0x4e225a8c>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI22_X1:v <0x77a1e4d6>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI221_X1:v <0x1a1f15dd>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.AOI221_X1:v <0x1aa672af>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.SDFF_X1:v <0x57dec117>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.SDFF_X1:v <0x2fc63640>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.DFF_X1:v <0x3c3158cb>
+			streams:   0, words:     0
+		NangateOpenCellLibrary.DFF_X1:v <0x791ad6b0>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                       Instances  Unique
+		Modules:                     566      25
+		Interfaces:                    1       1
+		Verilog packages:              1       1
+		UDPs:                        268       3
+		Primitives:                2,051       5
+		Timing outputs:              736      18
+		Registers:                   191      73
+		Scalar wires:                913       -
+		Expanded wires:              138       5
+		Always blocks:                 1       1
+		Initial blocks:                9       9
+		Parallel blocks:               1       1
+		Pseudo assignments:            9       -
+		Timing checks:             1,096     227
+		Interconnect:              1,657     116
+		Delayed tcheck signals:      344     188
+		SV Class declarations:         5       5
+		SV Class specializations:      5       5
+		Simulation timescale:        1ps
+	Writing initial simulation snapshot: worklib.statistics_unit_tb:sv
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+SVSEED set from command line: 12345
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /local/tools/cadence/XCELIUM/24.03.001/tools/xcelium/files/xmsimrc
+xcelium> TOOL:	xrun(64)	24.03-s001: Exiting on Dec 13, 2026 at 16:52:11 MSK  (total: 00:04:04)

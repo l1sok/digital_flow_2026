@@ -52,7 +52,8 @@ export LEC_FILE                 = $(GENUS_OUTPUT_DIR)/rtl2final.lec.do
 # ============================================================
 export TECH_SIZE                = 45
 export ENV_NETLIST              = $(GENUS_OUTPUT_DIR)/syn_opt/$(ENV_DESIGN).v
-export ENV_FLOORPLAN_FILE       = $(ENV_DESIGN_DIR)/floorplan/$(ENV_DESIGN).fp
+# export ENV_FLOORPLAN_FILE       = $(ENV_DESIGN_DIR)/floorplan/$(ENV_DESIGN).fp
+export ENV_FLOORPLAN_FILE = $(ENV_DESIGN_DIR)/floorplan/statistics_unit_B.fp
 export ENV_LEF_FILES            = $(PDK_DIR)/NanGate45/lef/NangateOpenCellLibrary.tech.lef $(PDK_DIR)/NanGate45/lef/NangateOpenCellLibrary.macro.mod.lef
 export ENV_POWER_NETS           = VDD
 export ENV_GROUND_NETS          = VSS
@@ -202,7 +203,7 @@ export ENV_XRUN                 = xrun
 export SIM_OPTS                 = \
 	-access +rw \
 	-clean \
-	-seed random \
+	-seed 12345 \
 	-timescale 1ns/1ps \
 	-disable_sem2009 \
 	-nowarn "SVECSZ" \
@@ -222,7 +223,7 @@ SIM_RTL_OPTS      ?=
 # ============================================================
 SIM_NETLIST_TOP   ?= statistics_unit_tb
 
-SIM_NETLIST_OPTS  ?=
+SIM_NETLIST_OPTS  ?= +define+NTC
 
 export SIM_TOP = $(SIM_NETLIST_TOP)
 
@@ -241,7 +242,7 @@ export SIM_FILES                = \
 
 
 export SIM_SDF_FILE             = $(ENV_DESIGN_DIR)/for_sim/$(CASE)/$(ENV_DESIGN).sdf
-export SIM_SDF_SCOPE            = $(SIM_TOP).top_dut
+export SIM_SDF_SCOPE            = $(SIM_TOP).dut
 export SIM_SDF_MTM              = MAXIMUM
 export SIM_SDF_LOG              = sdf.log
 

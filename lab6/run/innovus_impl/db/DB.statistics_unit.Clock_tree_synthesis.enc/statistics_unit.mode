@@ -16,6 +16,8 @@ catch { setPathGroupOptions tdgp_reg2reg_default -effortLevel high }
 catch { setPathGroupOptions tdgp_reg2reg_default -late -slackAdjustment -0 }
 catch { setExtractRCMode  -engine preRoute -total_c_th 5 -relative_c_th 0.03 -coupling_c_th 3 }
 catch {setNanoRouteMode -quiet -route_global_exp_timing_driven_std_delay 10.200000}
+catch {setNanoRouteMode -quiet -route_bottom_routing_layer 2}
+catch {setNanoRouteMode -quiet -route_top_routing_layer 6}
 
 catch { setIlmMode -keepHighFanoutPorts true -keepLoopBack false -keepInstInSdc false -keepFlatten true }
 catch { setUsefulSkewMode -opt_skew_eco_route false }

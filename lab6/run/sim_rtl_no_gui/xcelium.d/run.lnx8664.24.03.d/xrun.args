@@ -1,0 +1,21 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-access
++rw
+-clean
+-seed
+12345
+-timescale
+1ns/1ps
+-disable_sem2009
+-nowarn
+SVECSZ
+-nowarn
+CUVWSI
+/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit_tb.sv
+-F
+/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit.lst
+-top
+statistics_unit_tb

@@ -1,1 +1,1 @@
-/home/e.radionova/Desktop/digital_flow_2026/lab5/data/statistics_unit/statistics_unit.sdc
+/home/e.radionova/Desktop/digital_flow_2026/lab6/data/statistics_unit/statistics_unit.sdc
