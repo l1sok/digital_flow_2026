@@ -1,0 +1,18 @@
+Voltage source current:
+      Range  Source       Source        Location    Layer
+      Index  Current      Name          (um)
+      -----  --------     -------------------------------
+         1   -1.0992e-02A   VDD_1   5.80, 3.00  metal9
+         8   -1.0728e-02A   VDD_2   69.20, 3.00  metal9
+*
+* Data filtering results for voltage source current:
+  Minimum, Average, Maximum Voltage Source Current: -10.992mA, -10.860mA, -10.728mA
+  Total Current: -21.720mA
+    Range 1( -10.993mA  -   -10.959mA ):         1 ( 50.00%)
+    Range 2( -10.959mA  -   -10.926mA ):         0 (  0.00%)
+    Range 3( -10.926mA  -   -10.893mA ):         0 (  0.00%)
+    Range 4( -10.893mA  -   -10.860mA ):         0 (  0.00%)
+    Range 5( -10.860mA  -   -10.827mA ):         0 (  0.00%)
+    Range 6( -10.827mA  -   -10.794mA ):         0 (  0.00%)
+    Range 7( -10.794mA  -   -10.761mA ):         0 (  0.00%)
+    Range 8( -10.761mA  -   -10.727mA ):         1 ( 50.00%)

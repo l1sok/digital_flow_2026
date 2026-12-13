@@ -1,0 +1,30 @@
+{
+    "created_on": "2026-Dec-13 22:53:03",
+    "creator": "voltus_rail",
+    "nominal_voltage": "0",
+    "is_power_net": "false",
+    "is_dynamic_analysis": "false",
+    "results": [
+        {
+            "type": "average",
+            "num_voltages": "4507",
+            "min_node_voltage": "2.97680847e-12",
+            "max_node_voltage": "0.000259336142",
+            "num_currents": "4507",
+            "min_tap_current": "-5.92592141e-06",
+            "max_tap_current": "-0",
+            "min_voltage_source_current": "0.00029768084641546011",
+            "max_voltage_source_current": "0.00030031916685402393",
+            "min_voltage_source_voltage": "2.9768084698622577e-12",
+            "max_voltage_source_voltage": "3.0031916623679544e-12",
+            "num_peak_currents": "4901",
+            "peak_current_file": "\/home\/e.radionova\/Desktop\/digital_flow_2026\/lab5_s13207\/run\/voltus.static\/reports\/static_rail\/CORE_125C_avg_1\/VSS\/voltus_rail.iavg",
+            "min_peak_current": "-0.00030031916685402393",
+            "max_peak_current": "6.3494138885289431e-05"
+        }
+    ],
+    "VC_SUM_Peak": "-0.000598000013",
+    "TC_SUM_Peak": "-0.000598000013",
+    "VC_SUM_Avg": "-0.000598000013",
+    "TC_SUM_Avg": "-0.000598000013"
+}

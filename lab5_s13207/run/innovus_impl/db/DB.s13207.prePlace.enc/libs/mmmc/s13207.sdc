@@ -1,0 +1,1 @@
+/home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/data/s13207/s13207.sdc

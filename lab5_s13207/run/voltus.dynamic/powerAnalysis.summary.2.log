@@ -1,0 +1,217 @@
+
+
+
+Started Power Analysis at 23:31:39 12/13/2026
+
+
+Begin Processing Timing Library for Power Calculation
+/home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/run/innovus_impl/db/DB.s13207.Route.enc/libs/mmmc/NangateOpenCellLibrary_typical.lib
+Ended Processing Timing Library for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=95.80MB/5272.95MB/2387.58MB)
+
+
+Begin Loading PGV Libraries for Power Calculation
+/home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/run/voltus.pgv/out/pgv/tech_pgv/techonly.cl
+Ended Loading PGV Libraries for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=96.94MB/5272.95MB/2388.71MB)
+
+
+Begin Processing Netlist for Power Calculation
+** INFO:  (VOLTUS_POWR-3013): Loading DEF file "/tmp/ssv_tmpdir_19617_U1ZX7t/eps_out_19617.def.gz".
+
+
+  Netlist Statistics:
+    Cell         :  135
+    Instance     :  1629
+    Decap/Filler :  0
+    Net          :  2323
+    Port         :  215
+
+Ended Processing Netlist for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=610.24MB/6811.38MB/2902.03MB)
+
+
+
+
+Begin Processing Power Net/Grid for Power Calculation
+
+
+Rail status:
+  1.1V    VDD
+  0V    VSS
+  
+
+Ended Processing Power Net/Grid for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=610.59MB/6811.38MB/2902.37MB)
+
+
+Begin Processing Signal Net Parasitic for Power Calculation
+
+  SPEF    : /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/run/innovus_impl/out/s13207.typ.spef.gz
+    Name matched: 1707/1707
+    Annotation coverage for this file      : 1707/2321 (73.5459%)
+
+Ended Processing Signal Net Parasitic for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=610.70MB/6811.38MB/2902.49MB)
+Begin Processing Timing Window Data for Power Calculation
+   clk(100MHz) 
+
+  Timing Window Statistics:
+    File name                                           : design.twf.gz
+    Generator                                           : Voltus IC Power Integrity Solution
+    Block of current design (read_twf -scope)           : ""
+    Remove hierarchy from TWF (read_twf -strip_prefix)  : ""
+    Waveform definitions parsed                         : 1
+    Clock roots assigned/parsed                         : 1/1 (100%)
+    Timing windows assigned/parsed                      : 4640/4650 (99.7849%)
+    Nets with timing windows/Nets in design             : 2295/2321 (98.8798%)
+    Constants assigned/parsed                           : 21/21 (100%)
+    Nets with constants/Nets in design                  : 21/2321 (0.904782%)
+    External loads assigned/parsed                      : 0/0 (0%)
+    Slews assigned/parsed                               : 4690/4698 (99.8297%)
+    Nets with slew/Nets in design                       : 2295/2321 (98.8798%)
+    Slew range                                          : 5e-12s - 2.485e-10s
+
+
+Ended Processing Timing Window Data for Power Calculation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.03MB/6813.38MB/2902.83MB)
+
+
+Begin Processing VCD Vectors
+Ended Processing VCD Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.09MB/6813.38MB/2902.87MB)
+
+
+Begin Processing FSDB Vectors
+Ended Processing FSDB Vectors: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.09MB/6813.38MB/2902.88MB)
+
+
+Begin Processing User Attributes
+** WARN:  (VOLTUS_POWR-1766): Port 'rst_n' cannot be found in design.  Skipping assignment.
+
+Ended Processing User Attributes: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.11MB/6813.38MB/2902.90MB)
+
+
+Begin Processing Signal Activity
+
+Starting Levelizing
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 10%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 20%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 30%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 40%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 50%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 60%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 70%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 80%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 90%
+
+Finished Levelizing
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+
+Starting Activity Propagation
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 10%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 20%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 30%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 40%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 50%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 60%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 70%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 80%
+
+Finished Activity Propagation
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+Ended Processing Signal Activity: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.37MB/6813.38MB/2903.15MB)
+
+
+Begin Power Analysis
+  ----------------------------------------------------------
+  # of cell(s) missing both power/leakage table: 0
+  # of cell(s) missing power table: 5
+  # of cell(s) missing leakage table: 5
+  ----------------------------------------------------------
+  CellName                                  Missing Table(s)
+  FILLCELL_X1                               internal power, leakage power, 
+  FILLCELL_X16                              internal power, leakage power, 
+  FILLCELL_X32                              internal power, leakage power, 
+  FILLCELL_X4                               internal power, leakage power, 
+  FILLCELL_X8                               internal power, leakage power, 
+  
+
+
+Starting Calculating power
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+ ... Calculating switching power
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 10%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 20%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 30%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 40%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 50%
+ ... Calculating internal and leakage power
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 60%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 70%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 80%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 90%
+
+Finished Calculating power
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+  # of MSMV cell(s) missing power_level: 0
+Begin Processing set_power
+Ended Processing set_power: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=611.99MB/6813.38MB/2903.82MB)
+Begin Processing set_power stats
+Ended Processing set_power stats: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.07MB/6813.38MB/2903.85MB)
+Ended Power Analysis: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=612.07MB/6813.38MB/2903.85MB)
+
+
+Begin Writing Current Files
+  CPU              : 1
+  Simulation Period: 20ns
+  Step Size        : 50ps
+
+
+Scheduling events using timing window information
+
+
+
+Starting Writing current file while scheduling
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT)
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 10%
+2026-Dec-13 23:31:42 (2026-Dec-13 20:31:42 GMT): 20%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 30%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 40%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 50%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 60%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 70%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 80%
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT): 90%
+
+Finished Writing current file while scheduling
+2026-Dec-13 23:31:43 (2026-Dec-13 20:31:43 GMT)
+Ended Writing Current Files: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=613.16MB/6813.38MB/2904.94MB)
+
+
+Power Analysis Statistics:
+  Warning messages: 1
+  Error messages: 0
+
+
+Begin Static Power Report Generation
+*
+
+
+
+Total Power
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.43521917 	   66.0069%
+Total Switching Power:       0.14915915 	   22.6220%
+Total Leakage Power:         0.07497555 	   11.3711%
+Total Power:                 0.65935386
+-----------------------------------------------------------------------------------------
+** INFO:  (VOLTUS_POWR-3465): There are 0 decaps and 0 fillers in the design
+
+Ended Static Power Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=613.46MB/6813.38MB/2905.37MB)
+
+
+Begin Creating Binary Database
+Ended Creating Binary Database: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=1129.76MB/8351.80MB/3421.54MB)
+Finished Power Analysis at 23:31:43 12/13/2026 (cpu=0:00:02, real=0:00:04, peak mem=3421.54MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:49, real=0:00:36, mem=3421.54MB)
+
+
+
+Exit code 0.
+Voltus Power Analysis exited successfully.

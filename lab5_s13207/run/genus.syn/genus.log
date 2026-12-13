@@ -1,0 +1,71 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[17:50:18.409523] Configured Lic search path (21.01-s002): 5280@srv-eda-01:5280@srv-eda-05:1717@srv-eda-01
+
+Version: 21.14-s082_1, built Thu Jun 23 04:32:08 PDT 2022
+Options: -files /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/flow.genus.syn.tcl 
+Date:    Sun Dec 13 17:50:18 2026
+Host:    miet-cad-edu (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (32cores*32cpus*1physical cpu*Common KVM processor 512KB) (132031524KB)
+PID:     32229
+OS:      CentOS Linux release 7.9.2009 (Core)
+
+
+[17:50:18.445450] Periodic Lic check successful
+[17:50:18.445460] Feature usage summary:
+[17:50:18.445461] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (8 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/flow.genus.syn.tcl
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/flow.genus.syn.tcl
+@file(flow.genus.syn.tcl) 5: source $::env(FLOW_DIR)/steps.genus.tcl
+Sourcing '/home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/steps.genus.tcl' (Sun Dec 13 17:50:26 MSK 2026)...
+#@ Begin verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/steps.genus.tcl
+@file(steps.genus.tcl) 2: proc step_genus_gen ...
+@file(steps.genus.tcl) 17: proc step_genus_user_reports ...
+@file(steps.genus.tcl) 30: proc step_genus_user_out ...
+@file(steps.genus.tcl) 40: proc step_genus_opt ...
+@file(steps.genus.tcl) 52: proc step_genus_read_hdl ...
+@file(steps.genus.tcl) 61: proc step_genus_read_mmmc ...
+@file(steps.genus.tcl) 67: proc step_genus_init_design ...
+@file(steps.genus.tcl) 76: proc step_genus_map ...
+@file(steps.genus.tcl) 90: proc step_genus_lec ...
+@file(steps.genus.tcl) 103: proc step_genus_host_info ...
+@file(steps.genus.tcl) 119: proc step_genus_global_options ...
+@file(steps.genus.tcl) 146: proc step_genus_elaborate ...
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/steps.genus.tcl
+@file(flow.genus.syn.tcl) 8: step_genus_global_options
+  Setting attribute of root '/': 'timing_report_time_unit' = ns
+  Setting attribute of root '/': 'max_cpus_per_server' = 8
+  Setting attribute of root '/': 'syn_generic_effort' = medium
+  Setting attribute of root '/': 'syn_map_effort' = medium
+  Setting attribute of root '/': 'syn_opt_effort' = medium
+  Setting attribute of root '/': 'information_level' = 1
+  Setting attribute of root '/': 'init_hdl_search_path' = /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/data/statistics_unit
+@file(flow.genus.syn.tcl) 9: step_genus_read_hdl
+Error   : File or directory not found. [HDL-14] [read_hdl]
+        : Cannot open list file '/home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/data/statistics_unit/statistics_unit.lst'.
+        : The specified file could not be opened. Check the path of file.
+#@ End verbose source /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/flow.genus.syn.tcl
+1
+Encountered problems processing file: /home/e.radionova/Desktop/digital_flow_2026/lab5_s13207/flow_scripts/flow.genus.syn.tcl
+WARNING: This version of the tool is 1634 days old.
+@genus:root: 2> exit
+
+Lic Summary:
+[17:51:41.001368] cdslmd servers: srv-eda-05 srv-eda-01
+[17:51:41.016536] Feature usage summary:
+[17:51:41.155015]   Genus_Synthesis  
+

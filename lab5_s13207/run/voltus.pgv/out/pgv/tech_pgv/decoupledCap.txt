@@ -1,0 +1,3293 @@
+CELL: AND2_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND2_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND2_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND3_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND3_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND3_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND4_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND4_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AND4_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: ANTENNA_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI211_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI211_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI211_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI21_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI21_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI21_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI221_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI221_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI221_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI222_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI222_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI222_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI22_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI22_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: AOI22_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: BUF_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: BUF_X16
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: BUF_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: BUF_X32
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: BUF_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: BUF_X8
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKBUF_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKBUF_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKBUF_X3
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATETST_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATETST_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATETST_X4
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATETST_X8
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATE_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATE_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATE_X4
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: CLKGATE_X8
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: E
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GCK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFFRS_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFFRS_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFFR_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFFR_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFFS_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFFS_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFF_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DFF_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DLH_X1
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: G
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DLH_X2
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: G
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DLL_X1
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: DLL_X2
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: GN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: FA_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: CI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: CO
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: S
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: HA_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: CO
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: S
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: INV_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: INV_X16
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: INV_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: INV_X32
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: INV_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: INV_X8
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: LOGIC0_X1
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: LOGIC1_X1
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: MUX2_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: S
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: MUX2_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: S
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND2_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND2_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND2_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND3_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND3_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND3_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND4_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND4_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NAND4_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR2_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR2_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR2_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR3_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR3_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR3_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR4_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR4_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: NOR4_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI211_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI211_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI211_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI21_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI21_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI21_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI221_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI221_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI221_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI222_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI222_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI222_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: C2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI22_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI22_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI22_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OAI33_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR2_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR2_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR2_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR3_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR3_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR3_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR4_X1
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR4_X2
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: OR4_X4
+NET: A1
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A2
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A3
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: A4
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFFRS_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFFRS_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFFR_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFFR_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: RN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFFS_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFFS_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFF_X1
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: SDFF_X2
+NET: CK
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: QN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: SI
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TAPCELL_X1
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TBUF_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: EN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TBUF_X16
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: EN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TBUF_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: EN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TBUF_X4
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: EN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TBUF_X8
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: EN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TINV_X1
+NET: EN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: I
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: TLAT_X1
+NET: D
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: G
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: OE
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Q
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: XNOR2_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: XNOR2_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: ZN
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: XOR2_X1
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+CELL: XOR2_X2
+NET: A
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: B
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VDD
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: VSS
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09
+NET: Z
+Decoupled C1: 0
+Decoupled C2: 0
+Decoupled R: 1e+09

@@ -1,0 +1,35 @@
+                     Cell Name |     Power-Grid View |      Number of Instances
+-------------------------------------------------------------------------------
+                       AND2_X1 |                Tech |                       16
+                       AND3_X1 |                Tech |                        6
+                       AND3_X2 |                Tech |                        1
+                       AND4_X1 |                Tech |                       10
+                     AOI211_X1 |                Tech |                       12
+                      AOI21_X1 |                Tech |                       28
+                     AOI221_X1 |                Tech |                       18
+                     AOI222_X1 |                Tech |                       19
+                      AOI22_X1 |                Tech |                       54
+                     CLKBUF_X1 |                Tech |                        4
+                     CLKBUF_X3 |                Tech |                       24
+                        DFF_X1 |                Tech |                      593
+                         HA_X1 |                Tech |                       15
+                        INV_X1 |                Tech |                      192
+                       MUX2_X1 |                Tech |                      124
+                      NAND2_X1 |                Tech |                      104
+                      NAND3_X1 |                Tech |                       29
+                      NAND4_X1 |                Tech |                       19
+                       NOR2_X1 |                Tech |                      108
+                       NOR2_X2 |                Tech |                        2
+                       NOR3_X1 |                Tech |                       17
+                       NOR3_X2 |                Tech |                        2
+                       NOR4_X1 |                Tech |                       14
+                     OAI211_X1 |                Tech |                       23
+                      OAI21_X1 |                Tech |                       32
+                     OAI221_X1 |                Tech |                        7
+                      OAI22_X1 |                Tech |                        9
+                      OAI33_X1 |                Tech |                        1
+                        OR2_X1 |                Tech |                       36
+                        OR3_X1 |                Tech |                        5
+                        OR4_X1 |                Tech |                        8
+                      XNOR2_X1 |                Tech |                       49
+                       XOR2_X1 |                Tech |                       48

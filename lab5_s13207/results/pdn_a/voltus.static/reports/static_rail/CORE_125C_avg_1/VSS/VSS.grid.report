@@ -1,0 +1,323 @@
+- Cell: AND2_X1 Tag: 
+ Temperature: 25
+* Cell: AND2_X1 Pin: VSS Instantiation: 16 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AND3_X1 Tag: 
+ Temperature: 25
+* Cell: AND3_X1 Pin: VSS Instantiation: 6 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AND3_X2 Tag: 
+ Temperature: 25
+* Cell: AND3_X2 Pin: VSS Instantiation: 1 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AND4_X1 Tag: 
+ Temperature: 25
+* Cell: AND4_X1 Pin: VSS Instantiation: 10 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AOI211_X1 Tag: 
+ Temperature: 25
+* Cell: AOI211_X1 Pin: VSS Instantiation: 12 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AOI21_X1 Tag: 
+ Temperature: 25
+* Cell: AOI21_X1 Pin: VSS Instantiation: 28 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AOI221_X1 Tag: 
+ Temperature: 25
+* Cell: AOI221_X1 Pin: VSS Instantiation: 18 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AOI222_X1 Tag: 
+ Temperature: 25
+* Cell: AOI222_X1 Pin: VSS Instantiation: 19 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: AOI22_X1 Tag: 
+ Temperature: 25
+* Cell: AOI22_X1 Pin: VSS Instantiation: 54 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: CLKBUF_X1 Tag: 
+ Temperature: 25
+* Cell: CLKBUF_X1 Pin: VSS Instantiation: 4 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: CLKBUF_X3 Tag: 
+ Temperature: 25
+* Cell: CLKBUF_X3 Pin: VSS Instantiation: 22 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: DFF_X1 Tag: 
+ Temperature: 25
+* Cell: DFF_X1 Pin: VSS Instantiation: 593 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: HA_X1 Tag: 
+ Temperature: 25
+* Cell: HA_X1 Pin: VSS Instantiation: 15 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: INV_X1 Tag: 
+ Temperature: 25
+* Cell: INV_X1 Pin: VSS Instantiation: 192 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: MUX2_X1 Tag: 
+ Temperature: 25
+* Cell: MUX2_X1 Pin: VSS Instantiation: 124 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NAND2_X1 Tag: 
+ Temperature: 25
+* Cell: NAND2_X1 Pin: VSS Instantiation: 104 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NAND3_X1 Tag: 
+ Temperature: 25
+* Cell: NAND3_X1 Pin: VSS Instantiation: 29 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NAND4_X1 Tag: 
+ Temperature: 25
+* Cell: NAND4_X1 Pin: VSS Instantiation: 19 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NOR2_X1 Tag: 
+ Temperature: 25
+* Cell: NOR2_X1 Pin: VSS Instantiation: 108 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NOR2_X2 Tag: 
+ Temperature: 25
+* Cell: NOR2_X2 Pin: VSS Instantiation: 2 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NOR3_X1 Tag: 
+ Temperature: 25
+* Cell: NOR3_X1 Pin: VSS Instantiation: 17 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NOR3_X2 Tag: 
+ Temperature: 25
+* Cell: NOR3_X2 Pin: VSS Instantiation: 2 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: NOR4_X1 Tag: 
+ Temperature: 25
+* Cell: NOR4_X1 Pin: VSS Instantiation: 14 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OAI211_X1 Tag: 
+ Temperature: 25
+* Cell: OAI211_X1 Pin: VSS Instantiation: 23 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OAI21_X1 Tag: 
+ Temperature: 25
+* Cell: OAI21_X1 Pin: VSS Instantiation: 32 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OAI221_X1 Tag: 
+ Temperature: 25
+* Cell: OAI221_X1 Pin: VSS Instantiation: 7 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OAI22_X1 Tag: 
+ Temperature: 25
+* Cell: OAI22_X1 Pin: VSS Instantiation: 9 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OAI33_X1 Tag: 
+ Temperature: 25
+* Cell: OAI33_X1 Pin: VSS Instantiation: 1 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OR2_X1 Tag: 
+ Temperature: 25
+* Cell: OR2_X1 Pin: VSS Instantiation: 36 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OR3_X1 Tag: 
+ Temperature: 25
+* Cell: OR3_X1 Pin: VSS Instantiation: 5 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: OR4_X1 Tag: 
+ Temperature: 25
+* Cell: OR4_X1 Pin: VSS Instantiation: 8 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: XNOR2_X1 Tag: 
+ Temperature: 25
+* Cell: XNOR2_X1 Pin: VSS Instantiation: 49 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+- Cell: XOR2_X1 Tag: 
+ Temperature: 25
+* Cell: XOR2_X1 Pin: VSS Instantiation: 48 Snapped: 0 PowerGate: No Hidden: No
+  Grid:
+          Layer            Node        IntfNode    InternalNode            Elem             Tap           PGTap
+         metal1               1               1               0               0               1               0
+          Total               1               1               0               0               1               0
+
+
+
+Grid Statistics of Net VSS:
+- NODE
+  Total node: 4506
+    Top Level grid node: 4506
+      Top level interface node: 1627
+    Missing interface node: 0
+    Cell internal node: 0
+- ELEM
+  Total element: 4901
+    Top Level grid element: 4901
+    Cell internal element: 0
+- INST
+  Instance logically connected: 1627
+    Tech: 1627
+    StdCell: 0
+    Macro:
+      Early: 0
+      IR: 0
+      EM: 0
+    Current Region:  0
+  Dropped instance due to missing/incomplete cell library: 0
+- TAP
+  Total tap: 1627
+
+
