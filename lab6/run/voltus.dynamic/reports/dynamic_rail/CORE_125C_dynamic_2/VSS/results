@@ -1,0 +1,134 @@
+
+Results for ir (linear filters):
+================================
+
+*
+* Data filtering results for IR drop:
+	Minimum, Average, Maximum IR Drop: 3.08507e-11V, 0.00198249V, 0.0356581V
+	Range 1(0.0312009V  - 0.0356617V ):       13 (0.13%)
+	Range 2(0.0267436V  - 0.0312009V ):        8 (0.08%)
+	Range 3(0.0222863V  - 0.0267436V ):       38 (0.37%)
+	Range 4(0.0178291V  - 0.0222863V ):       48 (0.47%)
+	Range 5(0.0133718V  - 0.0178291V ):       34 (0.33%)
+	Range 6(0.00891453V  - 0.0133718V ):        3 (0.03%)
+	Range 7(0.00445727V  - 0.00891453V ):       50 (0.49%)
+	Range 8(3.08476e-11V  - 0.00445727V ):    10044 (98.11%)
+
+
+
+Results for ir (limit filters):
+===============================
+
+*
+* Data filtering results for IR drop:
+	Minimum, Average, Maximum IR Drop: 3.08507e-11V, 0.00198249V, 0.0356581V
+	Range 1(   0.011V  - 0.0356617V ):      141 (1.38%)
+	Range 2(0.0100833V  -    0.011V ):        0 (0.00%)
+	Range 3(0.00916667V  - 0.0100833V ):        3 (0.03%)
+	Range 4( 0.00825V  - 0.00916667V ):       20 (0.20%)
+	Range 5(0.00733333V  -  0.00825V ):       13 (0.13%)
+	Range 6(0.00641667V  - 0.00733333V ):        7 (0.07%)
+	Range 7(  0.0055V  - 0.00641667V ):        7 (0.07%)
+	Range 8(-1.0001e-06V  -   0.0055V ):    10047 (98.13%)
+
+======> FAILED ! (IR drop limit violation)
+
+
+Results for tc:
+===============
+
+*
+* Data filtering results for tap current:
+	Minimum, Average, Maximum Tap Current: -0.000391593A, -3.07061e-05A, -2.09037e-08A
+	Range 1(-1.0001e+09A  -   -0.001A ):        0 (0.00%)
+	Range 2(  -0.001A  -  -0.0001A ):       22 (4.03%)
+	Range 3( -0.0001A  -   -1e-05A ):      236 (43.22%)
+	Range 4(  -1e-05A  -   -1e-06A ):      283 (51.83%)
+	Range 5(  -1e-06A  -   -1e-07A ):        0 (0.00%)
+	Range 6(  -1e-07A  -   -1e-08A ):        5 (0.92%)
+	Range 7(  -1e-08A  -   -1e-09A ):        0 (0.00%)
+	Range 8(  -1e-09A  -        0A ):        0 (0.00%)
+
+
+
+Results for iv:
+===============
+
+*
+* Data filtering results for instance based IR drop:
+	Minimum, Average, Maximum Instance Based IR Drop: 0.00117974V, 0.00655032V, 0.0356581V
+	Range 1(   0.011V  - 0.0356617V ):       84 (15.38%)
+	Range 2(0.0100833V  -    0.011V ):        0 (0.00%)
+	Range 3(0.00916667V  - 0.0100833V ):        0 (0.00%)
+	Range 4( 0.00825V  - 0.00916667V ):       14 (2.56%)
+	Range 5(0.00733333V  -  0.00825V ):       11 (2.01%)
+	Range 6(0.00641667V  - 0.00733333V ):        6 (1.10%)
+	Range 7(  0.0055V  - 0.00641667V ):        5 (0.92%)
+	Range 8(-1.0001e-06V  -   0.0055V ):      426 (78.02%)
+
+
+
+Results for vc:
+===============
+
+*
+* Data filtering results for voltage source current:
+	Minimum, Average, Maximum Voltage Source Current: 0.00308507A, 0.0045217A, 0.00595833A
+*	Total current: 0.00904339A
+	Range 1(0.00559917A  - 0.00595892A ):        1 (50.00%)
+	Range 2(0.00524001A  - 0.00559917A ):        0 (0.00%)
+	Range 3(0.00488086A  - 0.00524001A ):        0 (0.00%)
+	Range 4(0.0045217A  - 0.00488086A ):        0 (0.00%)
+	Range 5(0.00416254A  - 0.0045217A ):        0 (0.00%)
+	Range 6(0.00380338A  - 0.00416254A ):        0 (0.00%)
+	Range 7(0.00344422A  - 0.00380338A ):        0 (0.00%)
+	Range 8(0.00308476A  - 0.00344422A ):        1 (50.00%)
+
+
+
+Results for pi:
+===============
+
+*
+* Data filtering results for power gate I/Idsat:
+*	No data found.
+
+
+
+Results for pv:
+===============
+
+*
+* Data filtering results for power gate voltage:
+*	No data found.
+
+
+
+Results for dd:
+===============
+
+*
+* Data filtering results for decoupling cap density:
+	Range 1(       0F/um^2 -        0F/um^2):    10238 (100.00%)
+	Range 2(       0F/um^2 -        0F/um^2):        0 (0.00%)
+	Range 3(       0F/um^2 -        0F/um^2):        0 (0.00%)
+	Range 4(       0F/um^2 -        0F/um^2):        0 (0.00%)
+	Range 5(       0F/um^2 -        0F/um^2):        0 (0.00%)
+	Range 6(       0F/um^2 -        0F/um^2):        0 (0.00%)
+	Range 7(       0F/um^2 -        0F/um^2):        0 (0.00%)
+	Range 8(       0F/um^2 -        0F/um^2):        0 (0.00%)
+
+
+
+Begin Capacitance Report Generation
+	Type                  disconnected          connected             used                
+	Intrinsic-decap/filler  0.000F                0.000F                0.000F              
+	Intrinsic-standard    0.000F                0.000F                0.000F              
+	Intrinsic-macro       0.000F                0.000F                0.000F              
+	Load Cap              0.000F                1.732pF               1.732pF             
+	Grid Cap              0.000F                1.704pF               1.704pF             
+	Total Cap             0.000F                3.436pF               3.436pF             
+
+
+Ended Capacitance Report Generation: (cpu=0:00:00, real=0:00:00, mem(process/total/peak)=636.43MB/7067.09MB/3427.12MB)
+

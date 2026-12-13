@@ -20,8 +20,8 @@ suspend
 
 user_extract_rc
 
-# user_write_def
-# user_write_spef
+user_write_def
+user_write_spef
 user_write_netlist
 user_write_sdf typ
 

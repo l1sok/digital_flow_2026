@@ -6,7 +6,7 @@ export PDK_DIR                  = $(PWD)/../PDK/
 # ============================================================
 # Design settings
 # ============================================================
-export ENV_DESIGN               = counter
+export ENV_DESIGN               = statistics_unit
 export ENV_DESIGN_DIR           = $(PWD)/data/$(ENV_DESIGN)
 export ENV_MMMC                 = $(ENV_DESIGN_DIR)/mmmc_45Gate.view
 export ENV_DEFINE               =
@@ -105,8 +105,8 @@ export INNOVUS_IMPL_OPTS        = -stylus
 # ============================================================
 # Innovus Debug
 # ============================================================
-# export ENV_DB                   = $(PWD)/run/innovus_impl/db/DB.$(ENV_DESIGN).Route.enc
-export ENV_DB                   = $(PWD)/run/innovus_impl/db/fix_hold.innovus.db
+export ENV_DB                   = $(PWD)/run/innovus_impl/db/DB.$(ENV_DESIGN).Route.enc
+# export ENV_DB                   = $(PWD)/run/innovus_impl/db/fix_hold.innovus.db
 export ENV_INNOVUS_DEBUG        = innovus
 export INNOVUS_DEBUG_OPTS       = -stylus
 export INNOVUS_DEBUG_SCRIPT     = $(FLOW_DIR)/flow.innovus.debug.tcl
@@ -211,7 +211,7 @@ export SIM_OPTS                 = \
 # ============================================================
 # RTL simulation settings (make sim_rtl)
 # ============================================================
-SIM_RTL_TOP       ?= counter_tb
+SIM_RTL_TOP       ?= statistics_unit_tb
 SIM_TB        ?= $(ENV_DESIGN_DIR)/$(SIM_RTL_TOP).sv
 SIM_RTL_LIST      ?= $(ENV_RTL_LIST)
 SIM_RTL_FILES     ?= -F "$(SIM_RTL_LIST)"
@@ -220,7 +220,7 @@ SIM_RTL_OPTS      ?=
 # ============================================================
 # Netlist simulation settings (with or without SDF)
 # ============================================================
-SIM_NETLIST_TOP   ?= counter_tb
+SIM_NETLIST_TOP   ?= statistics_unit_tb
 
 SIM_NETLIST_OPTS  ?=
 

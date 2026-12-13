@@ -1,0 +1,66 @@
+cmd: /local/tools/cadence/SSV/23.10.000/tools.lnx86/ssvtools/bin/64bit/voltus_power -logfile /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.log -cmdlog /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.cmdlog /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_power_collect_24425.cmd -x 0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43F912C60CB3E81B775B2613F963FD8BF72EC7A349262D1A664C637149E719FAC7DFA3E3492609FB003EC3936977CEFC73DB46466D42082E57AF43325953FC2B324B16423D564C5AB35EA6A33D47DD9B86BEC283E9A74C9BB0DF730279E60DFB226EA6025887CC4A238ED2F0F9875C2A72CDD620FC973C4B46BB46C3D9F3ED3A83CAF3C32C32381993D27DCF83B10B0BE35E77C3F9574D9E02AE131319F3DD3F67AF17761D52A82A83DDD3C50FB10B0A83DED3C50FB10B0C325D3F36E347BA8000062FA
+---------------------------------------------------------------------------------------------
+Voltus Power Analysis - Power Calculator - Version v23.10-p002_1 64-bit (11/19/2023 21:54:33)
+---------------------------------------------------------------------------------------------
+Copyright 2007, Cadence Design Systems, Inc.
+
+~~~~~~~~~~~~~~~~~~~~ System Information ~~~~~~~~~~~~~~~~~~~~
+Hardware/Operating System information:
+  Username                 = "e.radionova"
+  Hostname                 = "miet-cad-edu"
+  Main Process Id          = 2357
+  Working directory        = /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic
+  Number of processors     = 32
+  Open Access Version      = <No Open Access Version>
+  Hardware                 = x86_64
+  Operating System         = Linux 3.10.0-1160.119.1.el7.x86_64
+                             [CentOS Linux release 7.9.2009 (Core)]
+  Memory page size         = 4,096 bytes
+  Total physical RAM       = 135,200,280,576 bytes
+  Available RAM            = 31,331,348,480 bytes
+  Available shared mem     = 0 bytes
+  Buffer space used        = 0 bytes
+  Total swap space         = 0 bytes
+  Available swap           = 0 bytes
+  OS additional info       = #1 SMP Tue Jun 4 14:43:51 UTC 2024
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Number of command line arguments: 7
+Arguments:
+ "-logfile"
+ "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.log"
+ "-cmdlog"
+ "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/powercollect_dummy.cmdlog"
+ "/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_power_collect_24425.cmd"
+ "-x"
+ "0001B13AE4030FAB65C39206EC3F3E8F4FF9AE2DD7030FA364C9B43F912C60CB3E81B775B2613F963FD8BF72EC7A349262D1A664C637149E719FAC7DFA3E3492609FB003EC3936977CEFC73DB46466D42082E57AF43325953FC2B324B16423D564C5AB35EA6A33D47DD9B86BEC283E9A74C9BB0DF730279E60DFB226EA6025887CC4A238ED2F0F9875C2A72CDD620FC973C4B46BB46C3D9F3ED3A83CAF3C32C32381993D27DCF83B10B0BE35E77C3F9574D9E02AE131319F3DD3F67AF17761D52A82A83DDD3C50FB10B0A83DED3C50FB10B0C325D3F36E347BA8000062FA"
+
+Executing: set_message -limit 20 
+Executing: sxclDesign design /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power
+Executing: design rUseSfeDefParser  1
+Executing: design rSuppressStdout  1
+Executing: design calLef /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power/voltus_dummy.lef
+Executing: design calDef voltus_dummy.def
+Executing: sxclPowerMeter ChipPwr design
+Executing: create_result_json -dir {/home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.dynamic/out/dynamic_power}
+Finished Power Analysis at 20:30:55 12/08/2026 (cpu=0:00:00, real=0:00:01, peak mem=2352.09MB)
+Current Voltus IC Power Integrity Solution resource usage: (total cpu=0:00:53, real=0:00:45, mem=2352.09MB)
+
+
+~~~~~~~~~~~~~~~~~~~~ Process Information ~~~~~~~~~~~~~~~~~~~~
+Process Info :
+  User time          = 0 seconds
+  System time        = 0 seconds
+  Children user time = 0 seconds
+  Children sys time  = 0 seconds
+  Virtual mem. size  = 523,747,328 bytes
+  Total alloc size   = 0 bytes
+  In use alloc size  = 0 bytes
+  Page fault w/o IO  = 13,684
+  Page fault w/  IO  = 0
+  No. of swaps       = 0
+  Page size          = 4,096 bytes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Exit code 0.
+Voltus Power Analysis exited successfully.

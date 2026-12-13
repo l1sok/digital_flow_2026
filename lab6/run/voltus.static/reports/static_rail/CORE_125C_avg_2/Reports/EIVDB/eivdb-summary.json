@@ -1,0 +1,83 @@
+{
+    "num_nets": "2",
+    "net_info": [
+        {
+            "die": "",
+            "net": "VSS",
+            "nominal_voltage": "0",
+            "power_or_ground": "ground"
+        },
+        {
+            "die": "",
+            "net": "VDD",
+            "nominal_voltage": "1.10000002",
+            "power_or_ground": "power"
+        }
+    ],
+    "instance_voltage": [
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "1.0994105339050293",
+            "max": "1.0999702215194702",
+            "average": "1.0998532192807802",
+            "size": "568",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "1.0994105339050293",
+            "max": "1.0999702215194702",
+            "average": "1.0998532192807802",
+            "size": "568",
+            "die": "",
+            "net": "VDD"
+        },
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "3.4506032534409314e-05",
+            "max": "0.00080066878581419587",
+            "average": "0.0001687547534639237",
+            "size": "568",
+            "die": "",
+            "net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "3.4506032534409314e-05",
+            "max": "0.00080066878581419587",
+            "average": "0.0001687547534639237",
+            "size": "568",
+            "die": "",
+            "net": "VSS"
+        }
+    ],
+    "effective_instance_voltage": [
+        {
+            "analysis_mode": "Avg",
+            "measurement_mode": "elapsed",
+            "min": "1.0987327111070044",
+            "max": "1.0999357154869358",
+            "average": "1.0996844645273163",
+            "size": "568",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        },
+        {
+            "analysis_mode": "Worst",
+            "measurement_mode": "elapsed",
+            "min": "1.0987327111070044",
+            "max": "1.0999357154869358",
+            "average": "1.0996844645273163",
+            "size": "568",
+            "die": "",
+            "power_net": "VDD",
+            "ground_net": "VSS"
+        }
+    ]
+}

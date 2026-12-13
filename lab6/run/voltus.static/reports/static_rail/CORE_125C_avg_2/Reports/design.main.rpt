@@ -1,0 +1,25 @@
+RAIL ANALYSIS REPORT
+Generated Date: Wed Dec  9 00:38:23 2026
+Host Name: miet-cad-edu
+
+
+==============================
+
+==============================
+User: e.radionova 
+Hostname: miet-cad-edu 
+Peak Memory: 0 Mbytes 
+Total CPU time: 00:00:14 
+Total Wall Clock time: 00:00:27 
+Exit status: Successful 
+State Directory: /home/e.radionova/Desktop/digital_flow_2026/lab5/run/voltus.static/reports/static_rail/CORE_125C_avg_2 
+Units: Volt, Amp, Ohm, fF 
+
+
+==============================
+POWER NETS
+==============================
+Net Name: VSS
+Net Name: VDD
+Analysis Method: static 
+
